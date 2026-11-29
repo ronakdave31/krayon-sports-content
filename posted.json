@@ -1450,11 +1450,11 @@
   "sport": "f1",
   "headline": "Hamilton leads the P3 fight. He starts 9th. Russell is on pole.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-11-29T08:22:13Z",
-  "published": null,
+  "published": "2026-11-29T08:22:13Z",
   "media_id": null,
-  "note": "Carousel call at 08:22 UTC returned 'Application request limit reached'; get_data check served from cache only, so unclear whether it went live. Not retried. Reel not attempted.",
+  "note": "Carousel call at 08:22 UTC returned 'Application request limit reached' but went through (confirmed by Ronak); carousel media id not captured. Reel published after Ronak confirmed.",
   "sources": [
    "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
    "https://www.grandprix.com/races/qatar-gp-2026-qualifying-report.html",
@@ -1463,6 +1463,8 @@
    "https://www.espn.com/f1/standings",
    "https://www.silverstone.co.uk/news/2026s-battle-brits-hamilton-russell-and-norris-fight-third-ahead-qatar-grand-prix",
    "https://sports.yahoo.com/f1/articles/kimi-antonelli-questions-mercedes-f1-193149003.html"
-  ]
+  ],
+  "reel_media_id": "18361644073174900",
+  "reel_published": "2026-11-29T08:40:50Z"
  }
 ]
