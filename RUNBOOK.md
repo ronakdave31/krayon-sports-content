@@ -10,7 +10,13 @@ Image host: this repo. Public URL of a slide:
 
 ## Hard rules
 
-- **Never publish without Ronak's explicit "yes" in this run's conversation.** No reply = no post.
+- **Auto-publish clean posts** (Ronak, 2026-11-29): if every check passes, publish the post and the reel without
+  waiting for approval, then send him what went live. **Hold** (publish nothing, mark `pending`, send the preview,
+  name the issue, wait for his command) if any of these applies: a render WARNING or visual problem you could not fully
+  fix; the core claim isn't confirmed by 2 independent pages, or sources disagree on a printed figure; rumour,
+  unconfirmed or sensitive story (death, serious injury, legal, politics, controversy); a photo slide is needed;
+  the reel fails its checks; commit-SHA links don't return 200; a repeat of a posted story; anything you're unsure of.
+  A held post is published only on Ronak's explicit command in that run. No reply = no post.
 - Facts only from pages you actually opened; at least 2 independent sources for the core claim.
   Rumours, unnamed-source figures and provisional dates are labelled "reported" / "expected".
 - Graphics and text only: no photos of players, no broadcast footage or screenshots, no club or league logos.
@@ -67,7 +73,10 @@ SHA=$(git rev-parse HEAD)
 curl -sI https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/$SHA/posts/<slug>/slide-1.jpg | head -1   # expect 200
 ```
 
-## 5. Ask for approval
+## 5. Publish or hold (see Hard rules)
+
+Clean post: skip to section 6 and publish, then send Ronak the same items below as "now live".
+Held post: do the following and wait.
 
 Add the post to `posted.json` with `"status": "pending"`, commit and push.
 Send Ronak (SendUserMessage + SendUserFile with the slide JPEGs, then a push notification if available):
@@ -151,7 +160,7 @@ Same writing rules as captions: no comma before "and", no long dashes, facts onl
 Send youtube.md's text and yt-thumbnail.jpg with the preview, under a "For YouTube" heading, and remind him:
 for a Short, the cover is picked in the YouTube app; yt-thumbnail.jpg is for uploading it as a regular video.
 
-## 6. Publish (only after "yes")
+## 6. Publish (clean post, or a held post after Ronak's command)
 
 Windsor.ai `execute_action`, connector `instagram`, account `17841463737212811`:
 - 1 slide → action `create_image_post`, params `{"image_url": <url>, "caption": <caption>}`
