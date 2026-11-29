@@ -1,0 +1,92 @@
+{
+  "slug": "2026-11-29-am-292-balls",
+  "tag": "CRICKET",
+  "sport": "cricket",
+  "series": "76 / THE BREAKDOWN",
+  "slides": [
+    {
+      "type": "hero",
+      "kicker": "NZ v INDIA · 2ND TEST · DAY 3",
+      "grey": "292 balls. No wicket.",
+      "white": "Then Latham. Again.",
+      "sub": "Bumrah's longest wicketless run in Tests ended in the 7th over of New Zealand's second innings.",
+      "facts": [
+        [
+          "8",
+          "Latham's score when Bumrah struck"
+        ],
+        [
+          "3rd",
+          "time he has dismissed Latham this series"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "kicker": "BUMRAH'S LONGEST TEST DROUGHTS",
+      "title": "Balls bowled between wickets",
+      "rows": [
+        [
+          "2026",
+          "Wellington to Christchurch",
+          292,
+          "292"
+        ],
+        [
+          "2021",
+          "Chennai to Nottingham",
+          285,
+          "285"
+        ],
+        [
+          "2018",
+          "The Oval to Adelaide",
+          253,
+          "253"
+        ]
+      ],
+      "highlight_first": true,
+      "note": "Ranking via CricTracker"
+    },
+    {
+      "type": "stat",
+      "kicker": "THE RESCUE",
+      "big": "88",
+      "body": "Dhruv Jurel's score from 170 balls with 14 fours. India were 116/6 overnight and made 246.",
+      "note": "Caught by Blundell off Jamieson · one short of Blundell's 89"
+    },
+    {
+      "type": "stat",
+      "kicker": "THE NEW BALL",
+      "big": "4/69",
+      "body": "Kyle Jamieson's figures. He struck Akash Deep twice on the helmet and bowled debutant Gurnoor Brar with the second new ball.",
+      "note": "Akash Deep ruled out · Prasidh Krishna in as concussion sub"
+    },
+    {
+      "type": "text",
+      "kicker": "WHERE IT STANDS",
+      "title": "146 behind at tea",
+      "bullets": [
+        "New Zealand 356 and 36/1 · India 246",
+        "Conway 15* and Nicholls 12* at tea on day 3",
+        "Wellington was a draw, so this Test decides the series"
+      ],
+      "question": "What is the most India could chase on this pitch?"
+    }
+  ],
+  "thumb": {
+    "title": "Bumrah's 292-ball wait is over",
+    "sub": "The longest drought of his Test career",
+    "ghost": "292"
+  },
+  "concept": "One number carries the whole post: 292. The cover sets Bumrah's wait in muted grey and the release in white underneath (\"Then Latham. Again.\"), so the drought and the moment it ended read in one glance. Slide 2 turns the stat into a ranking: three bars for his three longest Test droughts, with the new record glowing on top and the 2021 and 2018 runs in grey just behind it, which shows how rare this was for him. Slides 3 and 4 are single giant numbers for the two innings that shaped India's day: Dhruv Jurel's 88 that dragged India from 116/6 to 246, and Kyle Jamieson's 4/69 that did the damage. The last slide sets the match state at tea and asks the chase question. Cricket blue, type and charts only: no player photos, no logos.",
+  "caption": "292 balls. No wicket. Then Latham. Again.\n\nJasprit Bumrah went 292 balls without a Test wicket across Wellington and Christchurch, the longest wicketless run of his Test career. It ended in the 7th over of New Zealand's second innings on day 3 when Tom Latham chopped on for 8. It was the third time Bumrah has dismissed Latham this series.\n\nEarlier India resumed on 116 for 6 and were all out for 246. Dhruv Jurel made 88 from 170 balls with 14 fours. Kyle Jamieson took 4 for 69. Akash Deep was hit twice on the helmet and has been ruled out with delayed concussion symptoms. Prasidh Krishna came in as his concussion substitute.\n\nNew Zealand reached 36 for 1 at tea, 146 ahead. Wellington was a draw, so this Test decides the series.\n\nWhat is the most India could chase on this pitch? Tell us below.\n\nFigures via IANS, India.com, CricTracker and The Open Press.\n\n#KrayonSports #NZvIND #TestCricket #TeamIndia #JaspritBumrah",
+  "sources": [
+    "https://www.nationpress.com/sports/jurels-88-rescues-india-nz-lead-by-110",
+    "https://www.nationpress.com/sports/bumrah-ends-drought-but-nz-lead-india-by-146",
+    "https://www.thehansindia.com/sports/2nd-test-bumrah-dismisses-latham-but-new-zealand-stretch-lead-to-146-runs-against-india-1146842",
+    "https://www.india.com/sports/cricket/watch-jasprit-bumrah-dismisses-tom-latham-for-3rd-time-in-series-ends-292-ball-wicket-drought-8548930/",
+    "https://www.crictracker.com/cricket-news/jasprit-bumrah-sets-unwanted-record-with-292-ball-wicketless-drought-in-tests-5530/",
+    "https://theopenpress.in/article/dhruv-jurel-88-runs-india-vs-new-zealand"
+  ]
+}
