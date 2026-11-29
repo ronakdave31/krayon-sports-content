@@ -1473,11 +1473,11 @@
   "sport": "football",
   "headline": "25 shots. Lost 4-0. At home.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-11-29T12:18:28Z",
   "published": null,
   "media_id": null,
-  "note": "Carousel call at 12:18 UTC returned 'Application request limit reached'; get_data (cached, no refresh on plan) could not confirm either way, so not retried. Ronak to confirm on the profile. Reel published.",
+  "note": "Carousel call at 12:18 UTC returned 'Application request limit reached'; get_data (cached, no refresh on plan) could not confirm either way, so not retried. Ronak to confirm on the profile. Reel published. Marked expired by the 22:40 IST run per runbook (stale pending). The carousel may already be live from the 12:18 UTC call; never re-publish.",
   "reel_media_id": "18124215349819996",
   "reel_published": "2026-11-29T12:21:15Z",
   "sources": [

@@ -1,0 +1,99 @@
+{
+ "slug": "2026-11-29-pm-foam-cost-russell",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "79 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Foam beat Russell in Qatar",
+  "sub": "Antonelli wins by 31.4s",
+  "ghost": "10.3s"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "QATAR GP · RACE",
+   "grey": "Russell had pole.",
+   "white": "A foam marker board took the win.",
+   "sub": "Antonelli wins by 31.4s. His 10th win of 2026.",
+   "facts": [
+    [
+     "10.3s",
+     "Russell's final pit stop"
+    ],
+    [
+     "31.4s",
+     "Antonelli's winning margin"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT HAPPENED",
+   "title": "Debris, then damage",
+   "bullets": [
+    "Lap 1: Lindblad smashes a foam marker board",
+    "A chunk ends up stuck under Russell's floor",
+    "Final stop: 10.3s as the crew try to clear it",
+    "Some stays stuck: \"massive damage\"",
+    "Antonelli pits a lap later and takes the lead"
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE FIGHT FOR P3",
+   "title": "Points after Qatar",
+   "rows": [
+    [
+     "Russell",
+     "Mercedes · P2 · +18",
+     282,
+     "282"
+    ],
+    [
+     "Hamilton",
+     "Ferrari · P6 · +8",
+     275,
+     "275"
+    ],
+    [
+     "Norris",
+     "McLaren · P5 · +10",
+     274,
+     "274"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Pre-race totals plus Qatar points · our count"
+  },
+  {
+   "type": "stat",
+   "kicker": "P2 IS SETTLED",
+   "big": "316",
+   "body": "Verstappen's 4th place takes him to 316 points. Russell, on 282, can score at most 25 more in Abu Dhabi.",
+   "note": "Antonelli had already won the title before Qatar"
+  },
+  {
+   "type": "text",
+   "kicker": "NEXT · ABU DHABI",
+   "title": "Eight points in it.",
+   "bullets": [
+    "Russell 282 · Hamilton 275 · Norris 274",
+    "Season finale on 4-6 December",
+    "Antonelli offered to let Russell by. No order came"
+   ],
+   "question": "Who finishes 3rd in the championship?"
+  }
+ ],
+ "concept": "A follow-up to this afternoon's grid post, built as cause and effect. The cover sets the expectation in grey (Russell had pole) and lands the twist in white: a broken foam marker board took the win. Slide 2 is the chain of events as a short timeline, from Lindblad hitting the board on lap 1 to the 10.3s stop that handed Antonelli the lead. Slide 3 reuses the P3 bar chart from the grid post so followers see the payoff: Russell now leads Hamilton and Norris. Slide 4 is one giant 316 to close off the P2 question, and the last slide sets up Abu Dhabi with the question. F1 red, type and bars only: no driver photos, no team logos.",
+ "caption": "A piece of foam cost George Russell the Qatar GP.\n\nRussell started on pole and was leading the race. On lap 1 Arvid Lindblad smashed a polystyrene brake marker board and a chunk of it ended up stuck under Russell's car. His final pit stop took 10.3s as the crew tried to pull it out. Some stayed stuck and the team radio said \"massive damage\".\n\nKimi Antonelli pitted a lap later, took the lead and won by 31.4s. It is the champion's 10th win of 2026. He offered to let Russell through but no order came. Oscar Piastri finished 3rd.\n\nWhy it still matters: second place is worth 18 points. By our count Russell moves to 282, ahead of Lewis Hamilton (275, 6th today) and Lando Norris (274, 5th). Max Verstappen's 4th place seals 2nd in the championship on 316.\n\nAbu Dhabi on 4-6 December decides 3rd. Eight points cover three drivers.\n\nWho finishes 3rd in the championship? Tell us below.\n\nResult via Crash.net and RacingNews365. Race story via GPblog and RacingNews365.\n\n#KrayonSports #F1 #QatarGP #GeorgeRussell #KimiAntonelli #Hamilton",
+ "sources": [
+  "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+  "https://racingnews365.com/george-russell-denied-qatar-victory-after-freak-incident-as-kimi-antonell-wins",
+  "https://www.gpblog.com/en/news/russells-qatar-gp-heartbreak-hands-antonelli-tenth-victory-of-the-season",
+  "https://www.thebiglead.com/f1-qatar-grand-prix-results-winner-complete-finishing-order/",
+  "https://www.autosport.com/f1/live-text/f1-qatar-gp-follow-the-race-at-lusail-with-live-timing/1128481/",
+  "https://sg.news.yahoo.com/f1-qatar-gp-live-russell-142611773.html",
+  "https://sports.yahoo.com/f1/breaking-news/live/f1-qatar-grand-prix-live-updates-results-starting-grid-best-bets-weather-232618695.html",
+  "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole"
+ ]
+}
