@@ -1453,7 +1453,7 @@
   "status": "published",
   "created": "2026-11-29T08:22:13Z",
   "published": "2026-11-29T08:22:13Z",
-  "media_id": null,
+  "media_id": "17892443880653053",
   "note": "Carousel call at 08:22 UTC returned 'Application request limit reached' but went through (confirmed by Ronak); carousel media id not captured. Reel published after Ronak confirmed.",
   "sources": [
    "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
@@ -1473,11 +1473,11 @@
   "sport": "football",
   "headline": "25 shots. Lost 4-0. At home.",
   "format": "carousel",
-  "status": "expired",
+  "status": "published",
   "created": "2026-11-29T12:18:28Z",
-  "published": null,
-  "media_id": null,
-  "note": "Carousel call at 12:18 UTC returned 'Application request limit reached'; get_data (cached, no refresh on plan) could not confirm either way, so not retried. Ronak to confirm on the profile. Reel published. Marked expired by the 22:40 IST run per runbook (stale pending). The carousel may already be live from the 12:18 UTC call; never re-publish.",
+  "published": "2026-11-29T12:19:43Z",
+  "media_id": "18513290398099671",
+  "note": "Carousel call at 12:18 UTC returned 'Application request limit reached' but went through: get_data in the 22:40 IST run showed carousel 18513290398099671 at 12:19:43 UTC. Reel published.",
   "reel_media_id": "18124215349819996",
   "reel_published": "2026-11-29T12:21:15Z",
   "sources": [
@@ -1488,6 +1488,30 @@
    "https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing",
    "https://news-usa.today/brentford-rout-united-4-0-in-pochettinos-old-trafford-debut/",
    "https://www.mykhel.com/news/november-29-sports-bulletin-india-struggle-in-christchurch-mushfiqur-announces-retirement-man-uni-460383.html"
+  ]
+ },
+ {
+  "slug": "2026-11-29-pm-foam-cost-russell",
+  "series": 79,
+  "sport": "f1",
+  "headline": "Russell had pole. A foam marker board took the win.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-11-29T17:38:00Z",
+  "published": "2026-11-29T17:41:07Z",
+  "media_id": "18108799844358586",
+  "note": "Carousel call returned 'Application request limit reached' but went through (confirmed via get_data); not retried.",
+  "reel_media_id": "18126205663941743",
+  "reel_published": "2026-11-29T17:44:00Z",
+  "sources": [
+   "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
+   "https://racingnews365.com/george-russell-denied-qatar-victory-after-freak-incident-as-kimi-antonell-wins",
+   "https://www.gpblog.com/en/news/russells-qatar-gp-heartbreak-hands-antonelli-tenth-victory-of-the-season",
+   "https://www.thebiglead.com/f1-qatar-grand-prix-results-winner-complete-finishing-order/",
+   "https://www.autosport.com/f1/live-text/f1-qatar-gp-follow-the-race-at-lusail-with-live-timing/1128481/",
+   "https://sg.news.yahoo.com/f1-qatar-gp-live-russell-142611773.html",
+   "https://sports.yahoo.com/f1/breaking-news/live/f1-qatar-grand-prix-live-updates-results-starting-grid-best-bets-weather-232618695.html",
+   "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole"
   ]
  }
 ]
