@@ -1466,5 +1466,28 @@
   ],
   "reel_media_id": "18361644073174900",
   "reel_published": "2026-11-29T08:40:50Z"
+ },
+ {
+  "slug": "2026-11-29-pm-united-25-shots",
+  "series": 78,
+  "sport": "football",
+  "headline": "25 shots. Lost 4-0. At home.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-11-29T12:18:28Z",
+  "published": null,
+  "media_id": null,
+  "note": "Carousel call at 12:18 UTC returned 'Application request limit reached'; get_data (cached, no refresh on plan) could not confirm either way, so not retried. Ronak to confirm on the profile. Reel published.",
+  "reel_media_id": "18124215349819996",
+  "reel_published": "2026-11-29T12:21:15Z",
+  "sources": [
+   "https://www.espn.com/soccer/report/_/gameId/401879226",
+   "https://sports.yahoo.com/soccer/articles/man-utd-humiliated-brentford-nightmare-180300393.html",
+   "https://www.101greatgoals.com/football/premier-league/manchester-united-brentford-report-result-goals-mauricio-pochettino/",
+   "https://sports.yahoo.com/soccer/articles/manchester-united-0-4-brentford-220512964.html",
+   "https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing",
+   "https://news-usa.today/brentford-rout-united-4-0-in-pochettinos-old-trafford-debut/",
+   "https://www.mykhel.com/news/november-29-sports-bulletin-india-struggle-in-christchurch-mushfiqur-announces-retirement-man-uni-460383.html"
+  ]
  }
 ]
