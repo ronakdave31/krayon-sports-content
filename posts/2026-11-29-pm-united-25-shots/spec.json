@@ -1,0 +1,114 @@
+{
+ "slug": "2026-11-29-pm-united-25-shots",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "78 / THE BREAKDOWN",
+ "thumb": {
+  "title": "25 shots. Lost 4-0.",
+  "sub": "Man United 0-4 Brentford: why Pochettino's home debut fell apart",
+  "ghost": "4/4"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "PREMIER LEAGUE · OLD TRAFFORD",
+   "grey": "25 shots.",
+   "white": "Lost 4-0. At home.",
+   "sub": "Pochettino's first home game as United head coach ended in a Brentford rout.",
+   "facts": [
+    [
+     "19th",
+     "United after 12 games"
+    ],
+    [
+     "10",
+     "league games without a win"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHY IT FINISHED 4-0",
+   "title": "Possession",
+   "rows": [
+    [
+     "Man United",
+     "25 shots · 0 goals",
+     59,
+     "59%"
+    ],
+    [
+     "Brentford",
+     "4 shots on target · 4 goals",
+     41,
+     "41%"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Match stats via 101GreatGoals and Goal.com"
+  },
+  {
+   "type": "stat",
+   "kicker": "BRENTFORD'S FINISHING",
+   "big": "4 / 4",
+   "body": "Four shots on target. Four goals. Callum Wilson twice in the first half, Kristoffer Ajer from a corner, then a late dink from sub Kevin Schade.",
+   "note": "Shots on target via 101GreatGoals · The Telegraph"
+  },
+  {
+   "type": "stat",
+   "kicker": "POCHETTINO'S START",
+   "big": "0-8",
+   "body": "His first two Premier League games: 4-0 at Liverpool, 4-0 at home to Brentford. United are the first Premier League side to concede at least twice in seven straight halves.",
+   "note": "Via ESPN and The Telegraph"
+  },
+  {
+   "type": "bars",
+   "kicker": "THE TABLE",
+   "title": "Points so far",
+   "rows": [
+    [
+     "Brentford",
+     "5th · 12 games",
+     20,
+     "20"
+    ],
+    [
+     "Man United",
+     "19th · 12 games",
+     8,
+     "8"
+    ],
+    [
+     "Palace",
+     "20th · 11 games",
+     7,
+     "7"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Table after Saturday's games · ESPN"
+  },
+  {
+   "type": "text",
+   "kicker": "POCHETTINO AFTER THE GAME",
+   "title": "\"We were better than Brentford.\"",
+   "bullets": [
+    "\"The players have my support but we understand the fans.\"",
+    "United have won 1 of their 12 league games",
+    "Next up: Newcastle away on Wednesday"
+   ],
+   "question": "Can Pochettino keep United up?"
+  }
+ ],
+ "concept": "The paradox is the story: United had the ball and the shots but Brentford had the goals. The cover sets the dominance in grey (25 shots, 59% of the ball) and the punchline in white (lost 4-0, at home). Slide 2 is a possession bar chart where United's long bar is tagged 25 shots and zero goals, so the eye sees the mismatch before reading. Slide 3 answers it with one giant 4 / 4: every Brentford shot on target went in. Slide 4 widens out to Pochettino's 0-8 start in the league, then the table slide puts Brentford's 20 points next to United's 8 and Palace's 7, and the last slide closes on his own words with the question. Football green, type and bars only: no player photos, no club crests.",
+ "caption": "25 shots. 59% of the ball. Lost 4-0 at home.\n\nMauricio Pochettino's first home game as Manchester United head coach ended in a 4-0 defeat to Brentford at Old Trafford. Callum Wilson scored twice in the first half. Kristoffer Ajer tapped in from a corner and sub Kevin Schade dinked in a fourth late on.\n\nWhy it happened: United dominated the ball but Brentford were ruthless. They had four shots on target and scored with all four.\n\nIt was Pochettino's second straight 4-0 Premier League defeat after Liverpool. United are 19th with 8 points from 12 games, ten league games without a win. Brentford are fifth on 20.\n\n\"We were better than Brentford\" said Pochettino. \"The players have my support but we understand the fans.\"\n\nCan Pochettino keep United up? Tell us below.\n\nStats via 101GreatGoals and Goal.com. Table via ESPN. Quotes via The Telegraph.\n\n#KrayonSports #PremierLeague #ManUtd #Brentford #Pochettino #MUNBRE",
+ "sources": [
+  "https://www.espn.com/soccer/report/_/gameId/401879226",
+  "https://sports.yahoo.com/soccer/articles/man-utd-humiliated-brentford-nightmare-180300393.html",
+  "https://www.101greatgoals.com/football/premier-league/manchester-united-brentford-report-result-goals-mauricio-pochettino/",
+  "https://sports.yahoo.com/soccer/articles/manchester-united-0-4-brentford-220512964.html",
+  "https://www.skysports.com/football/news/13613210/man-utd-0-4-brentford-mauricio-pochettinos-old-trafford-debut-ends-in-nightmare-after-bees-thrashing",
+  "https://news-usa.today/brentford-rout-united-4-0-in-pochettinos-old-trafford-debut/",
+  "https://www.mykhel.com/news/november-29-sports-bulletin-india-struggle-in-christchurch-mushfiqur-announces-retirement-man-uni-460383.html"
+ ]
+}
