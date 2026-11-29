@@ -1,0 +1,113 @@
+{
+ "slug": "2026-11-29-pm-russell-pole",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "77 / THE GRID",
+ "thumb": {
+  "title": "Russell on pole. Hamilton 9th.",
+  "sub": "Qatar qualifying shakes up the fight for P3",
+  "ghost": "P1"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "QATAR GP · QUALIFYING",
+   "grey": "Hamilton leads the P3 fight.",
+   "white": "He starts 9th. Russell is on pole.",
+   "sub": "Norris starts 3rd. Three points split all three before tonight.",
+   "facts": [
+    [
+     "0.128s",
+     "Russell's pole margin over Antonelli"
+    ],
+    [
+     "9:30 pm",
+     "race start tonight, IST"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE FIGHT FOR P3",
+   "title": "Points before Qatar",
+   "rows": [
+    [
+     "Hamilton",
+     "Ferrari · starts 9th",
+     267,
+     "267"
+    ],
+    [
+     "Russell",
+     "Mercedes · starts 1st",
+     264,
+     "264"
+    ],
+    [
+     "Norris",
+     "McLaren · starts 3rd",
+     264,
+     "264"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Standings after Las Vegas · Formula1.com"
+  },
+  {
+   "type": "bars",
+   "kicker": "IF THEY FINISH WHERE THEY START",
+   "title": "Points after Qatar",
+   "rows": [
+    [
+     "Russell",
+     "P1 · +25",
+     289,
+     "289"
+    ],
+    [
+     "Norris",
+     "P3 · +15",
+     279,
+     "279"
+    ],
+    [
+     "Hamilton",
+     "P9 · +2",
+     269,
+     "269"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "A what-if, not a prediction · Abu Dhabi still to come"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY ANTONELLI WAS ANNOYED",
+   "big": "0.128s",
+   "body": "The champion asked \"Why did you send me first?\" Mercedes ran him ahead of Russell on the final Q3 runs. He found 0.047s more but Russell's first lap held.",
+   "note": "Russell 1:21.695 · Antonelli 1:21.823"
+  },
+  {
+   "type": "text",
+   "kicker": "TONIGHT · IST",
+   "title": "Lights out at 9:30 pm",
+   "bullets": [
+    "57 laps of Lusail, no sprint this weekend",
+    "Verstappen starts 6th, 37 points clear of Hamilton for P2",
+    "Abu Dhabi on 4-6 December closes the season"
+   ],
+   "question": "Who finishes 3rd in the championship?"
+  }
+ ],
+ "concept": "The grid is the story, so the post reads like a starting grid laid over the standings. The cover puts the old order in grey (Hamilton leads the P3 fight) and the twist in white: he starts 9th while Russell is on pole. Slide 2 is the near-equal bar chart of the three drivers' points, now tagged with each one's grid slot, so the gap between the table and the grid is visible at a glance. Slide 3 flips it into a what-if: the same three bars if everyone finishes where they start, with Russell jumping to the top. Slide 4 is one giant 0.128s for the margin that annoyed the new champion, and the last slide is tonight's start time in IST with the question. F1 red, type and bars only: no driver photos, no team logos.",
+ "caption": "Hamilton leads the fight for P3. He starts 9th tonight.\n\nGeorge Russell took pole for the Qatar GP with a 1:21.695, 0.128s clear of champion Kimi Antonelli. Lando Norris starts 3rd. Lewis Hamilton could only manage 9th and Max Verstappen starts 6th.\n\nWhy it matters: Hamilton (267), Russell (264) and Norris (264) are fighting for third in the championship. If all three finish where they start, Russell jumps to 289, Norris to 279 and Hamilton to just 269.\n\nAntonelli was not happy. Mercedes sent him out first for the final Q3 runs and he asked on the radio \"Why did you send me first?\" He found 0.047s more but Russell's first lap held.\n\nThe race starts at 9:30 pm IST. Abu Dhabi closes the season next weekend.\n\nWho finishes 3rd in the championship? Tell us below.\n\nQualifying via Formula1.com and GrandPrix.com. Standings via Formula1.com and ESPN.\n\n#KrayonSports #F1 #QatarGP #GeorgeRussell #Hamilton #Norris",
+ "sources": [
+  "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
+  "https://www.grandprix.com/races/qatar-gp-2026-qualifying-report.html",
+  "https://www.planetf1.com/news/qatar-grand-prix-2026-qualifying-report",
+  "https://www.formula1.com/en/results/2026/drivers",
+  "https://www.espn.com/f1/standings",
+  "https://www.silverstone.co.uk/news/2026s-battle-brits-hamilton-russell-and-norris-fight-third-ahead-qatar-grand-prix",
+  "https://sports.yahoo.com/f1/articles/kimi-antonelli-questions-mercedes-f1-193149003.html"
+ ]
+}
