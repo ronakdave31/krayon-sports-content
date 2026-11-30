@@ -1,0 +1,91 @@
+{
+ "slug": "2026-11-30-pm-behind-twice",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "82 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Behind twice. Still six clear.",
+  "sub": "Arsenal 2-2 Man City: why the draw suits the leaders",
+  "ghost": "2-2"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "PREMIER LEAGUE · EMIRATES STADIUM",
+   "grey": "Behind twice at home.",
+   "white": "Arsenal still stay six points clear.",
+   "sub": "City led 1-0 and 2-1. Arsenal hit back both times.",
+   "facts": [
+    [
+     "2-2",
+     "Arsenal v Man City"
+    ],
+    [
+     "6",
+     "points between them"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "Four goals, two comebacks",
+   "bullets": [
+    "34' Haaland from a Gvardiol cut-back",
+    "40' Havertz heads in after Merino",
+    "48' Enzo Fernandez puts City ahead",
+    "83' Timber bundles in from a corner"
+   ],
+   "footnote": "Goals via Sky Sports, ESPN and 101GreatGoals."
+  },
+  {
+   "type": "bars",
+   "kicker": "WHY THE DRAW SUITS ARSENAL",
+   "title": "Points after 12 games",
+   "rows": [
+    [
+     "Arsenal",
+     "1st · W9 D2 L1",
+     29,
+     "29"
+    ],
+    [
+     "Man City",
+     "2nd · W7 D2 L3",
+     23,
+     "23"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Table via ESPN",
+   "sub": "The gap was six before kick-off. It is still six."
+  },
+  {
+   "type": "stat",
+   "kicker": "CITY'S SLUMP",
+   "big": "5",
+   "body": "Premier League games in a row without a win for City. Leading twice at the Emirates was not enough to end it.",
+   "note": "Via Sky Sports and ESPN"
+  },
+  {
+   "type": "text",
+   "kicker": "AN EVEN GAME",
+   "title": "Nothing in it",
+   "bullets": [
+    "Possession 56% to 44% for Arsenal",
+    "Shots 13 to 15",
+    "Shots on target 5 each"
+   ],
+   "question": "Is the title race already Arsenal's?"
+  }
+ ],
+ "concept": "The story is a comeback that changed nothing at the top, so the hero runs the grey/white flip: grey sets the scare (behind twice at home), white lands the outcome (still six points clear). Slide 2 is a minute-by-minute timeline of the four goals so the back-and-forth reads at a glance. Slide 3 turns the table into two bars, 29 against 23, which is the real reason the draw suits Arsenal. Then City's five-game winless run on a giant 5, and an 'even game' slide where the match stats sit side by side before the question. Football green, type and shapes only: no player photos, no club or league logos.",
+ "caption": "Behind twice at home. Still six points clear.\n\nManchester City led 1-0 through Erling Haaland and 2-1 through Enzo Fernandez at the Emirates. Kai Havertz headed Arsenal level before half-time and Jurrien Timber bundled in from a corner on 83 minutes to make it 2-2.\n\nArsenal stay top on 29 points after 12 games. City are second on 23 and have now gone five Premier League games without a win.\n\nIt was even on the day: 56% possession for Arsenal, 13 shots to City's 15 and five on target each. Arteta was booked and misses Wednesday's game against Brentford from the touchline.\n\nIs the title race already Arsenal's? Tell us below.\n\nMatch details via Sky Sports, ESPN, 101GreatGoals and Arseblog.\n\n#KrayonSports #PremierLeague #Arsenal #ManCity #ARSMCI",
+ "sources": [
+  "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+  "https://www.espn.com/soccer/report/_/gameId/401878753",
+  "https://www.101greatgoals.com/match-reports/arsenal-2-2-manchester-city-report-result-goals/",
+  "https://arseblog.news/2026/11/report-arsenal-2-2-manchester-city-inc-goals-2/",
+  "https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-november-29"
+ ]
+}
