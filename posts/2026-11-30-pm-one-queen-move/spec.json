@@ -1,0 +1,97 @@
+{
+ "slug": "2026-11-30-pm-one-queen-move",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "81 / THE BREAKDOWN",
+ "thumb": {
+  "title": "One queen move. Gukesh trails 3-2",
+  "sub": "Gukesh v Sindarov · Game 5",
+  "ghost": "Qd2"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 5",
+   "grey": "Four straight draws.",
+   "white": "Then one queen move gave Sindarov the lead.",
+   "sub": "Gukesh resigned on move 47. The first decisive game of the match.",
+   "facts": [
+    [
+     "3-2",
+     "Sindarov leads after five games"
+    ],
+    [
+     "7.5",
+     "points needed to win the title"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "The move: 31...Qd2",
+   "bullets": [
+    "Gukesh, with Black, offered a queen trade",
+    "Sindarov took it in under two minutes",
+    "34.Ra8+ and 35.Rh8 won the h7 pawn",
+    "The rook ending that followed was lost"
+   ],
+   "footnote": "Moves via ChessBase and ChessBase India."
+  },
+  {
+   "type": "bars",
+   "kicker": "THE RACE TO 7.5",
+   "title": "Score after Game 5",
+   "rows": [
+    [
+     "Sindarov",
+     "",
+     3,
+     "3"
+    ],
+    [
+     "Gukesh",
+     "",
+     2,
+     "2"
+    ],
+    [
+     "Title",
+     "",
+     7.5,
+     "7.5"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Up to 14 classical games",
+   "sub": "Sindarov: one win, four draws. Gukesh: four draws, one loss."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE CHAMPION'S VIEW",
+   "big": "9",
+   "body": "games left. \"Nine games are still there, so it's not an emergency,\" Gukesh said after the loss.",
+   "note": "Quote via ANI / The Tribune."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 6 is tonight",
+   "bullets": [
+    "Starts at 7:30 pm IST",
+    "Rest day on Tuesday",
+    "Games 7, 8 and 9 from 2 December",
+    "Tiebreaks on 12 December if it ends 7-7"
+   ],
+   "question": "Can Gukesh hit back in Game 6?"
+  }
+ ],
+ "concept": "The whole match turned on one move, so the post is built around it. The hero runs the Krayon grey/white flip: grey sets up the calm (four straight draws), white delivers the break (one queen move gave Sindarov the lead), with the score 3-2 and the 7.5 finish line as facts. Slide 2 names the move itself, 31...Qd2, and walks through the four steps from queen trade to lost rook ending in plain words. Slide 3 turns the scoreboard into a race: two short bars against a long dim bar for the 7.5 points needed, so you see how much of the match is still to play. Then Gukesh's own 'not an emergency' line on a giant 9, and a what's-next slide for tonight's Game 6. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Four straight draws. Then one queen move.\n\nIn Game 5 of the World Chess Championship in Geneva, Gukesh played 31...Qd2 with Black and offered a queen trade. Javokhir Sindarov took it within two minutes, won the h7 pawn with 34.Ra8+ and 35.Rh8 and converted the rook ending. Gukesh resigned on move 47.\n\nSindarov leads 3-2. First to 7.5 points wins the title and up to nine games remain. \"Nine games are still there, so it's not an emergency,\" Gukesh said.\n\nGame 6 is tonight at 7:30 pm IST.\n\nCan Gukesh hit back? Tell us below.\n\nMoves and schedule via ChessBase and ChessBase India. Quote via ANI.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://en.chessbase.com/post/world-championship-2026-5",
+  "https://chessbase.in/news/world-championship-2026-game-5-report",
+  "https://www.tribuneindia.com/news/championship/world-chess-championship-sindarov-breaks-through-with-win-in-game-5-as-gukesh-blunders",
+  "https://chessbharat.org/sindarov-beats-gukesh-game-5-world-chess-championship/"
+ ]
+}
