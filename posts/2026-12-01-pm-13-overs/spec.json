@@ -1,0 +1,16 @@
+{
+ "slug": "2026-12-01-pm-13-overs",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "83 / THE BREAKDOWN",
+ "thumb": {"title": "13.4 overs, then rain", "sub": "India v New Zealand: why the series ended 0-0", "ghost": "0-0"},
+ "slides": [
+  {"type": "hero", "kicker": "INDIA V NEW ZEALAND · CHRISTCHURCH", "grey": "India needed 268 more.", "white": "Rain gave them 13.4 overs.", "sub": "The second Test was drawn and the series ended 0-0.", "facts": [["150/1", "India at the close"], ["418", "the target set"]]},
+  {"type": "stat", "kicker": "DAY FIVE", "big": "35", "body": "runs added in the 13.4 overs possible on the last day. Play stopped after 58 minutes and the rain never left.", "note": "Via The Tribune and Outlook"},
+  {"type": "bars", "kicker": "WHY INDIA WERE CHASING 418", "title": "First innings totals", "rows": [["New Zealand", "all out", 356, "356"], ["India", "all out", 246, "246"]], "highlight_first": true, "note": "Via The Tribune and IceCric", "sub": "A 110-run lead let New Zealand declare and set the target."},
+  {"type": "text", "kicker": "WHAT IT MEANS", "title": "Nobody got the win", "bullets": ["Wellington Test: drawn", "Christchurch Test: drawn", "Rachin Ravindra made 120 for New Zealand and took Player of the Match", "India needed 268 more with nine wickets in hand"], "question": "Was 418 ever a fair target for India?"}
+ ],
+ "concept": "The story is a result decided by the weather, so the hero runs the grey/white flip: grey states the task (268 more needed), white lands the twist (rain gave 13.4 overs). Slide 2 isolates the number that mattered, 35 runs in 13.4 overs, as one giant stat. Slide 3 uses two bars, 356 against 246, to show where the 418 target came from. The last slide sums up the series and ends on a question. Cricket blue, type and shapes only: no player photos, no logos.",
+ "caption": "India needed 268 more. Rain gave them 13.4 overs.\n\nThe second Test in Christchurch was drawn and the series finished 0-0. New Zealand declared and set India 418 after a 110-run first-innings lead (356 to 246).\n\nIndia closed on 150 for 1. Only 35 runs came on the last day before the rain stayed for good. Rachin Ravindra's 120 earned him Player of the Match.\n\nWas 418 ever a fair target for India? Tell us below.\n\nMatch details via The Tribune, Outlook and IceCric.\n\n#KrayonSports #INDvNZ #TestCricket #TeamIndia #Cricket",
+ "sources": ["https://www.tribuneindia.com/news/christchurch/2nd-test-day-5-rain-forces-draw-at-hagley-oval-as-india-new-zealand-series-ends-0-0", "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights", "https://icecric.news/second-india-vs-new-zealand-test-draw/"]
+}

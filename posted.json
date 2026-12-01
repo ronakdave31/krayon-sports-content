@@ -1579,5 +1579,21 @@
    "https://arseblog.news/2026/11/report-arsenal-2-2-manchester-city-inc-goals-2/",
    "https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-city-live-updates-score-goals-highlights-stats-2026-november-29"
   ]
+ },
+ {
+  "slug": "2026-12-01-pm-13-overs",
+  "series": 83,
+  "sport": "cricket",
+  "headline": "India needed 268 more. Rain gave them 13.4 overs.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-01T09:17:38Z",
+  "published": null,
+  "media_id": null,
+  "sources": [
+   "https://www.tribuneindia.com/news/christchurch/2nd-test-day-5-rain-forces-draw-at-hagley-oval-as-india-new-zealand-series-ends-0-0",
+   "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights",
+   "https://icecric.news/second-india-vs-new-zealand-test-draw/"
+  ]
  }
 ]
