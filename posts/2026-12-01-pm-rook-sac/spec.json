@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-01-pm-rook-sac",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "84 / THE BREAKDOWN",
+ "thumb": {"title": "Rook sac. Gukesh trails 4-2", "sub": "Gukesh v Sindarov · Game 6", "ghost": "Rxf3"},
+ "slides": [
+  {"type": "hero", "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 6",
+   "grey": "A rook sacrifice on move 13.",
+   "white": "Gukesh resigned on move 25.",
+   "sub": "Sindarov wins again with the black pieces to lead 4-2.",
+   "facts": [["4-2", "Sindarov leads after six games"], ["3.5", "more points he needs to win"]]},
+  {"type": "text", "kicker": "WHY IT HAPPENED", "title": "The move: 13...Rxf3",
+   "bullets": ["Sindarov went for the Hyperaccelerated Dragon",
+               "He gave up a rook for Gukesh's knight on f3",
+               "Gukesh later called 21.Qe2 \"the mistake\"",
+               "After 23.Qg4 the game lasted two more moves"],
+   "footnote": "Moves via ChessBase India and IndiaSportsHub."},
+  {"type": "bars", "kicker": "THE RACE TO 7.5", "title": "Score after Game 6",
+   "rows": [["Sindarov", "", 4, "4"], ["Gukesh", "", 2, "2"], ["Title", "", 7.5, "7.5"]],
+   "highlight_first": true, "note": "Up to 14 classical games",
+   "sub": "Four draws, then two Sindarov wins in a row."},
+  {"type": "stat", "kicker": "THE CHALLENGER'S VIEW", "big": "25",
+   "body": "moves. \"People know me; I love to sacrifice material and attack the king,\" Sindarov said.",
+   "note": "Quote via ChessBase India."},
+  {"type": "text", "kicker": "WHAT'S NEXT", "title": "Game 7 is on Wednesday",
+   "bullets": ["Starts at 7:30 pm IST on 2 December", "Sindarov has White", "Eight games left in the match", "Tiebreaks on 12 December if it ends 7-7"],
+   "question": "Can Gukesh still turn this around?"}
+ ],
+ "concept": "Game 6 was decided by one bold idea, so the hero runs the Krayon grey/white flip from cause to effect: grey for the rook sacrifice on move 13, white for Gukesh resigning on move 25, with 4-2 and the 3.5 points Sindarov still needs as facts. Slide 2 names the move, 13...Rxf3, and walks from the Dragon opening to the two errors Gukesh and the reports point to. Slide 3 repeats the race-to-7.5 bars from the Game 5 post so followers see the gap widen from 3-2 to 4-2. Then Sindarov's own 'I love to sacrifice' line on a giant 25 and a what's-next slide for Wednesday's Game 7. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "A rook sacrifice on move 13. Resignation on move 25.\n\nIn Game 6 of the World Chess Championship in Geneva, Javokhir Sindarov answered Gukesh's 1.e4 with the Hyperaccelerated Dragon and gave up a rook for a knight with 13...Rxf3. Gukesh said afterwards that 21.Qe2 was the mistake. Two moves after 23.Qg4 he resigned.\n\nSindarov has now won two games in a row and leads 4-2. First to 7.5 points takes the title. He needs 3.5 more from the last eight games.\n\n\"People know me; I love to sacrifice material and attack the king,\" Sindarov said.\n\nGame 7 is on Wednesday at 7:30 pm IST with Sindarov playing White.\n\nCan Gukesh still turn this around? Tell us below.\n\nMoves and quotes via ChessBase India and IndiaSportsHub.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://chessbase.in/news/world-championship-2026-game-6-report",
+  "https://chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-6",
+  "https://www.indiasportshub.com/articles/javokhir-sindarov-stuns-gukesh-with-25-move-win-takes-4-2-lead-in-world-championship-match",
+  "https://theopenpress.in/article/world-chess-championship-game-6-gukesh-sindarov-4-2-lead"
+ ]
+}
