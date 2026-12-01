@@ -1586,14 +1586,17 @@
   "sport": "cricket",
   "headline": "India needed 268 more. Rain gave them 13.4 overs.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-01T09:17:38Z",
-  "published": null,
-  "media_id": null,
+  "published": "2026-12-01T09:18:15Z",
+  "media_id": "18119663360125259",
   "sources": [
    "https://www.tribuneindia.com/news/christchurch/2nd-test-day-5-rain-forces-draw-at-hagley-oval-as-india-new-zealand-series-ends-0-0",
    "https://www.outlookindia.com/sports/cricket/india-vs-new-zealand-2nd-test-day-5-live-score-ind-vs-nz-2026-match-scorecard-commentary-latest-updates-highlights",
    "https://icecric.news/second-india-vs-new-zealand-test-draw/"
-  ]
+  ],
+  "reel_media_id": "18083352863467434",
+  "reel_published": "2026-12-01T09:25:00Z",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 09:18:15 UTC; not retried."
  }
 ]
