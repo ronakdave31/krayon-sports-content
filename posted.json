@@ -1598,5 +1598,25 @@
   "reel_media_id": "18083352863467434",
   "reel_published": "2026-12-01T09:25:00Z",
   "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 09:18:15 UTC; not retried."
+ },
+ {
+  "slug": "2026-12-01-pm-rook-sac",
+  "series": 84,
+  "sport": "indian",
+  "headline": "A rook sacrifice on move 13. Gukesh resigned on move 25.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-01T12:14:00Z",
+  "published": "2026-12-01T12:22:00Z",
+  "media_id": null,
+  "note": "Carousel call at 12:15 UTC returned 'Application request limit reached'; get_data (cached, no refresh on plan) could not confirm it, so NOT retried. Carousel status unknown: Ronak to check the grid. Reel published.",
+  "reel_media_id": "18313335595305035",
+  "reel_published": "2026-12-01T12:22:00Z",
+  "sources": [
+   "https://chessbase.in/news/world-championship-2026-game-6-report",
+   "https://chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-6",
+   "https://www.indiasportshub.com/articles/javokhir-sindarov-stuns-gukesh-with-25-move-win-takes-4-2-lead-in-world-championship-match",
+   "https://theopenpress.in/article/world-chess-championship-game-6-gukesh-sindarov-4-2-lead"
+  ]
  }
 ]
