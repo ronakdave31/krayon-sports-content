@@ -1659,5 +1659,25 @@
    "https://www.sentinelassam.com/sports-news/six-indian-boxers-secure-bronze-at-world-boxing-cup-finals-after-semifinal-losses",
    "https://www.newsbeep.com/au/983386/"
   ]
+ },
+ {
+  "slug": "2026-12-02-pm-wtc-path",
+  "series": 87,
+  "sport": "cricket",
+  "headline": "Two draws in New Zealand. India's final hopes rest on five Tests.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-02T08:12:00Z",
+  "published": "2026-12-02T08:15:54Z",
+  "media_id": null,
+  "reel_media_id": "18653471965006672",
+  "reel_published": "2026-12-02T08:15:54Z",
+  "note": "Carousel call at 08:15 UTC returned 'Application request limit reached'; get_data is cache-only on this plan and could not confirm it, so NOT retried. Carousel status unknown: Ronak to check the grid.",
+  "sources": [
+   "https://www.wisden.com/series/new-zealand-vs-india-m-2026/cricket-news/wtc-2025-27-standings-nz-vs-ind-2nd-test",
+   "https://www.crictracker.com/cricket-news/updated-wtc-points-table-after-rain-forces-draw-in-new-zealand-india-two-test-series-5377/",
+   "https://www.nationpress.com/sports/india-nz-wtc-hopes-hit-by-christchurch-draw",
+   "https://www.ap7am.com/en/140521/wtc-points-table-india-nz-final-hopes-take-more-dent-after-christchurch-draw"
+  ]
  }
 ]
