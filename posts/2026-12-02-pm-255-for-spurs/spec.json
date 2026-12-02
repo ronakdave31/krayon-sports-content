@@ -1,0 +1,39 @@
+{
+ "slug": "2026-12-02-pm-255-for-spurs",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "89 / THE BREAKDOWN",
+ "thumb": {"title": "Sol Campbell joins the Hall of Fame", "sub": "503 Premier League games, most of them at Spurs", "ghost": "503"},
+ "slides": [
+  {"type": "hero", "kicker": "PREMIER LEAGUE · HALL OF FAME",
+   "grey": "255 games for Spurs. 146 for Arsenal.",
+   "white": "Sol Campbell is in the Hall of Fame.",
+   "sub": "He is the 27th member. A second 2026 inductee is still to be named.",
+   "facts": [["503", "PL games"], ["19", "seasons"]]},
+  {"type": "bars", "kicker": "WHERE THE 503 CAME FROM", "title": "Four clubs, one total",
+   "rows": [["Tottenham", "1992-2001", 255, "255"], ["Arsenal", "2001-06, 2010", 146, "146"],
+            ["Portsmouth", "2006-09", 95, "95"], ["Newcastle", "2010-11", 7, "7"]],
+   "highlight_first": true,
+   "note": "Premier League games only. Club split via Wikipedia."},
+  {"type": "stat", "kicker": "THE INVINCIBLES · 2003-04", "big": "35/38",
+   "body": "Campbell played 35 of Arsenal's 38 league games in the season they went unbeaten. It was his second title in three years.",
+   "note": "Via AOL and Naija News"},
+  {"type": "stat", "kicker": "THE 500 CLUB", "big": "13",
+   "body": "Players with 500 or more Premier League games. Campbell is the 13th, with 503.",
+   "note": "Via Naija News and Wikipedia"},
+  {"type": "text", "kicker": "WHY HE GOT IN", "title": "A defender's case",
+   "bullets": ["503 league games over 19 seasons", "Two titles with Arsenal: 2002 and 2004",
+               "Unbeaten champion in 2003-04", "FA Cup winning captain with Portsmouth, 2008"],
+   "question": "Which defender should join him next?"}
+ ],
+ "concept": "The twist in Campbell's story is that a player inducted as an Arsenal Invincible played far more Premier League games for Tottenham. So the hero leads with that split, 255 against 146, in the grey/white flip, and slide 2 draws all 503 games as four bars where the Spurs bar is clearly the longest. Two big-number slides then carry the case for him (35 of 38 in the unbeaten season, one of only 13 players past 500 games) and the last slide sums it up before a question. Football green, type and bars only: no player photos, no club crests.",
+ "caption": "255 games for Spurs. 146 for Arsenal. Now Sol Campbell is in the Premier League Hall of Fame.\n\nHis induction was announced on 1 December. He is the Hall of Fame's 27th member. Campbell played 503 Premier League games over 19 seasons for Tottenham, Arsenal, Portsmouth and Newcastle. Only 13 players have reached 500.\n\nHe won the league twice with Arsenal and played 35 of their 38 games in the unbeaten 2003-04 season. A second 2026 inductee is due to be named later this week.\n\nWhich defender should join him next? Tell us below.\n\nVia Livescore, AOL, myKhel and Naija News. Club split via Wikipedia.\n\n#KrayonSports #PremierLeague #SolCampbell #Arsenal #Tottenham #HallOfFame",
+ "sources": [
+  "https://www.livescore.com/en/news/football/premier-league/invincible-forever-sol-campbell-joins-premier-league-hall-of-fame-as-arsenal-tottenham-icon-officially-inducted-into-exclusive-club-goal/",
+  "https://www.aol.co.uk/articles/wonderful-moment-ninth-arsenal-legend-103127000.html",
+  "https://www.naijanews.com/2026/12/01/sol-campbell-inducted-premier-league-hall-fame-class-2026/",
+  "https://www.mykhel.com/more-sports/december-2-sports-bulletin-dhonis-god-like-status-shastris-gambhir-dig-rain-drama-in-christchu-460633.html",
+  "https://en.wikipedia.org/wiki/Sol_Campbell",
+  "https://en.wikipedia.org/wiki/List_of_footballers_with_500_or_more_Premier_League_appearances"
+ ]
+}
