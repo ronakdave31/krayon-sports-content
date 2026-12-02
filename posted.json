@@ -1696,5 +1696,26 @@
    "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"
   ],
   "note": "Carousel call returned rate limit but post went through (confirmed via get_data)."
+ },
+ {
+  "slug": "2026-12-02-pm-255-for-spurs",
+  "series": 89,
+  "sport": "football",
+  "headline": "255 games for Spurs. 146 for Arsenal. Sol Campbell is in the Hall of Fame.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-02T17:13:00Z",
+  "published": "2026-12-02T17:16:43Z",
+  "media_id": "18148791352595803",
+  "reel_media_id": "18123385640116025",
+  "sources": [
+   "https://www.livescore.com/en/news/football/premier-league/invincible-forever-sol-campbell-joins-premier-league-hall-of-fame-as-arsenal-tottenham-icon-officially-inducted-into-exclusive-club-goal/",
+   "https://www.aol.co.uk/articles/wonderful-moment-ninth-arsenal-legend-103127000.html",
+   "https://www.naijanews.com/2026/12/01/sol-campbell-inducted-premier-league-hall-fame-class-2026/",
+   "https://www.mykhel.com/more-sports/december-2-sports-bulletin-dhonis-god-like-status-shastris-gambhir-dig-rain-drama-in-christchu-460633.html",
+   "https://en.wikipedia.org/wiki/Sol_Campbell",
+   "https://en.wikipedia.org/wiki/List_of_footballers_with_500_or_more_Premier_League_appearances"
+  ],
+  "note": "Carousel call returned rate limit but post went through (confirmed via get_data)."
  }
 ]
