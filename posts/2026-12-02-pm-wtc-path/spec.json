@@ -1,0 +1,90 @@
+{
+ "slug": "2026-12-02-pm-wtc-path",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "87 / THE TABLE",
+ "thumb": {
+  "title": "India's WTC final path",
+  "sub": "Fourth on 48.72 with five Tests left",
+  "ghost": "WTC"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD TEST CHAMPIONSHIP",
+   "grey": "Two draws in New Zealand.",
+   "white": "India's final hopes rest on five Tests.",
+   "sub": "Only the top two reach the final. India are fourth.",
+   "facts": [
+    [
+     "48.72",
+     "India's PCT"
+    ],
+    [
+     "4th",
+     "in the table"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE TOP FOUR · PCT",
+   "title": "Points percentage",
+   "rows": [
+    [
+     "South Africa",
+     "7 wins in 9",
+     77.78,
+     "77.78"
+    ],
+    [
+     "Australia",
+     "9 wins in 13",
+     69.23,
+     "69.23"
+    ],
+    [
+     "New Zealand",
+     "4 wins in 8",
+     62.5,
+     "62.50"
+    ],
+    [
+     "India",
+     "5 wins in 13",
+     48.72,
+     "48.72"
+    ]
+   ],
+   "note": "Via Wisden and CricTracker",
+   "sub": "Only the top two reach the final."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT THE DRAW COST",
+   "big": "48.72",
+   "body": "India's PCT after Christchurch, down from 50.00. New Zealand slipped too, from 66.67 to 62.50.",
+   "note": "Via Wisden and CricTracker"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT INDIA NEED",
+   "title": "One series left",
+   "bullets": [
+    "Five home Tests against Australia early in 2027",
+    "Australia sit second on 69.23",
+    "Even 5-0 may not be enough on its own",
+    "India also need to pass South Africa or NZ"
+   ],
+   "question": "Can India beat Australia 5-0?"
+  }
+ ],
+ "concept": "This is a table story, so the carousel is built like a standings board. The hero states the situation in the grey/white flip: two draws (grey) and what they leave India with (white). Slide 2 draws the top four as PCT bars with a bracket marking the two final spots, so the gap from India to the line is visible at a glance. Slide 3 isolates the one number that moved, 50.00 to 48.72. The last slide lays out the single route left and ends on a question. Cricket blue, type and shapes only: no player photos, no logos.",
+ "caption": "Two draws in New Zealand. Now India's WTC final hopes rest on five Tests.\n\nThe rain-hit draw in Christchurch dropped India's points percentage from 50.00 to 48.72. They stay fourth behind South Africa (77.78), Australia (69.23) and New Zealand (62.50). Only the top two reach the final.\n\nIndia have one series left in this cycle: five home Tests against Australia early in 2027. Even a 5-0 sweep may not be enough on its own. India would also need to finish above South Africa or New Zealand.\n\nCan India beat Australia 5-0? Tell us below.\n\nTable figures via Wisden and CricTracker.\n\n#KrayonSports #WTC #TeamIndia #TestCricket #Cricket",
+ "sources": [
+  "https://www.wisden.com/series/new-zealand-vs-india-m-2026/cricket-news/wtc-2025-27-standings-nz-vs-ind-2nd-test",
+  "https://www.crictracker.com/cricket-news/updated-wtc-points-table-after-rain-forces-draw-in-new-zealand-india-two-test-series-5377/",
+  "https://www.nationpress.com/sports/india-nz-wtc-hopes-hit-by-christchurch-draw",
+  "https://www.ap7am.com/en/140521/wtc-points-table-india-nz-final-hopes-take-more-dent-after-christchurch-draw"
+ ]
+}
