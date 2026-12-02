@@ -1,0 +1,100 @@
+{
+ "slug": "2026-12-02-am-four-finals",
+ "tag": "BOXING",
+ "sport": "indian",
+ "series": "86 / THE BREAKDOWN",
+ "thumb": {
+  "title": "4 finals. All women.",
+  "sub": "India at the World Boxing Cup Finals",
+  "ghost": "4"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD BOXING CUP FINALS · TASHKENT",
+   "grey": "12 medals for India's boxers.",
+   "white": "All four finalists are women.",
+   "sub": "Jyoti Gulia, Poonam, Saneh and Alfiya Pathan box for gold. Eight more take bronze.",
+   "facts": [
+    [
+     "4",
+     "finals, all women"
+    ],
+    [
+     "8",
+     "bronze medals"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE SEMIFINAL SPLIT",
+   "big": "0 of 5",
+   "body": "semifinals won by India's men. Rishi Singh, Jugnoo, Akash, Malsawmtluanga and Harsh Choudhary all stopped at bronze. India's women won 4 of 7.",
+   "note": "Bronze is awarded to both semifinal losers."
+  },
+  {
+   "type": "bars",
+   "kicker": "HOW THE FOUR GOT THROUGH",
+   "title": "Their semifinal scores",
+   "rows": [
+    [
+     "Jyoti Gulia",
+     "48kg · v Mexico",
+     5,
+     "5-0"
+    ],
+    [
+     "Poonam",
+     "54kg · v China",
+     5,
+     "5-0"
+    ],
+    [
+     "Alfiya Pathan",
+     "80+kg · v Kazakhstan",
+     5,
+     "5-0"
+    ],
+    [
+     "Saneh",
+     "65kg · v Poland",
+     3,
+     "3-2"
+    ]
+   ],
+   "note": "Saneh's 3-2 was a split decision."
+  },
+  {
+   "type": "text",
+   "kicker": "THE EIGHT BRONZES",
+   "title": "3 women. 5 men.",
+   "bullets": [
+    "Women: Minakshi Hooda, Sanamacha Chanu, Naina",
+    "Men: Rishi Singh, Jugnoo, Akash, Malsawmtluanga, Harsh Choudhary",
+    "Minakshi, the 48kg world champion, moved up to 51kg"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Four bouts for gold",
+   "bullets": [
+    "Jyoti won India's only gold at the World Boxing Cup in China this year",
+    "Alfiya faces Russia's Ksenia Olifirenko",
+    "Every finalist is already sure of silver"
+   ],
+   "question": "How many of the four bring home gold?"
+  }
+ ],
+ "concept": "The story is a split, so the design is a split. The hero runs the Krayon grey/white flip from the haul to the twist: grey for '12 medals for India's boxers', white for 'All four finalists are women'. Slide 2 puts a giant '0 of 5' on the men's semifinal record against the women's 4 of 7. Slide 3 is a bars chart of the four winning semifinal scores, three 5-0 bars and Saneh's shorter 3-2 split. Then the eight bronzes by name and a what's-next slide for the four gold bouts. Indian orange, type and charts only: no boxer photos, no federation or event logos.",
+ "caption": "12 medals for India's boxers in Tashkent. All four gold-medal bouts belong to the women.\n\nJyoti Gulia (48kg), Poonam (54kg) and Alfiya Pathan (80+kg) won their World Boxing Cup Finals semifinals 5-0. Saneh (65kg) edged hers 3-2 on a split decision.\n\nIndia's men went 0 for 5 in the semifinals. Rishi Singh, Jugnoo, Akash, Malsawmtluanga and Harsh Choudhary all take bronze, as do Minakshi Hooda, Sanamacha Chanu and Naina.\n\nMinakshi is the 48kg world champion but moved up to 51kg here. Jyoti won India's only gold at the World Boxing Cup in China earlier this year. Alfiya meets Russia's Ksenia Olifirenko for gold.\n\nHow many of the four bring home gold? Tell us below.\n\nResults via PTI (ThePrint, Millennium Post), The Hans India and RevSportz.\n\n#KrayonSports #Boxing #WorldBoxingCup #IndianBoxing #TeamIndia",
+ "sources": [
+  "https://theprint.in/sport/4-indian-women-boxers-sail-into-finals-of-world-boxing-cup-finals/3114294/",
+  "https://www.millenniumpost.in/sports/4-indian-women-boxers-enter-world-cup-finals-title-clashes-685349",
+  "https://www.thehansindia.com/sports/world-boxing-cup-four-indian-women-boxers-sail-into-finals-1147592",
+  "https://revsportz.in/four-indian-women-boxers-reach-world-boxing-cup-finals-in-tashkent-naina-and-harsh-win-bronze/",
+  "https://www.sentinelassam.com/sports-news/six-indian-boxers-secure-bronze-at-world-boxing-cup-finals-after-semifinal-losses",
+  "https://www.newsbeep.com/au/983386/"
+ ]
+}
