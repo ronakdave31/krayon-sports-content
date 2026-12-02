@@ -1669,15 +1669,32 @@
   "status": "published",
   "created": "2026-12-02T08:12:00Z",
   "published": "2026-12-02T08:15:54Z",
-  "media_id": null,
+  "media_id": "18104315603414044",
   "reel_media_id": "18653471965006672",
   "reel_published": "2026-12-02T08:15:54Z",
-  "note": "Carousel call at 08:15 UTC returned 'Application request limit reached'; get_data is cache-only on this plan and could not confirm it, so NOT retried. Carousel status unknown: Ronak to check the grid.",
+  "note": "Carousel call at 08:15 UTC returned 'Application request limit reached'; get_data is cache-only on this plan and could not confirm it, so NOT retried. Carousel status unknown: Ronak to check the grid. Carousel confirmed live via get_data in next run.",
   "sources": [
    "https://www.wisden.com/series/new-zealand-vs-india-m-2026/cricket-news/wtc-2025-27-standings-nz-vs-ind-2nd-test",
    "https://www.crictracker.com/cricket-news/updated-wtc-points-table-after-rain-forces-draw-in-new-zealand-india-two-test-series-5377/",
    "https://www.nationpress.com/sports/india-nz-wtc-hopes-hit-by-christchurch-draw",
    "https://www.ap7am.com/en/140521/wtc-points-table-india-nz-final-hopes-take-more-dent-after-christchurch-draw"
   ]
+ },
+ {
+  "slug": "2026-12-02-pm-456-each",
+  "series": 88,
+  "sport": "f1",
+  "headline": "Red Bull 456. McLaren 456. One race left to split them.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-02T12:13:00Z",
+  "published": "2026-12-02T12:16:01Z",
+  "media_id": "18151526317576133",
+  "reel_media_id": "18138971185708175",
+  "sources": [
+   "https://www.skysports.com/f1/news/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
+   "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"
+  ],
+  "note": "Carousel call returned rate limit but post went through (confirmed via get_data)."
  }
 ]
