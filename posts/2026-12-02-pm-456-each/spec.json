@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-02-pm-456-each",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "88 / THE GRID",
+ "thumb": {"title": "Red Bull v McLaren: 456 each", "sub": "One race decides third in F1", "ghost": "456"},
+ "slides": [
+  {"type": "hero", "kicker": "F1 · ABU DHABI FINALE",
+   "grey": "Red Bull 456. McLaren 456.",
+   "white": "One race left to split them.",
+   "sub": "Third place is reported to be worth about $10m more than fourth.",
+   "facts": [["456", "points each"], ["4 v 3", "race wins"]]},
+  {"type": "bars", "kicker": "CONSTRUCTORS · TOP FOUR", "title": "Level on points",
+   "rows": [["Mercedes", "champions", 709, "709"], ["Ferrari", "second", 531, "531"],
+            ["Red Bull", "4 wins", 456, "456"], ["McLaren", "3 wins", 456, "456"]],
+   "note": "Via Sky Sports and The National"},
+  {"type": "stat", "kicker": "WHY THIRD MATTERS", "big": "$10m",
+   "body": "The reported gap between third and fourth in prize money. The final order also sets wind tunnel time for 2027.",
+   "note": "Reported estimate. F1 does not publish prize money."},
+  {"type": "bars", "kicker": "DRIVERS · THIRD PLACE", "title": "Eight points, three drivers",
+   "rows": [["Russell", "Mercedes", 282, "282"], ["Hamilton", "Ferrari", 275, "275"],
+            ["Norris", "McLaren", 274, "274"]],
+   "note": "Russell is safe with a top-two finish"},
+  {"type": "text", "kicker": "HOW IT IS DECIDED", "title": "Sunday at Yas Marina",
+   "bullets": ["More points on Sunday takes third", "Still level? Best results decide it",
+               "Red Bull lead now on race wins", "Russell needs a top-two finish to be safe"],
+   "question": "Red Bull or McLaren: who takes third?"}
+ ],
+ "concept": "This is a tie story, so the whole carousel is built around one repeated number. The hero puts 456 next to 456 in the grey/white flip and states what one race has to settle. Slide 2 draws the constructors' top four as bars where the last two are exactly the same length, so the tie reads before any text. Slide 3 isolates why it matters with one big figure, the reported $10m. Slide 4 adds the drivers' version of the same fight, then the last slide explains the rules and ends on a question. F1 red, type and shapes only: no driver photos, no team logos.",
+ "caption": "Red Bull 456. McLaren 456. One race left to split them.\n\nThe Abu Dhabi Grand Prix ends the 2026 season this weekend and third place in the constructors' championship is still a dead heat. Red Bull hold it now only on countback, with four race wins to McLaren's three. Whoever scores more on Sunday takes third. Reports put that place at about $10m more in prize money than fourth.\n\nThe drivers have their own fight for third: George Russell 282, Lewis Hamilton 275, Lando Norris 274. A top-two finish makes it Russell's.\n\nRed Bull or McLaren: who takes third? Tell us below.\n\nStandings via Sky Sports and The National.\n\n#KrayonSports #F1 #AbuDhabiGP #Formula1 #RedBull #McLaren",
+ "sources": [
+  "https://www.skysports.com/f1/news/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
+  "https://www.thenationalnews.com/sport/f1/2026/12/01/abu-dhabi-f1-permutations-russell-hamilton-and-norris-in-battle-of-the-brits-to-finish-third/"
+ ]
+}
