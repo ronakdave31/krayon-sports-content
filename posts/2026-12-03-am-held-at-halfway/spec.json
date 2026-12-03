@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-03-am-held-at-halfway",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "90 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Gukesh pressed. Sindarov held.",
+  "sub": "Gukesh v Sindarov · Game 7",
+  "ghost": "4.5"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 7",
+   "grey": "Gukesh pressed for 48 moves with Black.",
+   "white": "Sindarov held. Draw.",
+   "sub": "Halfway through the match, the gap is still two points.",
+   "facts": [
+    [
+     "4.5-2.5",
+     "Sindarov leads after seven games"
+    ],
+    [
+     "3",
+     "more points he needs to win"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT ENDED LEVEL",
+   "title": "A new opening. Same gap.",
+   "bullets": [
+    "Gukesh switched to the French Defence",
+    "Sindarov chose the Exchange line, 3.exd5",
+    "Gukesh traded queens and kept pushing",
+    "Sindarov gave up a bishop to stop the f-pawn"
+   ],
+   "footnote": "Moves via ChessBase and The Tribune."
+  },
+  {
+   "type": "bars",
+   "kicker": "THE RACE TO 7.5",
+   "title": "Score after Game 7",
+   "rows": [
+    [
+     "Sindarov",
+     "",
+     4.5,
+     "4.5"
+    ],
+    [
+     "Gukesh",
+     "",
+     2.5,
+     "2.5"
+    ],
+    [
+     "Title",
+     "",
+     7.5,
+     "7.5"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "14 classical games",
+   "sub": "Four draws, two Sindarov wins, then a draw."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE CHAMPION'S VIEW",
+   "big": "7",
+   "body": "games left. \"It almost feels like zugzwang,\" Gukesh said of the endgame.",
+   "note": "Quote via ChessBase."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 8 is tonight",
+   "bullets": [
+    "Starts at 7:30 pm IST",
+    "Gukesh has White",
+    "He has White in four of the last seven games",
+    "Rest days on 5 and 9 December"
+   ],
+   "question": "Can Gukesh win with White tonight?"
+  }
+ ],
+ "concept": "Game 7 was a fight that changed nothing on the scoreboard, so the hero runs the Krayon grey/white flip from effort to outcome: grey for Gukesh pressing for 48 moves with Black, white for the flat 'Sindarov held. Draw.' with 4.5-2.5 and the 3 points Sindarov still needs as facts. Slide 2 explains why it ended level, from Gukesh's switch to the French to Sindarov giving back a bishop to stop the f-pawn. Slide 3 repeats the race-to-7.5 bars from the Game 5 and 6 posts so followers see the gap hold at two at the halfway mark. Then a giant 7 for the games left with Gukesh's 'zugzwang' line, and a what's-next slide for tonight's Game 8 with Gukesh on White. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Gukesh pressed for 48 moves. Sindarov didn't crack.\n\nIn Game 7 of the World Chess Championship in Geneva, Gukesh switched to the French Defence with Black. He traded queens and kept pushing in the endgame. Sindarov gave up a bishop to stop the f-pawn and held the draw on move 48.\n\n\"It almost feels like zugzwang,\" Gukesh said of the endgame.\n\nSindarov leads 4.5-2.5 at the halfway mark. First to 7.5 takes the title, so he needs 3 more points from the last seven games.\n\nGame 8 is tonight at 7:30 pm IST. Gukesh has White in four of the remaining seven games, starting tonight.\n\nCan Gukesh win with White tonight? Tell us below.\n\nMoves and quotes via ChessBase and The Tribune.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://en.chessbase.com/post/world-championship-2026-7",
+  "https://www.tribuneindia.com/news/sports/sindarov-weathers-gukeshs-french-storm-in-game-7-keeps-two-point-lead-at-halfway-mark",
+  "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
+ ]
+}
