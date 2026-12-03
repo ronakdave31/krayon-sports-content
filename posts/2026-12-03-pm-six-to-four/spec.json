@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-03-pm-six-to-four",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "91 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Six clear Sunday. Four clear now.",
+  "sub": "Brentford 1-1 Arsenal: why the lead is shrinking",
+  "ghost": "1-1"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "PREMIER LEAGUE · BRENTFORD",
+   "grey": "Six points clear on Sunday.",
+   "white": "Four points clear on Wednesday.",
+   "sub": "Arsenal led Brentford until the 88th minute. Then Ouattara.",
+   "facts": [
+    [
+     "1-1",
+     "Brentford v Arsenal"
+    ],
+    [
+     "4",
+     "points clear now"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "One goal, one late reply",
+   "bullets": [
+    "29' Eze puts Arsenal ahead",
+    "Odegaard hits the post",
+    "Kelleher denies Merino up close",
+    "88' Ouattara levels for Brentford"
+   ],
+   "footnote": "Match details via Flashscore, beIN SPORTS and Daily Waadaa."
+  },
+  {
+   "type": "bars",
+   "kicker": "THE CHASING PACK CLOSES IN",
+   "title": "Points after 13 games",
+   "rows": [
+    [
+     "Arsenal",
+     "1st · drew 1-1 at Brentford",
+     30,
+     "30"
+    ],
+    [
+     "Man City",
+     "2nd · beat Leeds 2-0",
+     26,
+     "26"
+    ],
+    [
+     "Liverpool",
+     "3rd · beat Sunderland 2-1",
+     25,
+     "25"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Table via Daily Waadaa and Social News XYZ"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT SLIPPED",
+   "big": "3+",
+   "body": "Expected goals for Arsenal at Brentford. They scored once.",
+   "note": "xG via beIN SPORTS and Yahoo Sports"
+  },
+  {
+   "type": "text",
+   "kicker": "THE RUN",
+   "title": "Three league draws in a row",
+   "bullets": [
+    "Four straight draws in all competitions",
+    "The lead was six after Sunday's 2-2 with City",
+    "City ended a five-game winless run"
+   ],
+   "question": "Can Arsenal stay top until Christmas?"
+  }
+ ],
+ "concept": "The story is a lead that shrank in three days, so the hero runs the grey/white flip on one repeated phrase: grey sets Sunday (six points clear), white lands Wednesday (four points clear), and the matching wording makes the drop jump out. Slide 2 is a short timeline from Eze's opener to Ouattara's 88th-minute equaliser. Slide 3 turns the top three into bars, 30 against 26 and 25, so the chasing pack visibly closes in. Then the 'why' on a giant 3+: more than three expected goals and only one scored. The last slide frames the run of draws before the question. Football green, type and shapes only: no player photos, no club or league logos.",
+ "caption": "Six points clear on Sunday. Four points clear on Wednesday.\n\nEberechi Eze put Arsenal ahead at Brentford on 29 minutes. Martin Odegaard hit the post and Caoimhin Kelleher saved from Mikel Merino up close. Then Dango Ouattara equalised on 88 minutes. 1-1.\n\nThat is three Premier League draws in a row for Arsenal and four in all competitions. Arsenal created more than 3 expected goals and scored once. \"We lost two points, it's clear,\" said Mikel Arteta.\n\nThe chasers did not slip. Man City beat Leeds 2-0 to end a five-game winless run. Liverpool won 2-1 against Sunderland in stoppage time. After 13 games it is Arsenal 30, City 26, Liverpool 25.\n\nCan Arsenal stay top until Christmas? Tell us below.\n\nMatch details via Flashscore, beIN SPORTS, Yahoo Sports, Daily Waadaa and Social News XYZ.\n\n#KrayonSports #PremierLeague #Arsenal #BRENTARS #TitleRace",
+ "sources": [
+  "https://www.flashscoreusa.com/news/we-are-very-disappointed-arteta-left-frustrated-as-arsenal-held-to-draw-again/WCzQPx9U/",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/brentford-1-1-arsenal-ouattara-snatches-dramatic-late-point-2026-12-02",
+  "https://sports.yahoo.com/soccer/articles/brentford-1-arsenal-1-match-223345583.html",
+  "https://www.dailywaadaa.com/football/2026/12/03/haaland-reaches-milestone-as-man-city-get-back-to-winning-ways-arsenals-lead-cut",
+  "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win/",
+  "https://www.arabnews.com/football/haaland-reaches-100-home-goals-as-manchester-city-return-to-winning-ways-3014996"
+ ]
+}

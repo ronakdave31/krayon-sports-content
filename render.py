@@ -222,6 +222,8 @@ def slide_bars(c, s):
     rows = s["rows"]
     vmax = max(r[2] for r in rows)
     bx, bmax, rh = 330, 520, 66
+    if any(len(r) > 1 and r[1] for r in rows) and len(rows) <= 6:
+        rh = 84   # room for the subtitle line under each name
     hl = s.get("highlight_first", False)
     ys = []
     for i, r in enumerate(rows):
