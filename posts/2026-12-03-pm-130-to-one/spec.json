@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-03-pm-130-to-one",
+ "tag": "MOTORSPORT",
+ "sport": "motorsport",
+ "series": "93 / THE BREAKDOWN",
+ "thumb": {"title": "130+ applied. One Indian won.", "sub": "Atiqa Mir makes FIA history", "ghost": "1"},
+ "slides": [
+  {"type": "hero", "kicker": "MOTORSPORT · FIA GIRLS ON TRACK",
+   "grey": "More than 130 girls applied.",
+   "white": "India's Atiqa Mir came out on top.",
+   "sub": "The first Asian winner of the FIA Rising Stars junior category.",
+   "facts": [["130+", "applications"], ["9", "finalists"]]},
+  {"type": "bars", "kicker": "HOW THE FIELD SHRANK", "title": "From 130 to one",
+   "rows": [["Applied", "worldwide", 130, "130+"], ["Finalists", "3-day camp", 9, "9"], ["Winner", "Atiqa Mir", 1, "1"]],
+   "highlight_first": false,
+   "note": "Via Kashmir Observer and The Logical Indian"},
+  {"type": "text", "kicker": "THREE DAYS IN CREMONA, ITALY", "title": "What the FIA tested",
+   "bullets": ["Physical fitness", "Mental strength", "Technical theory", "Race simulations on track"],
+   "footnote": "Some sessions ran in sub-zero temperatures"},
+  {"type": "stat", "kicker": "WHAT SHE WINS", "big": "1 year",
+   "body": "of FIA financial support for her karting career. Girls on Track was launched in 2018 to find future women drivers.",
+   "note": "The FIA has not published the amount."},
+  {"type": "text", "kicker": "ALREADY ON THE MAP", "title": "Her 2026 so far",
+   "bullets": ["6th in her first FIA Karting World Championship race", "Pole and wins at a COTFA round in Greece", "Now the first Asian Rising Stars winner", "Next goal: Formula 1"],
+   "question": "Can she be India's first woman in F1?"}
+ ],
+ "concept": "This is a selection story, so the visual device is a funnel told as bars. The hero flips from the crowd (more than 130 applicants, grey) to the one name that came out (white). Slide 2 draws 130, 9 and 1 as bars on the same scale, so the winner's bar is a sliver and the scale of the cut reads before any words. Slide 3 lists what the three days in Cremona actually tested, slide 4 isolates the prize with one big figure, and the last slide puts the win in her 2026 run and ends on a question about Formula 1. Motorsport red, type and shapes only: no photo of the driver, no FIA or team logos.",
+ "caption": "More than 130 girls applied. Atiqa Mir came out on top.\n\nIndia's Atiqa Mir has won the junior category of the 2026 FIA Girls on Track Rising Stars programme, the first Asian to do it. Nine finalists went through a three-day assessment at the Cremona Circuit in Italy: fitness, mental strength, theory and race simulations, some of it in sub-zero cold.\n\nHer prize is one year of FIA financial support for her karting career. This season she has already finished sixth in her first FIA Karting World Championship race. Her goal is Formula 1.\n\nCan she become India's first woman in F1? Tell us below.\n\nDetails via Kashmir Observer, Greater Kashmir and The Logical Indian.\n\n#KrayonSports #Motorsport #AtiqaMir #Karting #WomenInMotorsport",
+ "sources": [
+  "https://kashmirobserver.net/2026/12/02/atiqa-mir-bags-fia-2026-rising-star-award-creates-history-for-asia/",
+  "https://thelogicalindian.com/atiqa-mir-asias-first-fia-rising-star-136122/",
+  "https://www.greaterkashmir.com/sports/atiqa-mir-becomes-first-asian-to-win-fia-girls-on-track-rising-star-award-12861393",
+  "https://newsonair.gov.in/index.php/category/sports/"
+ ]
+}
