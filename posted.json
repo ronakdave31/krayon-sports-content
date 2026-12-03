@@ -1735,5 +1735,27 @@
    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7"
   ],
   "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it posted; not retried."
+ },
+ {
+  "slug": "2026-12-03-pm-six-to-four",
+  "series": 91,
+  "sport": "football",
+  "headline": "Six points clear on Sunday. Four points clear on Wednesday.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-03T08:15:00Z",
+  "published": "2026-12-03T08:16:00Z",
+  "media_id": "18245153035316330",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 08:16:00 UTC; not retried.",
+  "reel_media_id": "18124384468949361",
+  "reel_published": "2026-12-03T08:17:13Z",
+  "sources": [
+   "https://www.flashscoreusa.com/news/we-are-very-disappointed-arteta-left-frustrated-as-arsenal-held-to-draw-again/WCzQPx9U/",
+   "https://www.beinsports.com/en-us/soccer/premier-league/articles/brentford-1-1-arsenal-ouattara-snatches-dramatic-late-point-2026-12-02",
+   "https://sports.yahoo.com/soccer/articles/brentford-1-arsenal-1-match-223345583.html",
+   "https://www.dailywaadaa.com/football/2026/12/03/haaland-reaches-milestone-as-man-city-get-back-to-winning-ways-arsenals-lead-cut",
+   "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win/",
+   "https://www.arabnews.com/football/haaland-reaches-100-home-goals-as-manchester-city-return-to-winning-ways-3014996"
+  ]
  }
 ]
