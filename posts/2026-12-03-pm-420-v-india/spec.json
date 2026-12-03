@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-03-pm-420-v-india",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "92 / THE BREAKDOWN",
+ "thumb": {
+  "title": "420 runs v India. Now the ODIs.",
+  "sub": "Sonal Dinusha: Sri Lanka's new ODI pick",
+  "ghost": "420"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SRI LANKA SQUAD · INDIA TOUR",
+   "grey": "420 runs against India in two Tests.",
+   "white": "Now Sri Lanka want him in the ODIs.",
+   "sub": "Sonal Dinusha gets a first ODI call-up for the India series.",
+   "facts": [["420", "runs in 4 innings v India"], ["140", "batting average"]]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE AUGUST SERIES",
+   "title": "His four innings v India",
+   "rows": [
+    ["Colombo", "2nd Test · not out", 133, "133*"],
+    ["Colombo", "2nd Test", 103, "103"],
+    ["Galle", "1st Test", 100, "100"],
+    ["Galle", "1st Test", 84, "84"]
+   ],
+   "highlight_first": true,
+   "note": "Scores via CricTracker and Gulf News"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT WORKED",
+   "big": "173",
+   "body": "Of his 420 runs came from sweep shots against India's spinners.",
+   "note": "Sweep figure as reported by Outlook India"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT CHANGED",
+   "title": "India won the series. He saved a Test.",
+   "bullets": [
+    "India won in Galle for a 1-0 series win",
+    "Sri Lanka followed on in Colombo and drew",
+    "Dinusha made 103 and 133* in that Test"
+   ],
+   "footnote": "Via Outlook India, Gulf News and Chase Your Sport."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Three ODIs from December 13",
+   "bullets": [
+    "Visakhapatnam, Bengaluru, Ahmedabad",
+    "Nissanka returns after a hamstring injury",
+    "Hasaranga is back in the ODI side",
+    "Dinusha is in the ODI squad only"
+   ],
+   "question": "Can India's spinners stop him this time?"
+  }
+ ],
+ "concept": "The story is one number following a player into a new format, so 420 leads everything: the hero runs the grey/white flip (grey: what he did to India in Tests, white: Sri Lanka now picking him for ODIs) with 420 and 140 as the fact pair. Slide 2 turns his four innings into bars, three of them crossing 100, so the run of hundreds reads at a glance. Slide 3 is the 'why' on a giant 173: the sweep runs that broke India's spin plan. Slide 4 keeps it honest (India still won the series) and slide 5 points at the three ODIs and the question for India's spinners. Cricket blue, type and shapes only: no player photos, no board logos.",
+ "caption": "420 runs against India in two Tests. Now Sri Lanka want him in the ODIs.\n\nSonal Dinusha has a first ODI call-up for the India tour. In August he made 100 and 84 in Galle then 103 and 133 not out in Colombo. That is 420 runs at an average of 140.\n\nThe weapon was the sweep. Outlook India reported that 173 of his 420 runs came from sweeps against India's spinners. India still won the series 1-0 but his twin hundreds saved Sri Lanka in Colombo after they followed on.\n\nKusal Mendis captains. Pathum Nissanka returns from a hamstring injury and Wanindu Hasaranga is back in the ODI side. The ODIs are on December 13, 16 and 19 in Visakhapatnam, Bengaluru and Ahmedabad.\n\nCan India's spinners stop him this time? Tell us below.\n\nSquad via ThePapare and The Tribune (ANI). Series figures via CricTracker, Gulf News, Outlook India and Chase Your Sport.\n\n#KrayonSports #INDvSL #SonalDinusha #TeamIndia #Cricket",
+ "sources": [
+  "https://www.thepapare.com/nissanka-and-hasaranga-return-as-sri-lanka-name-odi-and-t20i-squads-for-india-series",
+  "https://www.tribuneindia.com/news/sports/sl-announce-squad-for-india-white-ball-tour-dinusha-gets-maiden-odi-call-up-nissanka-returns",
+  "https://www.crictracker.com/cricket-news/pujara-compares-dinusha-to-sangakkara-and-jayawardene-after-series-brilliance-8333/",
+  "https://gulfnews.com/sport/cricket/who-is-sonal-dinusha-is-the-star-who-stunned-india-sri-lankas-next-big-thing-1.500654830",
+  "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-test-series-2026-sonal-dinusha-preparations-explained",
+  "https://www.chaseyoursport.com/test-cricket/sonal-dinusha-420-runs-3-centuries-india-test-series-2026/13146",
+  "https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178"
+ ]
+}
