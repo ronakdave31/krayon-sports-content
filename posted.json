@@ -1780,5 +1780,26 @@
    "https://www.chaseyoursport.com/test-cricket/sonal-dinusha-420-runs-3-centuries-india-test-series-2026/13146",
    "https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178"
   ]
+ },
+ {
+  "slug": "2026-12-03-pm-130-to-one",
+  "series": 93,
+  "sport": "motorsport",
+  "headline": "More than 130 girls applied. India's Atiqa Mir came out on top.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-03T17:15:00Z",
+  "published": null,
+  "media_id": null,
+  "carousel_status": "unconfirmed",
+  "note": "Carousel call at 17:15 UTC returned 'Application request limit reached'. get_data only had a cached copy (missing even the 12:18 reel), so it could not confirm; not retried. Ronak to check the grid. Reel published fine.",
+  "reel_media_id": "17919206244511152",
+  "reel_published": "2026-12-03T17:16:00Z",
+  "sources": [
+   "https://kashmirobserver.net/2026/12/02/atiqa-mir-bags-fia-2026-rising-star-award-creates-history-for-asia/",
+   "https://thelogicalindian.com/atiqa-mir-asias-first-fia-rising-star-136122/",
+   "https://www.greaterkashmir.com/sports/atiqa-mir-becomes-first-asian-to-win-fia-girls-on-track-rising-star-award-12861393",
+   "https://newsonair.gov.in/index.php/category/sports/"
+  ]
  }
 ]
