@@ -1757,5 +1757,28 @@
    "https://www.socialnews.xyz/2026/12/02/arsenals-premier-league-lead-cut-to-four-points-as-man-city-liverpool-win/",
    "https://www.arabnews.com/football/haaland-reaches-100-home-goals-as-manchester-city-return-to-winning-ways-3014996"
   ]
+ },
+ {
+  "slug": "2026-12-03-pm-420-v-india",
+  "series": 92,
+  "sport": "cricket",
+  "headline": "420 runs against India in two Tests. Now Sri Lanka want him in the ODIs.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-03T12:15:00Z",
+  "published": "2026-12-03T12:17:03Z",
+  "media_id": "18018656166003180",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 12:17:03 UTC; not retried.",
+  "reel_media_id": "18032231594858196",
+  "reel_published": "2026-12-03T12:19:00Z",
+  "sources": [
+   "https://www.thepapare.com/nissanka-and-hasaranga-return-as-sri-lanka-name-odi-and-t20i-squads-for-india-series",
+   "https://www.tribuneindia.com/news/sports/sl-announce-squad-for-india-white-ball-tour-dinusha-gets-maiden-odi-call-up-nissanka-returns",
+   "https://www.crictracker.com/cricket-news/pujara-compares-dinusha-to-sangakkara-and-jayawardene-after-series-brilliance-8333/",
+   "https://gulfnews.com/sport/cricket/who-is-sonal-dinusha-is-the-star-who-stunned-india-sri-lankas-next-big-thing-1.500654830",
+   "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-test-series-2026-sonal-dinusha-preparations-explained",
+   "https://www.chaseyoursport.com/test-cricket/sonal-dinusha-420-runs-3-centuries-india-test-series-2026/13146",
+   "https://www.etvbharat.com/en/sports/india-next-series-2026-check-indian-cricket-team-full-schedule-for-rest-of-season-enn26120201178"
+  ]
  }
 ]
