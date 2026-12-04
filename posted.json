@@ -1820,5 +1820,24 @@
    "https://thefederal.com/sports/cricket/ipl-2027-auction-final-list-264882",
    "https://crickettimes.com/2026/12/bcci-shortlists-282-players-for-ipl-2027-auction-ben-stokes-among-the-prominent-names/"
   ]
+ },
+ {
+  "slug": "2026-12-04-pm-four-from-six",
+  "series": 95,
+  "sport": "indian",
+  "headline": "Gukesh had White and a rare 2.b3. Draw in 41 moves. Six games left.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-04T08:18:00Z",
+  "published": "2026-12-04T08:22:00Z",
+  "media_id": null,
+  "carousel_status": "unconfirmed: create_carousel_post returned 'Application request limit reached' at ~08:19Z; get_data (cache only) inconclusive; not retried",
+  "reel_media_id": "18102114734216396",
+  "sources": [
+   "https://chessbase.in/news/world-championship-2026-game-8-report",
+   "https://www.tribuneindia.com/news/sports/world-chess-championship-another-draw-in-game-8-sindarov-keeps-5-3-lead/amp/?utm=relatedarticles",
+   "https://www.gazeta.uz/en/2026/12/04/sindarov-gukesh-8/",
+   "https://www.mykhel.com/news/sports-bulletin-december-4-ipl-2027-auction-gukesh-draws-world-chess-championship-bangladesh-players-460787.html"
+  ]
  }
 ]
