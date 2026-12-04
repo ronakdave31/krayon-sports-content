@@ -1,0 +1,85 @@
+{
+ "slug": "2026-12-04-pm-four-silvers",
+ "tag": "BOXING",
+ "sport": "indian",
+ "series": "96 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Four finals. Four silvers.",
+  "sub": "India's women boxers · No gold this time",
+  "ghost": "0"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD BOXING CUP FINALS · TASHKENT",
+   "grey": "Nine golds at home last year.",
+   "white": "Four finals in Tashkent. No gold.",
+   "sub": "India's women reached four finals. All four ended in silver.",
+   "facts": [
+    [
+     "12",
+     "medals from 17 boxers"
+    ],
+    [
+     "4-8",
+     "silver and bronze, no gold"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE FOUR FINALS",
+   "title": "One split decision. Three clear losses.",
+   "bullets": [
+    "Jyoti Gulia (48kg) lost 2-3 to Uzbekistan's Farzona Fozilova",
+    "Poonam (54kg) lost 0-5 to Thailand's Natnicha Chongprongklang",
+    "Saneh (65kg) lost 0-5 to home favourite Navbakhor Khamidova",
+    "Alfiya Pathan (80+kg) lost 0-4 to Russia's Kseniia Olifirenko"
+   ],
+   "footnote": "Scores via Daily Excelsior and Nation Press."
+  },
+  {
+   "type": "bars",
+   "kicker": "LAST YEAR VS THIS YEAR",
+   "title": "Medals: Greater Noida vs Tashkent",
+   "rows": [
+    [
+     "2025 · HOME",
+     "20 boxers · 9 gold",
+     20,
+     "20"
+    ],
+    [
+     "2026 · AWAY",
+     "17 boxers · 0 gold",
+     12,
+     "12"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Via The Tribune, Outlook, Daily Excelsior"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT LOOKS DIFFERENT",
+   "title": "A test of depth, away from home",
+   "bullets": [
+    "The federation called it a test of bench strength",
+    "Last year India hosted. This time Uzbekistan did",
+    "Uzbek boxers beat two of the four finalists",
+    "Still, 12 of India's 17 boxers made the podium"
+   ],
+   "question": "Is four silvers a setback or a good sign?"
+  }
+ ],
+ "concept": "The story is a contrast between two Cup Finals, so the post is built as a before and after. The hero uses the Krayon grey/white flip: last year's nine home golds in grey, this year's four finals and no gold in white, with 12 medals and the 4-8 silver/bronze split as facts. Slide 2 lists the four finals with their judges' scores so fans see how close (2-3) or clear (0-5) each one was. Slide 3 is a two-bar comparison of medals at home in Greater Noida (20) versus away in Tashkent (12), with boxers and golds under each bar. The last slide gives the why in plain facts (a bench-strength test, away from home, Uzbek hosts beat two finalists, 12 of 17 still medalled) and ends on the comment question. Indian orange, type and shapes only: no boxer photos, no federation or event logos.",
+ "caption": "Four finals. Four silvers. No gold.\n\nIndia reached four finals at the World Boxing Cup Finals in Tashkent, all through its women. All four lost.\n\nJyoti Gulia (48kg) came closest, losing 2-3 on a split decision to Uzbekistan's Farzona Fozilova. Poonam (54kg) and Saneh (65kg) both lost 0-5 and Alfiya Pathan (80+kg) lost 0-4.\n\nIndia still came home with 12 medals from 17 boxers: 4 silver and 8 bronze. The boxing federation called the event a test of bench strength.\n\nLast year India hosted the Cup Finals in Greater Noida and won 9 golds from 20 boxers. This time Uzbekistan were the hosts and their boxers beat two of India's four finalists.\n\nIs four silvers a setback or a good sign? Tell us below.\n\nResults via Daily Excelsior and Nation Press. 2025 figures via The Tribune and Outlook India.\n\n#KrayonSports #Boxing #WorldBoxingCup #IndianBoxing #TeamIndia",
+ "sources": [
+  "https://www.dailyexcelsior.com/jyoti-saneh-alfiya-poonam-win-silver-in-world-boxing-cup-finals/",
+  "https://www.nationpress.com/sports/indias-12-medal-haul-at-world-boxing-cup-finals",
+  "https://www.devdiscourse.com/article/sports-games/4016010-jyoti-saneh-alfiya-and-poonam-clinch-silver-as-indias-next-line-of-boxing-talent-shines-at-world-boxing-cup-finals-with-12",
+  "https://newstodaynet.com/2026/12/04/indian-women-boxers-win-four-world-cup-silvers/",
+  "https://www.tribuneindia.com/news/sports/world-boxing-cup-finals-2025-india-scripts-history-with-9-gold-medals-as-women-lead-sensational-final-day",
+  "https://www.outlookindia.com/sports/others/india-at-world-boxing-cup-finals-2025-nikhat-zareen-gold-medal-tally-match-report"
+ ]
+}
