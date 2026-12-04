@@ -676,7 +676,7 @@ def main(spec_path):
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", mp4]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     WHIP = 0.3
-    cover_t = starts[1] + min(scenes[1].dur - 0.4, 2.8)
+    cover_t = starts[1] + scenes[1].dur - 0.5   # late in the hero scene so count-ups have finished
     for f in range(int(total * FPS)):
         t = f / FPS
         i = max(k for k, s in enumerate(starts) if s <= t)

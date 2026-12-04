@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-04-am-282-for-66",
+ "tag": "IPL BUSINESS",
+ "sport": "business",
+ "series": "94 / THE BREAKDOWN",
+ "thumb": {
+  "title": "282 players. Only 66 spots.",
+  "sub": "IPL 2027 auction pool is out",
+  "ghost": "66"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "IPL 2027 AUCTION · DEC 16 · GOA",
+   "grey": "1,220 signed up.",
+   "white": "282 made the list. Only 66 get bought.",
+   "sub": "The final auction pool is out.",
+   "facts": [
+    [
+     "282",
+     "players in the pool"
+    ],
+    [
+     "66",
+     "squad slots to fill"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE FUNNEL",
+   "title": "From 1,220 names to 66 spots",
+   "rows": [
+    [
+     "Registered",
+     "players who signed up",
+     1220,
+     "1,220"
+    ],
+    [
+     "Shortlisted",
+     "the final auction pool",
+     282,
+     "282"
+    ],
+    [
+     "Slots",
+     "spots teams can fill",
+     66,
+     "66"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Figures via Free Press Journal and Cricket Times"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHO IS IN THE POOL",
+   "big": "196",
+   "body": "Of the 282 are uncapped Indians. Only 12 Indians in the pool have played for India.",
+   "note": "Player split via The Federal and Free Press Journal"
+  },
+  {
+   "type": "text",
+   "kicker": "WHERE THE FIGHT IS",
+   "title": "41 spots. 208 Indians.",
+   "bullets": [
+    "25 of the 66 slots are for overseas players",
+    "74 overseas players are in the pool",
+    "25 players start at the top base price of Rs 2 crore",
+    "Ben Stokes is one of them"
+   ],
+   "footnote": "Via The Federal, Free Press Journal and Cricket Times."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "The hammer falls on December 16",
+   "bullets": [
+    "Teams can buy at most 66 of the 282",
+    "So at least 216 will go unsold",
+    "196 players start at the lowest base of Rs 30 lakh"
+   ],
+   "question": "Which uncapped Indian goes big this year?"
+  }
+ ],
+ "concept": "The story is a funnel, so the whole carousel narrows: the hero runs the grey/white flip (grey: 1,220 signed up, white: 282 made it, only 66 get bought) with 282 and 66 as the fact pair. Slide 2 draws the funnel as three shrinking gold bars so the cut from 1,220 to 66 is felt before it is read. Slide 3 puts a giant 196 on the real character of this pool: uncapped Indians. Slide 4 explains where the competition is tightest (41 Indian spots for 208 Indians, 25 overseas spots for 74) and slide 5 lands on the maths of the day itself and a question for fans. Business gold, type and shapes only: no player photos, no team or league logos.",
+ "caption": "1,220 signed up. 282 made the list. Only 66 get bought.\n\nThe BCCI has released the final pool for the IPL 2027 auction in Goa on December 16. Of the 282 players, 208 are Indian and 74 are from overseas.\n\nThe pool is built on uncapped Indians: 196 of them. Only 12 Indians on the list have played for India. With 25 of the 66 slots set aside for overseas players, 41 spots are left for 208 Indians.\n\nAt the top, 25 players start at the Rs 2 crore base price, Ben Stokes among them. At the bottom, 196 start at Rs 30 lakh. However the bidding goes, at least 216 names will go unsold.\n\nWhich uncapped Indian goes big this year? Tell us below.\n\nFigures via The Federal, Free Press Journal and Cricket Times.\n\n#KrayonSports #IPL2027 #IPLAuction #IPL #Cricket",
+ "sources": [
+  "https://www.freepressjournal.in/sports/ipl-2027-auction-final-list-from-1220-registrations-to-282-finalists-uncapped-indians-dominate-player-pool",
+  "https://thefederal.com/sports/cricket/ipl-2027-auction-final-list-264882",
+  "https://crickettimes.com/2026/12/bcci-shortlists-282-players-for-ipl-2027-auction-ben-stokes-among-the-prominent-names/"
+ ]
+}
