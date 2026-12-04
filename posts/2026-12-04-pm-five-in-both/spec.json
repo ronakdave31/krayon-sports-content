@@ -1,0 +1,90 @@
+{
+ "slug": "2026-12-04-pm-five-in-both",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "97 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Two squads. Only five in both.",
+  "sub": "Gill leads ODIs · Iyer leads T20Is",
+  "ghost": "5"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INDIA v SRI LANKA · SQUADS NAMED",
+   "grey": "Two formats. Two captains.",
+   "white": "Only five players are in both squads.",
+   "sub": "Shubman Gill leads the ODI side. Shreyas Iyer leads the T20Is.",
+   "facts": [
+    [
+     "25",
+     "players across two squads"
+    ],
+    [
+     "5",
+     "picked for both"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "HOW THE 30 PLACES SPLIT",
+   "title": "Two squads of 15, one small overlap",
+   "rows": [
+    [
+     "ODI ONLY",
+     "Gill, Rohit, Kohli, Rahul...",
+     10,
+     "10"
+    ],
+    [
+     "IN BOTH",
+     "Iyer, Kishan + 3 pacers",
+     5,
+     "5"
+    ],
+    [
+     "T20I ONLY",
+     "Tilak, Abhishek, Sooryavanshi...",
+     10,
+     "10"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Squads via myKhel, India.com, Khel Now"
+  },
+  {
+   "type": "text",
+   "kicker": "WHO'S IN, WHO'S OUT",
+   "title": "New faces in, big names out",
+   "bullets": [
+    "Sanju Samson and Bhuvneshwar Kumar are dropped from the T20Is",
+    "Prabhsimran Singh comes in as a keeper option",
+    "Teenage opener Vaibhav Sooryavanshi is in the T20I squad",
+    "Hardik Pandya and Mayank Yadav are out injured"
+   ],
+   "footnote": "Via Telangana Today and Khel Now."
+  },
+  {
+   "type": "text",
+   "kicker": "THE CALENDAR",
+   "title": "Six games in 15 days",
+   "bullets": [
+    "Three ODIs from 13 to 19 December",
+    "T20Is: Rajkot 22 Dec, Cuttack 24 Dec, Pune 27 Dec",
+    "Iyer captains the T20Is and bats in the ODIs",
+    "Rohit Sharma and Virat Kohli play the ODIs only"
+   ],
+   "question": "Two captains for two formats: right call?"
+  }
+ ],
+ "concept": "The story is a split, so the post is built around one number: five. The hero uses the Krayon grey/white flip, two formats and two captains in grey, only five players in both squads in white, with 25 players and 5 overlaps as the facts. Slide 2 turns the 30 places into three bars (10 ODI only, 5 in both, 10 T20I only) so the small overlap is visible at a glance, with names under each bar. Slide 3 covers who is in and out. Slide 4 is the calendar (six games in 15 days) and ends on the comment question about split captaincy. Cricket blue, type and shapes only: no player photos, no BCCI or team logos.",
+ "caption": "Two squads. Two captains. Only five players in both.\n\nIndia named its squads for the home series against Sri Lanka on Friday. Shubman Gill captains the ODI side with KL Rahul as vice-captain. Shreyas Iyer captains the T20I side with Tilak Varma as his deputy.\n\nOf the 25 players picked only five are in both squads: Iyer, Ishan Kishan, Arshdeep Singh, Mohammed Siraj and Gurnoor Brar. Rohit Sharma and Virat Kohli play the ODIs only.\n\nSanju Samson and Bhuvneshwar Kumar are left out of the T20Is. Teenage opener Vaibhav Sooryavanshi is in. Hardik Pandya and Mayank Yadav are out injured.\n\nThree ODIs run from 13 to 19 December. The T20Is follow in Rajkot (22 Dec), Cuttack (24 Dec) and Pune (27 Dec).\n\nTwo captains for two formats: right call? Tell us below.\n\nSquads via myKhel, India.com, Telangana Today and Khel Now.\n\n#KrayonSports #TeamIndia #INDvSL #Cricket #ShreyasIyer",
+ "sources": [
+  "https://www.mykhel.com/cricket/india-squad-vs-sri-lanka-odi-t20is-series-rohit-virat-return-for-odis-sanju-samson-dropped-460843.html",
+  "https://www.india.com/sports/cricket/bcci-announces-team-indias-squad-for-white-ball-series-against-sri-lanka-8550475/",
+  "https://telanganatoday.com/siraj-returns-samson-dropped-as-india-name-t20i-squad-for-sri-lanka-series",
+  "https://khelnow.com/cricket/india-squad-sri-lanka-t20is-announced-202612",
+  "https://www.sportsdunia.com/cricket-news/bcci-announces-team-india-for-ind-vs-sl-odi-t20i-series-2026"
+ ]
+}
