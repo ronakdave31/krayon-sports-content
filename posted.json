@@ -1830,14 +1830,36 @@
   "status": "published",
   "created": "2026-12-04T08:18:00Z",
   "published": "2026-12-04T08:22:00Z",
-  "media_id": null,
-  "carousel_status": "unconfirmed: create_carousel_post returned 'Application request limit reached' at ~08:19Z; get_data (cache only) inconclusive; not retried",
+  "media_id": "18109150994458615",
+  "carousel_status": "confirmed live at 2026-12-04T08:19:46Z via get_data in the next run",
   "reel_media_id": "18102114734216396",
   "sources": [
    "https://chessbase.in/news/world-championship-2026-game-8-report",
    "https://www.tribuneindia.com/news/sports/world-chess-championship-another-draw-in-game-8-sindarov-keeps-5-3-lead/amp/?utm=relatedarticles",
    "https://www.gazeta.uz/en/2026/12/04/sindarov-gukesh-8/",
    "https://www.mykhel.com/news/sports-bulletin-december-4-ipl-2027-auction-gukesh-draws-world-chess-championship-bangladesh-players-460787.html"
+  ]
+ },
+ {
+  "slug": "2026-12-04-pm-four-silvers",
+  "series": 96,
+  "sport": "indian",
+  "headline": "Nine golds at home last year. Four finals in Tashkent. No gold.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-04T12:55:00Z",
+  "published": "2026-12-04T13:01:27Z",
+  "media_id": "17917356522480088",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 13:01:27 UTC; not retried.",
+  "reel_media_id": "18120412550138977",
+  "reel_published": "2026-12-04T13:04:00Z",
+  "sources": [
+   "https://www.dailyexcelsior.com/jyoti-saneh-alfiya-poonam-win-silver-in-world-boxing-cup-finals/",
+   "https://www.nationpress.com/sports/indias-12-medal-haul-at-world-boxing-cup-finals",
+   "https://www.devdiscourse.com/article/sports-games/4016010-jyoti-saneh-alfiya-and-poonam-clinch-silver-as-indias-next-line-of-boxing-talent-shines-at-world-boxing-cup-finals-with-12",
+   "https://newstodaynet.com/2026/12/04/indian-women-boxers-win-four-world-cup-silvers/",
+   "https://www.tribuneindia.com/news/sports/world-boxing-cup-finals-2025-india-scripts-history-with-9-gold-medals-as-women-lead-sensational-final-day",
+   "https://www.outlookindia.com/sports/others/india-at-world-boxing-cup-finals-2025-nikhat-zareen-gold-medal-tally-match-report"
   ]
  }
 ]
