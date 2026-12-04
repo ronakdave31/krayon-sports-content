@@ -1861,5 +1861,27 @@
    "https://www.tribuneindia.com/news/sports/world-boxing-cup-finals-2025-india-scripts-history-with-9-gold-medals-as-women-lead-sensational-final-day",
    "https://www.outlookindia.com/sports/others/india-at-world-boxing-cup-finals-2025-nikhat-zareen-gold-medal-tally-match-report"
   ]
+ },
+ {
+  "slug": "2026-12-04-pm-five-in-both",
+  "series": 97,
+  "sport": "cricket",
+  "headline": "Two formats. Two captains. Only five players are in both squads.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-04T17:12:00Z",
+  "published": null,
+  "media_id": null,
+  "carousel_status": "unconfirmed",
+  "note": "Carousel call at 17:14 UTC returned 'Application request limit reached'. get_data only had a cached copy (latest item 13:01, missing even the 13:04 reel), so it could not confirm; not retried. Ronak to check the grid. Reel published fine.",
+  "reel_media_id": "18065068985541064",
+  "reel_published": "2026-12-04T17:15:00Z",
+  "sources": [
+   "https://www.mykhel.com/cricket/india-squad-vs-sri-lanka-odi-t20is-series-rohit-virat-return-for-odis-sanju-samson-dropped-460843.html",
+   "https://www.india.com/sports/cricket/bcci-announces-team-indias-squad-for-white-ball-series-against-sri-lanka-8550475/",
+   "https://telanganatoday.com/siraj-returns-samson-dropped-as-india-name-t20i-squad-for-sri-lanka-series",
+   "https://khelnow.com/cricket/india-squad-sri-lanka-t20is-announced-202612",
+   "https://www.sportsdunia.com/cricket-news/bcci-announces-team-india-for-ind-vs-sl-odi-t20i-series-2026"
+  ]
  }
 ]
