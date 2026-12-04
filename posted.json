@@ -1801,5 +1801,24 @@
    "https://www.greaterkashmir.com/sports/atiqa-mir-becomes-first-asian-to-win-fia-girls-on-track-rising-star-award-12861393",
    "https://newsonair.gov.in/index.php/category/sports/"
   ]
+ },
+ {
+  "slug": "2026-12-04-am-282-for-66",
+  "series": 94,
+  "sport": "business",
+  "headline": "1,220 signed up. 282 made the list. Only 66 get bought.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-04T04:18:00Z",
+  "published": "2026-12-04T04:21:23Z",
+  "media_id": "18134687398764518",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 04:21:23 UTC; not retried.",
+  "reel_media_id": "17985564038912712",
+  "reel_published": "2026-12-04T04:24:00Z",
+  "sources": [
+   "https://www.freepressjournal.in/sports/ipl-2027-auction-final-list-from-1220-registrations-to-282-finalists-uncapped-indians-dominate-player-pool",
+   "https://thefederal.com/sports/cricket/ipl-2027-auction-final-list-264882",
+   "https://crickettimes.com/2026/12/bcci-shortlists-282-players-for-ipl-2027-auction-ben-stokes-among-the-prominent-names/"
+  ]
  }
 ]
