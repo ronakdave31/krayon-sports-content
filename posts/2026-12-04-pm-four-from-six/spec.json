@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-04-pm-four-from-six",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "95 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Gukesh needs 4 from 6",
+  "sub": "Gukesh v Sindarov · after Game 8",
+  "ghost": "5-3"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 8",
+   "grey": "Gukesh had White and a rare 2.b3.",
+   "white": "Draw in 41 moves. Six games left.",
+   "sub": "Sindarov's two-point lead survives another game.",
+   "facts": [
+    ["5-3", "Sindarov leads after eight games"],
+    ["4", "points Gukesh needs from six to force a tiebreak"]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT ENDED LEVEL",
+   "title": "Mirror moves, then a dead end",
+   "bullets": [
+    "Gukesh opened 1.c4 with a rare 2.b3",
+    "Sindarov mirrored it with 2...b6",
+    "He gave up a bishop for a knight on move 5",
+    "Queens came off and opposite-coloured bishops drew it"
+   ],
+   "footnote": "Moves via ChessBase India, The Tribune and Gazeta.uz."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT GUKESH NEEDS",
+   "big": "4 / 6",
+   "body": "points from the last six games to make it 7-7 and force a tiebreak. 4.5 keeps his title outright.",
+   "note": "First to 7.5 points wins the match."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT SINDAROV NEEDS",
+   "title": "2.5 points. Five draws would do it.",
+   "bullets": [
+    "First to 7.5 is world champion",
+    "One more win cuts his target to 1.5",
+    "So far: two wins and six draws",
+    "Gukesh has White in Games 10, 12 and 14"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 9 is tonight",
+   "bullets": [
+    "Starts at 7:30 pm IST in Geneva",
+    "Sindarov has White",
+    "Rest day on 5 December"
+   ],
+   "question": "Can Gukesh find four points in six games?"
+  }
+ ],
+ "concept": "After eight games the story is no longer one result but a sum, so this post is built as a countdown equation. The hero uses the Krayon grey/white flip from Gukesh's bold idea (a rare 2.b3 with White) to the flat outcome (draw in 41, six games left), with 5-3 and the 4 points he needs as facts. Slide 2 shows why the game fizzled: mirrored moves into an opposite-coloured bishop ending. Then a giant 4 / 6 makes the champion's task feel physical, the next slide flips it to Sindarov's much shorter path (five draws would do), and the last slide sets up tonight's Game 9 with the comment question. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Six games left. Gukesh needs four points.\n\nGame 8 of the World Chess Championship in Geneva ended in a draw in 41 moves. Gukesh had White and tried a rare 2.b3. Sindarov mirrored it, swapped a bishop for a knight on move 5 and steered it into an opposite-coloured bishop ending.\n\nSindarov leads 5-3. First to 7.5 is champion, so he needs 2.5 more. Five draws would be enough.\n\nGukesh needs 4 points from the last six games to make it 7-7 and force a tiebreak. 4.5 keeps his title outright. He has White in Games 10, 12 and 14.\n\nGame 9 is tonight at 7:30 pm IST with Sindarov on White.\n\nCan Gukesh find four points in six games? Tell us below.\n\nMoves via ChessBase India, The Tribune and Gazeta.uz.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://chessbase.in/news/world-championship-2026-game-8-report",
+  "https://www.tribuneindia.com/news/sports/world-chess-championship-another-draw-in-game-8-sindarov-keeps-5-3-lead/amp/?utm=relatedarticles",
+  "https://www.gazeta.uz/en/2026/12/04/sindarov-gukesh-8/",
+  "https://www.mykhel.com/news/sports-bulletin-december-4-ipl-2027-auction-gukesh-draws-world-chess-championship-bangladesh-players-460787.html"
+ ]
+}
