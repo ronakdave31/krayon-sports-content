@@ -1883,5 +1883,25 @@
    "https://khelnow.com/cricket/india-squad-sri-lanka-t20is-announced-202612",
    "https://www.sportsdunia.com/cricket-news/bcci-announces-team-india-for-ind-vs-sl-odi-t20i-series-2026"
   ]
+ },
+ {
+  "slug": "2026-12-05-am-move-32",
+  "series": 98,
+  "sport": "indian",
+  "headline": "Gukesh gambled with a risky defence. Sindarov let him off on move 32.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-05T04:15:00Z",
+  "published": "2026-12-05T04:21:18Z",
+  "media_id": "18101945423118366",
+  "sources": [
+   "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
+   "https://www.mykhel.com/more-sports/gukesh-fails-to-find-breakthrough-as-sindarov-maintains-two-point-lead-after-game-9-draw-460861.html",
+   "https://wisevoter.com/world/2026/12/04/sindarov-leads-gukesh-after-game-9-draw",
+   "https://en.chessbase.com/post/world-championship-2026-6"
+  ],
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 04:21:18 UTC; not retried.",
+  "reel_media_id": "17872805622662994",
+  "reel_published": "2026-12-05T04:25:00Z"
  }
 ]
