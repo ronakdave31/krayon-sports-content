@@ -1,0 +1,71 @@
+{
+ "slug": "2026-12-05-pm-one-lap-v-long-run",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "99 / THE GRID",
+ "thumb": {
+  "title": "Norris fastest. Verstappen faster?",
+  "sub": "Abu Dhabi FP2 · 456 points each",
+  "ghost": "0.141"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "F1 · ABU DHABI · FRIDAY PRACTICE",
+   "grey": "Norris fastest over one lap.",
+   "white": "Verstappen faster on the race runs.",
+   "sub": "The two teams tied for third set the pace on Friday.",
+   "facts": [
+    [
+     "0.141s",
+     "Norris ahead in FP2"
+    ],
+    [
+     "456",
+     "points each, tied for third"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW FRIDAY WENT",
+   "title": "McLaren and Red Bull on top",
+   "bullets": [
+    "FP1: Verstappen fastest in the daytime session",
+    "FP2: Norris beat Verstappen by 0.141s",
+    "Russell third for Mercedes, 0.592s back",
+    "Piastri's deleted lap would have been third"
+   ],
+   "footnote": "Timing via Formula1.com and the FIA."
+  },
+  {
+   "type": "stat",
+   "kicker": "RACE RUNS · SOFT TYRES",
+   "big": "0.3s",
+   "body": "per lap: how much quicker Verstappen was than Norris on their long runs in FP2.",
+   "note": "Averages via Autosport: 1m29.510s v 1m29.802s."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT MATTERS",
+   "title": "Red Bull win a tie on wins",
+   "bullets": [
+    "Both teams have 456 points",
+    "Red Bull lead on race wins, 4 to 3",
+    "So McLaren must outscore Red Bull on Sunday",
+    "Qualifying: today, 7:30 pm IST",
+    "Race: Sunday, 6:30 pm IST"
+   ],
+   "question": "One-lap speed or race pace: which wins Sunday?"
+  }
+ ],
+ "concept": "A split verdict. The hero sets one-lap speed (grey) against race pace (white), the two numbers that matter for a tied fight: 0.141s and 456. Slide 2 walks through Friday, slide 3 makes the hidden number big (0.3s a lap on long runs), and slide 4 turns it into stakes: Red Bull win a tie, so McLaren must outscore them. F1 red throughout, no team logos or car images.",
+ "caption": "Norris fastest. Verstappen faster when it counts?\n\nMcLaren and Red Bull arrive at the Abu Dhabi finale level on 456 points in the fight for third. On Friday they were the two quickest cars.\n\nOver one lap Lando Norris topped FP2 by 0.141s from Max Verstappen. On the long runs it flipped: Verstappen averaged about 0.3s a lap quicker on soft tyres, per Autosport.\n\nRed Bull hold the tiebreak on race wins (4 to 3), so McLaren have to outscore them on Sunday. Qualifying is tonight at 7:30 pm IST and the race starts Sunday at 6:30 pm IST.\n\nOne-lap speed or race pace: which wins Sunday?\n\n#KrayonSports #F1 #AbuDhabiGP #Formula1 #McLaren #RedBullRacing",
+ "sources": [
+  "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+  "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+  "https://sports.yahoo.com/f1/articles/abu-dhabi-gp-notebook-norris-180000696.html",
+  "https://www.autosport.com/f1/news/what-we-learned-from-friday-practice-at-the-2026-f1-abu-dhabi-gp/10880527/",
+  "https://www.crash.net/f1/news/1111940/1/lando-norris-edges-max-verstappen-ferrari-pace-key-abu-dhabi-practice"
+ ]
+}
