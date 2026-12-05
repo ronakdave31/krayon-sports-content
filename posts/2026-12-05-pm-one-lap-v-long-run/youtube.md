@@ -6,7 +6,7 @@ Norris vs Verstappen: Abu Dhabi GP practice, McLaren and Red Bull tied for third
 **Description**
 Lando Norris topped second practice at the Abu Dhabi Grand Prix, 0.141s ahead of Max Verstappen. Verstappen had led the first session. George Russell was third for Mercedes in FP2.
 
-On the long runs it flipped. Verstappen averaged about 0.3s a lap quicker than Norris on soft tyres, per Autosport. That matters because McLaren and Red Bull are level on 456 points in the fight for third in the constructors' championship, and Red Bull hold the tiebreak on race wins, 4 to 3.
+On the long runs it flipped. Verstappen averaged about 0.3s a lap quicker than Norris on soft tyres, per Autosport. That matters because McLaren and Red Bull are level on 456 points in the fight for third in the constructors' championship. Red Bull hold the tiebreak on race wins, 4 to 3.
 
 Qualifying is on Saturday at 7:30 pm IST and the 58-lap race starts on Sunday at 6:30 pm IST. McLaren must outscore Red Bull to take third.
 
