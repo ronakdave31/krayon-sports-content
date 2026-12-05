@@ -1913,7 +1913,7 @@
   "status": "published",
   "created": "2026-12-05T08:30:00Z",
   "published": null,
-  "media_id": null,
+  "media_id": "17914934550308757",
   "sources": [
    "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
    "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
@@ -1924,5 +1924,22 @@
   "note": "Carousel call at ~08:35 UTC returned 'Application request limit reached'; get_data cache was ~4h old so could not confirm; not retried. Ronak to check the profile.",
   "reel_media_id": "17994941100077340",
   "reel_published": "2026-12-05T08:38:00Z"
+ },
+ {
+  "slug": "2026-12-05-pm-three-at-20",
+  "series": 100,
+  "sport": "cricket",
+  "headline": "Test. T20I. ODI. Lhuan-dre Pretorius has a hundred in all three. At 20.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-05T12:12:00Z",
+  "published": "2026-12-05T12:14:07Z",
+  "media_id": "18342870613276555",
+  "reel_media_id": "18111844348958247",
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats",
+   "https://www.flashscore.com/news/pretorius-becomes-youngest-player-to-hit-centuries-in-all-three-international-formats/YcEQNpJN/",
+   "https://www.mykhel.com/cricket/december-5-sports-bulletin-lhuan-dre-pretorius-creates-cricket-history-india-announce-sri-lanka-sq-460873.html"
+  ]
  }
 ]
