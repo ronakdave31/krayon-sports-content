@@ -1,0 +1,41 @@
+{
+ "slug": "2026-12-05-pm-two-v-ten",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "101 / THE BREAKDOWN",
+ "thumb": {"title": "1-0 for an hour. Then the red.", "sub": "Chelsea 3-0 Liverpool", "ghost": "3-0"},
+ "slides": [
+  {"type": "hero", "kicker": "PREMIER LEAGUE · STAMFORD BRIDGE",
+   "grey": "1-0 for an hour.",
+   "white": "Then Liverpool went down to 10. Chelsea won 3-0.",
+   "sub": "Bradley Barcola's second yellow card opened the game up.",
+   "facts": [["3-0", "Chelsea v Liverpool"], ["2", "goals against 10 men"]]},
+  {"type": "bars", "kicker": "BEFORE AND AFTER THE RED", "title": "Chelsea goals, by phase",
+   "rows": [["11 v 10", "After Barcola's red card", 2, "2"],
+            ["11 v 11", "The first hour", 1, "1"]],
+   "highlight_first": true,
+   "note": "Via Al Jazeera, The Tribune and Flashscore"},
+  {"type": "text", "kicker": "HOW IT WENT", "title": "One header, one red, two late goals",
+   "bullets": ["17' Caicedo heads in Neto's corner",
+               "Around 60' Barcola off for a second yellow",
+               "82' Emegha scores after Palmer hits the post",
+               "87' Estevao finishes from Caicedo's pass"],
+   "footnote": "Match details via Al Jazeera, The Tribune and Liverpool FC."},
+  {"type": "stat", "kicker": "ALONSO v HIS OLD CLUB", "big": "1st",
+   "body": "Xabi Alonso's first win over Liverpool as Chelsea boss. He had not won any of the three meetings before.",
+   "note": "Via Al Jazeera and The Tribune"},
+  {"type": "text", "kicker": "WHAT IT MEANS", "title": "Liverpool 3rd. Chelsea 6th.",
+   "bullets": ["Chelsea: back-to-back league wins",
+               "Liverpool: one card turned a tight game",
+               "Caicedo: a goal and an assist"],
+   "question": "Was the red card the turning point?"}
+ ],
+ "concept": "The story is a game that changed shape at one moment, so the hero runs the grey/white flip on time: grey sets the first hour (1-0), white lands what happened once Liverpool were down to 10 (3-0). Slide 2 splits Chelsea's goals into two bars, 11 v 11 against 11 v 10, so the red card's effect is visible at a glance. Slide 3 is a four-line timeline, slide 4 a giant '1st' for Xabi Alonso's first win over his old club, and the last slide reads the table before the question. Football green, type and shapes only: no player photos, no club or league logos.",
+ "caption": "1-0 for an hour. Then Liverpool went down to 10.\n\nMoises Caicedo headed in Pedro Neto's corner on 17 minutes at Stamford Bridge. Around the hour Bradley Barcola picked up a second yellow card for pulling down Pep Chavarria.\n\nAgainst 10 men Chelsea pulled away. Emmanuel Emegha scored on 82 minutes after Cole Palmer hit the post. Substitute Estevao made it 3-0 on 87 minutes from Caicedo's pass.\n\nIt is Xabi Alonso's first win over Liverpool as Chelsea boss after three meetings without one. Liverpool stay third. Chelsea move up to sixth with back-to-back league wins.\n\nWas the red card the turning point? Tell us below.\n\nMatch details via Al Jazeera, The Tribune, Flashscore and Liverpool FC.\n\n#KrayonSports #PremierLeague #Chelsea #Liverpool #CHELIV",
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds",
+  "https://www.tribuneindia.com/news/chelsea/premier-league-chelsea-thrash-10-man-liverpool-3-0-at-stamford-bridge",
+  "https://www.flashscore.com/news/soccer-premier-league-chelsea-thrash-10-man-liverpool-as-barcola-sees-red/GG4qT8hJ/",
+  "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026"
+ ]
+}
