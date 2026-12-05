@@ -1941,5 +1941,24 @@
    "https://www.flashscore.com/news/pretorius-becomes-youngest-player-to-hit-centuries-in-all-three-international-formats/YcEQNpJN/",
    "https://www.mykhel.com/cricket/december-5-sports-bulletin-lhuan-dre-pretorius-creates-cricket-history-india-announce-sri-lanka-sq-460873.html"
   ]
+ },
+ {
+  "slug": "2026-12-05-pm-two-v-ten",
+  "series": 101,
+  "sport": "football",
+  "headline": "1-0 for an hour. Then Liverpool went down to 10. Chelsea won 3-0.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-05T17:12:00Z",
+  "published": "2026-12-05T17:17:21Z",
+  "media_id": null,
+  "reel_media_id": "18121443374098993",
+  "note": "Carousel call at 17:14 UTC returned 'Application request limit reached'; get_data check came from a ~5h-old cache so it is unconfirmed whether the carousel went live. Not retried.",
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds",
+   "https://www.tribuneindia.com/news/chelsea/premier-league-chelsea-thrash-10-man-liverpool-3-0-at-stamford-bridge",
+   "https://www.flashscore.com/news/soccer-premier-league-chelsea-thrash-10-man-liverpool-as-barcola-sees-red/GG4qT8hJ/",
+   "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026"
+  ]
  }
 ]
