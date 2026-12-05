@@ -1903,5 +1903,26 @@
   "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 04:21:18 UTC; not retried.",
   "reel_media_id": "17872805622662994",
   "reel_published": "2026-12-05T04:25:00Z"
+ },
+ {
+  "slug": "2026-12-05-pm-one-lap-v-long-run",
+  "series": 99,
+  "sport": "f1",
+  "headline": "Norris fastest over one lap. Verstappen faster on the race runs.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-05T08:30:00Z",
+  "published": null,
+  "media_id": null,
+  "sources": [
+   "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+   "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+   "https://sports.yahoo.com/f1/articles/abu-dhabi-gp-notebook-norris-180000696.html",
+   "https://www.autosport.com/f1/news/what-we-learned-from-friday-practice-at-the-2026-f1-abu-dhabi-gp/10880527/",
+   "https://www.crash.net/f1/news/1111940/1/lando-norris-edges-max-verstappen-ferrari-pace-key-abu-dhabi-practice"
+  ],
+  "note": "Carousel call at ~08:35 UTC returned 'Application request limit reached'; get_data cache was ~4h old so could not confirm; not retried. Ronak to check the profile.",
+  "reel_media_id": "17994941100077340",
+  "reel_published": "2026-12-05T08:38:00Z"
  }
 ]
