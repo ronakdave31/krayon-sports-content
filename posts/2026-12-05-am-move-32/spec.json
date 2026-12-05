@@ -1,0 +1,69 @@
+{
+ "slug": "2026-12-05-am-move-32",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "98 / THE BREAKDOWN",
+ "thumb": {
+  "title": "The move that kept Gukesh alive",
+  "sub": "Game 9 · Sindarov leads 5.5-3.5",
+  "ghost": "32"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 9",
+   "grey": "Gukesh gambled with a risky defence.",
+   "white": "Sindarov let him off on move 32.",
+   "sub": "A wild game in time trouble ended in a draw in 41 moves.",
+   "facts": [
+    [
+     "5.5-3.5",
+     "Sindarov still leads"
+    ],
+    [
+     "5",
+     "games left in Geneva"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW GAME 9 SWUNG",
+   "title": "Attack, counterattack, then a slip",
+   "bullets": [
+    "Gukesh chose the Modern Defence, rare at this level",
+    "Sindarov attacked early with h4 and g4",
+    "Gukesh hit back on the queenside",
+    "Short of time, Sindarov played 32.e5 instead of 32.Qc4"
+   ],
+   "footnote": "FIDE's report: 32.Qc4 might have all but decided the match."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT GUKESH NEEDS",
+   "big": "3.5 / 5",
+   "body": "points from the last five games to make it 7-7 and force tiebreaks. 4 keeps his title outright.",
+   "note": "First to 7.5 wins. Sindarov needs 2 more."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 10 is on Sunday",
+   "bullets": [
+    "Today is a rest day",
+    "Gukesh has White in Game 10",
+    "Starts at 7:30 pm IST in Geneva",
+    "Tiebreaks, if needed, on 12 December"
+   ],
+   "question": "Can Gukesh still turn this around?"
+  }
+ ],
+ "concept": "Game 9 is a story about one moment, so the post is built around a single number: 32. The hero uses the Krayon grey/white flip from Gukesh's gamble (a risky Modern Defence) to the twist (on move 32 Sindarov let him off), with the 5.5-3.5 score and five games left as facts. Slide 2 walks through the swings in four lines and names the missed move, 32.Qc4, as FIDE's report did. Slide 3 turns the escape into a target with a giant 3.5 / 5, and the last slide sets up Sunday's Game 10 with Gukesh on White and the comment question. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Move 32 kept Gukesh in the match.\n\nGame 9 of the World Chess Championship in Geneva ended in a draw in 41 moves. With Black, Gukesh chose the Modern Defence, a risky setup rarely seen in classical chess at the top level. Sindarov attacked early with h4 and g4. Gukesh struck back on the queenside.\n\nThen both players ran short of time. Sindarov played 32.e5. FIDE's report says 32.Qc4 might have all but decided the match.\n\nSindarov still leads 5.5-3.5. First to 7.5 is champion, so he needs 2 more points. Gukesh needs 3.5 from the last five games to force tiebreaks or 4 to keep his title outright.\n\nToday is a rest day. Gukesh has White in Game 10 on Sunday at 7:30 pm IST.\n\nCan Gukesh still turn this around? Tell us below.\n\nVia FIDE, myKhel and Wisevoter.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/",
+  "https://www.mykhel.com/more-sports/gukesh-fails-to-find-breakthrough-as-sindarov-maintains-two-point-lead-after-game-9-draw-460861.html",
+  "https://wisevoter.com/world/2026/12/04/sindarov-leads-gukesh-after-game-9-draw",
+  "https://en.chessbase.com/post/world-championship-2026-6"
+ ]
+}
