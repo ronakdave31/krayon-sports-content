@@ -1981,5 +1981,26 @@
    "https://www.malaymail.com/news/sports/2026/12/06/red-bulls-hadjar-beats-verstappen-yet-again-to-grab-abu-dhabi-pole/246149",
    "https://sports.yahoo.com/f1/articles/f1-qualifying-results-2026-abu-152438854.html"
   ]
+ },
+ {
+  "slug": "2026-12-06-pm-four-and-zero",
+  "series": 103,
+  "sport": "indian",
+  "headline": "India has hosted the men's Hockey World Cup four times. The women's World Cup? Never.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-06T08:15:00Z",
+  "published": "2026-12-06T08:22:00Z",
+  "media_id": null,
+  "note": "Carousel call at 08:19 UTC returned 'Application request limit reached'; get_data only had a ~4h-old cache so it could not confirm. Not retried, Ronak to check the grid. Reel published.",
+  "reel_media_id": "18122443132797386",
+  "reel_published": "2026-12-06T08:22:00Z",
+  "sources": [
+   "https://newsonair.gov.in/india-to-bid-for-next-years-fih-junior-mens-womens-world-cups-as-well-as-2030-senior-mens-and-womens-world-cups/",
+   "https://possible11.com/news/hockey-india-to-bid-for-2027-junior-2030-senior-men-and-womens-world-cups/",
+   "https://theprint.in/sport/punjab-tn-odisha-in-race-to-host-mens-and-womens-fih-wc-in-2030/3085856/",
+   "https://en.wikipedia.org/wiki/Women%27s_FIH_Hockey_World_Cup",
+   "https://khelnow.com/olympic-sports/2023-01-list-of-hockey-fih-mens-world-cup-host-so-far"
+  ]
  }
 ]
