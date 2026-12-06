@@ -85,41 +85,67 @@ pip install --break-system-packages fonttools pillow >/dev/null
 which ffmpeg >/dev/null || (apt-get install -y ffmpeg >/dev/null)
 which rsvg-convert || (apt-get install -y librsvg2-bin >/dev/null)
 ```
-Read `posted.json`: the last 5 pillars, topics and themes, and any `pending` entries.
+Read `posted.json`: the last pillars, services, sectors, topics and themes, and any `pending` entries.
 A `pending` entry from an earlier day is stale: set it to `expired`, never publish it.
 
-## 2. Pick the pillar and the topic
+## 2. Pick the pillar and the topic: focus on OUR SERVICES and the SECTORS we serve
 
-Pillar by weekday (IST), unless a festival or marketing day override applies:
+Ronak (2026-12-06): every Krayon Medias post should sell what Krayon does, through ideas. Each post is about
+one of our services, one of our sectors, or a service applied to a sector. Clients should finish the post
+thinking "this agency gets my business".
 
-| Day | Pillar (`sport` key) | What it is |
+**Services** (rotate; link the page in the caption):
+branding (krayonmedias.com/branding) · graphic design (/graphic-design) · website design and development
+(/website-design) · photography, handled end to end, not an in-house studio (/photography) · content creation
+(/content-creation) · social media marketing (/social-media) · influencer marketing (/influencer-marketing) ·
+performance marketing (/performance-marketing) · digital strategy consulting (/digital-strategy)
+
+**Sectors** (rotate; link the sector page):
+banking & finance (/branding-for-banking-finance) · FMCG (/packaging-design-fmcg) · real estate & property
+(/branding-for-real-estate) · hospitality (/branding-for-hospitality) · food & restaurants (/branding-for-restaurants) ·
+beauty & personal care (/branding-for-beauty-personal-care) · healthcare (/branding-for-healthcare) · education & edtech
+(/branding-for-education) · technology & SaaS (/branding-for-technology-saas) · legal & professional services
+(/branding-for-legal-professional) · customer services (/branding-for-customer-services) · telecom & media
+(/branding-for-telecom-media) · manufacturing (/branding-for-manufacturing) · automotive & mobility (/branding-for-automotive) ·
+architecture & interiors (/branding-for-architecture-interiors) · home & living (/branding-for-home-living) ·
+fashion & jewellery (/branding-for-jewellery) · lifestyle & retail (/branding-for-lifestyle-retail) · travel & tourism
+(/branding-for-travel-tourism) · fitness & sports (/branding-for-fitness-sports) · D2C & e-commerce
+(/branding-for-d2c-ecommerce) · renewable energy & clean tech (/branding-for-renewable-energy)
+
+Pillar by weekday (IST), unless the festival override applies:
+
+| Day | Pillar (`pillar` key) | What it is |
 |---|---|---|
-| Mon | `tips` | Design tip: type, colour, layout, logos, social creatives |
-| Tue | `trend` | Trend breakdown: what a launch, campaign or viral moment teaches brands |
-| Wed | `lab` | Krayon Lab tool: one free tool, what it solves, how to use it in 3 steps |
-| Thu | `tips` | Marketing tip: hooks, captions, reels, ads, SEO, LinkedIn |
-| Fri | `trend` | Trend breakdown (different industry from Tuesday) |
-| Sat | `festival` if one is within 3 days, else `tips` | Festival or marketing day: greeting plus a brand angle |
-| Sun | `tips` | Quick myth vs fact or a before/after principle |
+| Mon | `service` | Service spotlight: one service, the problem it solves, what good looks like |
+| Tue | `sector` | Sector playbook: what one sector gets wrong or right in branding/marketing, and the fix |
+| Wed | `combo` | Service x sector: e.g. packaging for FMCG, reels for restaurants, websites for real estate |
+| Thu | `service` | A different service: client POV, myth vs truth or before/after thinking |
+| Fri | `sector` | A different sector playbook |
+| Sat | `festival` if one is within 3 days, else `combo` | Festival idea tied to a sector or service |
+| Sun | `service` | First principle about one service ("Your logo is not your brand.") |
 
-**Festival override (any day):** if a major Indian festival or a big marketing day (Diwali, Holi, Navratri,
-Eid, Christmas, New Year, Republic Day, Independence Day, Women's Day, Valentine's Day, Black Friday...) is
-today or tomorrow, make a `festival` post instead. Check the date on 2 sources (e.g. the Krayon Lab
-festival calendar page https://krayonmedias.com/indian-festival-calendar-2027 plus a calendar site).
+Rotation: read `posted.json` and pick the service and the sector used least recently (store `service` and
+`sector` on every entry). Never repeat the same service two posts in a row or a sector within 2 weeks.
 
-Topic guidance:
-- `tips`: one idea per post, useful in under a minute, practical for small businesses and startups.
-- `trend`: search news from the last 7 days (launches, ads, viral campaigns, platform changes like Instagram or
-  LinkedIn features). Angle: "what brands can learn". Verify facts on 2 pages.
-- `lab`: rotate through the tools listed on https://krayonmedias.com/tools (open it to get names and URLs).
-  Put the tool URL in the caption as plain text ("link in bio" on Instagram).
-- `festival`: a warm greeting plus one smart marketing idea for the day. Never stereotypes.
+**Festival override (any day):** if a major Indian festival or big marketing day is today or tomorrow, make a
+`festival` post, and tie it to a sector or service (e.g. Diwali packaging for FMCG, Christmas menus for restaurants).
+Check the date on 2 sources (e.g. https://krayonmedias.com/indian-festival-calendar-2027 plus a calendar site).
+
+Topic rules:
+- Speak to founders and marketing heads in that sector, in their language, about their real problems.
+- Show expertise through an idea (first principle, client translated, before/after, checklist, myth vs truth),
+  never a plain list of what we offer. Selling is one line at the end: what Krayon does for that need.
+- Facts or numbers about a sector only from 2 pages you opened; otherwise make it a principle, not a statistic.
+- Never invent client results, client names or case studies. Real client work only if Ronak has listed it.
+- Caption ends with a soft CTA: the relevant page (Instagram: "link in bio", LinkedIn: the full URL) and
+  "DM us" / hello@krayonmedias.com.
+- Krayon Lab tools and trends can appear only inside a service or sector post (e.g. a trend lesson for retail brands).
 
 ## 3. Shape the post
 
 - 3-6 slides is the default (cover, 1-4 idea slides, last slide asks a question or gives the takeaway).
   A single slide is fine for a first-principle post or a festival greeting.
-- Spec format is documented at the top of `render_agency.py`. Set `"pillar"` (tips|trend|lab|festival) and
+- Spec format is documented at the top of `render_agency.py`. Set `"pillar"` (service|sector|combo|festival) plus `"service"` and `"sector"` keys and
   `"theme"` (dark|light, opposite of the last post in posted.json).
 - Slug: `YYYY-MM-DD-short-topic`. Folder: `posts/<slug>/`. Put `concept`, `caption`, `linkedin` and `sources` in the spec.
 - **Instagram caption**: hook (first 5 words matter) · 2-4 short lines · one question · 4-6 hashtags, always
@@ -194,7 +220,7 @@ Then set `status` to `published`, store the Buffer post ids and times, commit an
 ## posted.json entry
 
 ```json
-{"slug": "...", "pillar": "tips|trend|lab|festival", "theme": "dark|light", "headline": "...", "format": "single|carousel",
+{"slug": "...", "pillar": "service|sector|combo|festival", "service": "...", "sector": "...", "theme": "dark|light", "headline": "...", "format": "single|carousel",
  "status": "pending|published|expired|rejected", "created": "ISO time", "published": "ISO time or null",
  "buffer_post_id": null, "buffer_reel_id": null, "buffer_linkedin_id": null, "sources": ["..."]}
 ```
