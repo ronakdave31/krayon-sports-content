@@ -2,8 +2,9 @@
 
 Instructions for each scheduled run. Every run is a fresh session: read this file fully first.
 
-Instagram account: **@krayon_sports**, published through the Windsor.ai connector
-(connector `instagram`, account id `17841463737212811`).
+Instagram account: **@krayon_sports**, published through the **Buffer** connector (switched from Windsor.ai on
+2026-12-06; Windsor is no longer used). Buffer organization `6b1576981720192ab24515d4`, channel **krayon_sports**
+`6b15780f5ead0a865d33062a` (service instagram). NEVER post sports content to `krayon_medias` (`6b1577a25ead0a865d33030c`).
 Image host: this repo. Public URL of a slide:
 `https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/<commit-sha>/posts/<slug>/slide-<n>.jpg`
 (always use the commit SHA from `git rev-parse HEAD` after pushing, never `main`: `main` links are cached for minutes and can serve an older version of a re-rendered slide)
@@ -128,20 +129,20 @@ h264 + aac, 1080x1920, 30 fps, 5-90 s. Commit reel.mp4 and reel-cover.jpg with t
 Include the reel in the preview (send reel.mp4 and reel-cover.jpg too) and ask:
 "Reply **yes** to publish both the post and the reel, **post only**, or **reel only**."
 
-Publishing the reel (same caption as the post), Windsor.ai `execute_action`, connector `instagram`,
-account `17841463737212811`, action `create_video_post`, params:
-`{"video_url": <commit-SHA raw URL of reel.mp4>, "cover_url": <commit-SHA raw URL of reel-cover.jpg>,
-"caption": <caption>, "share_to_feed": false}`
-(Ronak decided on 2026-11-16 that reels go to the Reels tab only: share_to_feed false, so each story shows once
-on the profile grid (the carousel or single post) instead of twice. If only the reel is approved, still use false.)
-If Instagram rejects the raw.githubusercontent.com video link, retry once with the jsDelivr link
-`https://cdn.jsdelivr.net/gh/ronakdave31/krayon-sports-content@<commit-sha>/posts/<slug>/reel.mp4`
-(and the same jsDelivr form for the cover). Log the reel's media id in posted.json as `reel_media_id`.
+Publishing the reel (same caption as the post): Buffer `create_post`, channelId `6b15780f5ead0a865d33062a`,
+`schedulingType: "automatic"`, `mode: "shareNow"`, `text`: <caption>,
+`assets: [{"video": {"url": <commit-SHA raw URL of reel.mp4>, "metadata": {"thumbnailOffset": 1500}}}]`,
+`metadata: {"instagram": {"type": "reel", "shouldShareToFeed": false}}`
+(Ronak decided on 2026-11-16 that reels go to the Reels tab only: shouldShareToFeed false, so each story shows once
+on the profile grid. If only the reel is approved, still use false.)
+If the raw.githubusercontent.com video link is rejected, retry once with the jsDelivr link
+`https://cdn.jsdelivr.net/gh/ronakdave31/krayon-sports-content@<commit-sha>/posts/<slug>/reel.mp4`.
+Log the Buffer post id in posted.json as `reel_media_id`.
 For photo posts, the reel uses the text layout (no photo), so it can go out even if the post waits for a photo.
 
 ## YouTube package (every reel)
 
-The same reel.mp4 is also posted to YouTube Shorts by Ronak himself (Windsor.ai can't upload to YouTube).
+The same reel.mp4 is also posted to YouTube Shorts by Ronak himself (we don't upload YouTube automatically).
 Make it ready to upload:
 ```bash
 python3 render_thumbs.py posts/<slug>/spec.json    # writes yt-thumbnail.jpg (1280x720)
@@ -162,18 +163,15 @@ for a Short, the cover is picked in the YouTube app; yt-thumbnail.jpg is for upl
 
 ## 6. Publish (clean post, or a held post after Ronak's command)
 
-Windsor.ai `execute_action`, connector `instagram`, account `17841463737212811`:
-- 1 slide → action `create_image_post`, params `{"image_url": <url>, "caption": <caption>}`
-- 2–10 slides → action `create_carousel_post`, params `{"image_urls": [<urls in order>], "caption": <caption>}`
+Buffer `create_post`, channelId `6b15780f5ead0a865d33062a` (krayon_sports), `schedulingType: "automatic"`,
+`mode: "shareNow"`, `text`: <caption>, `metadata: {"instagram": {"type": "post", "shouldShareToFeed": true}}`,
+`assets`: one `{"image": {"url": <commit-SHA url>, "metadata": {"altText": <short description>}}}` per slide, in order
+(1 slide = single post, 2-10 slides = carousel).
 
-If Windsor returns "Application request limit reached", the post may still have gone through. Before retrying,
-check with Windsor `get_data` (connector `instagram`, fields `media_id`, `media_type`, `timestamp`, `media_caption`,
-`date_preset` `last_3dT`) whether a post with this caption already exists. Retry only if it does not, or you will
-post it twice.
-Do NOT filter on `media_caption` (new posts can show up without a caption match): list all media for
-`last_1dT` and look for a new post of the right `media_type` with a timestamp after your first attempt.
-(On 2026-11-18 three "limit reached" carousel calls all went through and the caption filter showed nothing.)
-If the check is unclear, do not retry: tell Ronak instead.
+After each call, check the result with `get_post` (sent or sending = fine). If a call errors or times out, the post
+may still have been created: run `list_posts` for channel `6b15780f5ead0a865d33062a` (newest first) and look for it
+before retrying. Never create the same post twice. If unclear, do not retry: tell Ronak.
+Buffer free plan: ~600 API requests a day and 10 queued posts per channel; shareNow posts don't wait in the queue.
 
 Then set the entry's `status` to `published`, store the returned media id and time, commit and push,
 and tell Ronak it's live.
@@ -184,4 +182,5 @@ and tell Ronak it's live.
 {"slug": "...", "series": 5, "sport": "cricket", "headline": "...", "format": "single|carousel",
  "status": "pending|published|expired|rejected", "created": "ISO time", "published": "ISO time or null",
  "media_id": null, "sources": ["..."]}
+(media_id / reel_media_id now hold the Buffer post ids.)
 ```

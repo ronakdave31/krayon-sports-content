@@ -165,32 +165,36 @@ Send Ronak (SendUserMessage + SendUserFile, then a short push notification):
   **reel only**, or tell me what to change."
 Say in the message what time it will go live (today's peak time). Then wait for his reply in this run. If he asks for changes: edit, re-render, re-push, show again.
 
-## 6. Publish (only after Ronak's reply, at today's peak time)
+## 6. Publish (only after Ronak's reply, at today's peak time) with the Buffer connector
 
-Find the accounts with Windsor.ai `get_connectors`: connector `instagram`, the account named `krayon_medias`
-(NOT `krayon_sports`, id 17841463737212811); connector `linkedin_organic`, the Krayon Medias company page.
-If an account is missing, do not publish there: send Ronak the files and text to post by hand and say which
-connection is missing.
+Publishing now goes through **Buffer** (free plan), not Windsor.ai. Organization "My organization"
+`6b1576981720192ab24515d4`. Channels (check with `list_channels` if anything fails):
+- Instagram **krayon_medias**: `6b1577a25ead0a865d33030c`
+- LinkedIn Krayon Medias page: look it up with `list_channels` (service `linkedin`). If it is not there, LinkedIn
+  isn't connected yet: send Ronak the LinkedIn text and carousel.pdf to post by hand.
+- NEVER post Krayon Medias content to `krayon_sports` (`6b15780f5ead0a865d33062a`).
 
-Instagram (`execute_action`, connector `instagram`, the krayon_medias account id):
-- 1 slide: `create_image_post` `{"image_url", "caption"}`; 2-10 slides: `create_carousel_post` `{"image_urls", "caption"}`
-- Reel: `create_video_post` `{"video_url", "cover_url", "caption", "share_to_feed": false}`
-  (if the raw.githubusercontent.com video link is rejected, retry once with
-  `https://cdn.jsdelivr.net/gh/ronakdave31/krayon-sports-content@<sha>/medias/posts/<slug>/reel.mp4`)
-- "Application request limit reached": the post may have gone through. List media for `last_1dT` with `get_data`
-  and look for a new post after your first attempt before retrying. If unclear, do not retry; tell Ronak.
+All calls use `create_post` with `schedulingType: "automatic"` and `mode: "shareNow"` (publish immediately at the
+peak time). Asset URLs must be the commit-SHA raw.githubusercontent.com links (public, permanent).
+- Instagram carousel: `assets` = one `{"image": {"url": ..., "metadata": {"altText": ...}}}` per slide in order,
+  `metadata.instagram = {"type": "post", "shouldShareToFeed": true}`, `text` = Instagram caption.
+- Instagram single slide: the same with one image.
+- Instagram reel: `assets` = `[{"video": {"url": <reel.mp4>, "metadata": {"thumbnailOffset": 1500}}}]`,
+  `metadata.instagram = {"type": "reel", "shouldShareToFeed": false}`, same caption.
+- LinkedIn carousel: `assets` = `[{"document": {"url": <carousel.pdf>, "title": <short title>, "thumbnailUrl": <slide-1.jpg>}}]`,
+  `text` = LinkedIn text. Single slide: one image asset instead.
+After each call, check the returned post status with `get_post` (sent or sending is fine; error = tell Ronak the
+exact message and do not retry blindly). Never call create_post twice for the same item: if unsure, `list_posts`
+for that channel first.
+Buffer free plan limits: 10 scheduled posts per channel at a time and ~600 API requests a day; shareNow posts
+don't sit in the queue, so this is fine.
 
-LinkedIn (`execute_action`, connector `linkedin_organic`):
-- Carousel: `create_document_post` `{"document_url": <sha URL of carousel.pdf>, "title": <short title>, "commentary": <linkedin.md text>}`
-  (if it says still processing, call again later with the returned `document_urn`)
-- Single slide: `create_image_post` `{"image_url", "commentary"}`
-
-Then set `status` to `published`, store media ids and times, commit and push, and tell Ronak what is live.
+Then set `status` to `published`, store the Buffer post ids and times, commit and push, and tell Ronak what is live.
 
 ## posted.json entry
 
 ```json
 {"slug": "...", "pillar": "tips|trend|lab|festival", "theme": "dark|light", "headline": "...", "format": "single|carousel",
  "status": "pending|published|expired|rejected", "created": "ISO time", "published": "ISO time or null",
- "instagram_media_id": null, "reel_media_id": null, "linkedin_urn": null, "sources": ["..."]}
+ "buffer_post_id": null, "buffer_reel_id": null, "buffer_linkedin_id": null, "sources": ["..."]}
 ```
