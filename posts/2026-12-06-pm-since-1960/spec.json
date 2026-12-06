@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-06-pm-since-1960",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "104 / THE BREAKDOWN",
+ "thumb": {
+  "title": "First women's Test here since 1960",
+  "sub": "India v South Africa, Gqeberha, from Dec 9",
+  "ghost": "1960"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WOMEN'S TEST · GQEBERHA",
+   "grey": "St George's Park last hosted a women's Test in 1960.",
+   "white": "On Wednesday, India play there.",
+   "sub": "One-off Test v South Africa, December 9 to 12.",
+   "facts": [
+    [
+     "66",
+     "years since the last one"
+    ],
+    [
+     "DRS",
+     "in a women's Test in SA, a first"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY DRS IS NEWS",
+   "big": "1 of 21",
+   "body": "South Africa's 2024 home Test against England was the only one of 21 internationals that season played without DRS.",
+   "note": "This summer CSA is paying for DRS at every home international. Via CricTracker and NewsX."
+  },
+  {
+   "type": "text",
+   "kicker": "LAST TIME",
+   "title": "Chennai 2024: India made 603",
+   "bullets": [
+    "603/6 declared, then a women's Test record",
+    "Shafali Verma 205, Smriti Mandhana 149",
+    "Sneh Rana took 8 wickets in an innings",
+    "India won by 10 wickets"
+   ],
+   "footnote": "Via Wisden and News On AIR."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEW",
+   "title": "New captain. Old ground.",
+   "bullets": [
+    "Smriti Mandhana now leads India",
+    "Harmanpreet Kaur stepped down in October",
+    "Laura Wolvaardt leads South Africa",
+    "Three ODIs and three T20Is follow"
+   ],
+   "question": "Should women's teams play more Tests?"
+  }
+ ],
+ "concept": "The hook is a gap: 66 years. St George's Park last staged a women's Test in 1960, South Africa's very first. The hero uses the grey/white flip to put 1960 against this Wednesday, with 66 and DRS as the fact row. Slide 2 is one big stat, 1 of 21, to show why DRS in this Test is news. Slide 3 reminds fans what happened the last time these teams played a Test (India's record 603 in Chennai), and the last slide sets up the new captains and asks whether women should get more Tests. Cricket blue, type only: no player photos and no board or ICC logos.",
+ "caption": "First women's Test at this ground since 1960.\n\nIndia play South Africa in a one-off Test at St George's Park, Gqeberha, from Wednesday December 9. The ground last hosted a women's Test in 1960, when South Africa played their first.\n\nIt will also be the first women's Test in South Africa with DRS. In 2024 their home Test against England was the only one of 21 internationals that season played without it. This summer Cricket South Africa is paying for DRS at every home international.\n\nLast time these two met in a Test, India made 603/6 in Chennai and won by 10 wickets. Now Smriti Mandhana leads India after Harmanpreet Kaur stepped down as captain in October.\n\nShould women's teams play more Tests? Tell us below.\n\nVia CricTracker, NewsX, India TV, Female Cricket, Wisden and News On AIR.\n\n#KrayonSports #INDvSA #WomensCricket #TeamIndia #SmritiMandhana",
+ "sources": [
+  "https://www.crictracker.com/cricket-news/drs-to-be-used-in-south-africa-women-vs-india-women-test-at-st-georges-park/",
+  "https://newsx.com/sports/india-womens-test-against-south-africa-to-create-history-drs-set-for-first-ever-use-297198",
+  "https://www.indiatvnews.com/sports/cricket/india-vs-south-africa-women-s-test-to-feature-drs-for-first-time-in-country-s-history-2026-12-05-1061120",
+  "https://femalecricket.com/women-cricket-news/101110-south-africa-to-introduce-drs-in-womens-tests-for-first-time-during-india-series.html",
+  "https://womencricket.com/2026/11/09/smriti-mandhana-to-lead-as-bcci-announces-multi-format-squads-for-south-africa-tour/",
+  "https://www.aljazeera.com/sports/2026/10/6/harmanpreet-kaur-steps-down-as-captain-of-indias-womens-cricket-team",
+  "https://www.wisden.com/series/south-africa-in-india-women-2024/cricket-news/india-amass-world-record-womens-test-total-against-south-africa",
+  "https://newsonair.gov.in/india-secure-10-wicket-win-over-south-africa-in-one-off-test-match"
+ ]
+}
