@@ -13,13 +13,34 @@ Image host: this repo. Public URL of a file:
 `https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/<commit-sha>/medias/posts/<slug>/<file>`
 (always the commit SHA from `git rev-parse HEAD` after pushing, never `main`).
 
-## Look (Krayon Medias brand guide, not the Krayon Sports theme)
+## Look: the @krayon_medias house style (never the Krayon Sports theme)
 
-The renderers in this folder use the Krayon Medias brand: off-white paper background `#F2F0EA`, near-black ink
-`#0E0E0E` text, coral `#FF5436` kickers, soft blue and coral glows, grey `#6E6E68` meta text, the gradient dot
-(blue centre, coral, violet edge) after headlines, Bricolage Grotesque for type, DM Mono for small labels,
-and the black "krayon MEDIAS" logo on the last slide and end card. Never switch to the dark Krayon Sports look.
-Pillar colour chips: tips blue `#2E5BFF`, trend coral `#FF5436`, lab violet `#7C3AED`, festival gold `#F5B301`.
+Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` (posts + thumbnail) and
+`render_agency_reel.py` (reel). Never use the Krayon Sports renderers, news ticker, progress bar or music.
+
+- Background near-black `#0E0E0E` or paper `#F2F0EA`. Alternate dark and light between posts so the grid
+  reads as a pattern; inside a carousel, mixing both is fine.
+- Tiny DM Mono eyebrow top-left (e.g. FIRST PRINCIPLE, THE DIFFERENCE, CLIENT SAYS, TRANSLATED, FREE TOOL),
+  thin concentric arcs in the top-right corner.
+- Big two-colour headline: `line1` in ink/paper, `line2` in coral, blue or violet. Short and punchy, like
+  "Nobody reads. / Everybody looks." or "Your logo is not your / brand."
+- One short body line, then ONE visual idea: bullets, steps, chat (client POV), compare, stat, swatches, receipt.
+- `krayon.` logo bottom-left, krayonmedias.com bottom-right. No emoji inside slides (the fonts can't draw them);
+  emoji are fine in captions.
+- Reels: calm editorial motion (panels wipe up, lines rise in, arcs drift), **silent: no music of any kind**.
+  Ronak can add audio in the Instagram app himself if he wants.
+
+## Think like an agency (the creative angle)
+
+Every post must have an idea, not just information. Ronak wants the concept with every post. Good angles:
+- **First principles**: a sharp truth about brands ("Your logo is not your brand.", "Nobody reads. Everybody looks.")
+- **Client translated / POV**: the funny gap between what clients say and what they mean ("Make it pop."),
+  light Hinglish is welcome, never mocking a real client
+- **Before / after thinking**: show the fix, not just the rule
+- **Trend breakdowns** from the agency's view: what a launch or campaign teaches a brand
+- **Krayon Lab**: one free tool, the problem it solves, 3 steps
+- **Festivals**: a warm greeting with a clever design idea (like "Our kind of rangoli." or "The flute is hollow.")
+Write the post as Krayon talking to founders and marketing heads: confident, warm, a little witty.
 
 ## Peak posting time (changes every day)
 
@@ -51,7 +72,7 @@ Ronak can change this table and the run times.
 - Facts, figures and trend claims only from pages you actually opened, at least 2 independent sources for any
   number you print. Label estimates as "est." and name the source in the caption.
 - No other brands' logos, no screenshots of other people's work, no photos of real people, no licensed or trending
-  music (the reel's own synthesised beat only). Brand names may appear as plain text when they are the news.
+  music (no music in reels at all). Brand names may appear as plain text when they are the news.
 - Never claim results, clients or numbers for Krayon Medias that Ronak has not given. No fake testimonials.
 - Don't repeat a topic already in `posted.json` within 60 days.
 - Stay politically and religiously neutral; festival posts are warm greetings plus a useful marketing angle.
@@ -61,9 +82,10 @@ Ronak can change this table and the run times.
 ```bash
 cd medias
 pip install --break-system-packages fonttools pillow >/dev/null
+which ffmpeg >/dev/null || (apt-get install -y ffmpeg >/dev/null)
 which rsvg-convert || (apt-get install -y librsvg2-bin >/dev/null)
 ```
-Read `posted.json`: the last `series` number, the last 5 pillars and topics, and any `pending` entries.
+Read `posted.json`: the last 5 pillars, topics and themes, and any `pending` entries.
 A `pending` entry from an earlier day is stale: set it to `expired`, never publish it.
 
 ## 2. Pick the pillar and the topic
@@ -95,19 +117,18 @@ Topic guidance:
 
 ## 3. Shape the post
 
-- Carousel of 3-6 slides is the default: `hero` first, then `stat` / `bars` / `text`, last slide ends with a question.
-  A single `hero` slide is fine for festival greetings.
-- Spec format is documented at the top of `render.py`. Use `"sport"` for the pillar key above,
-  `"tag"` = DESIGN TIP | MARKETING TIP | TREND BREAKDOWN | KRAYON LAB | FESTIVE BRIEF,
-  `"series"` = `NN / THE TIP` | `NN / THE BREAKDOWN` | `NN / FREE TOOL` | `NN / FESTIVE` (NN = last + 1).
-- Slug: `YYYY-MM-DD-short-topic`. Folder: `posts/<slug>/`.
+- 3-6 slides is the default (cover, 1-4 idea slides, last slide asks a question or gives the takeaway).
+  A single slide is fine for a first-principle post or a festival greeting.
+- Spec format is documented at the top of `render_agency.py`. Set `"pillar"` (tips|trend|lab|festival) and
+  `"theme"` (dark|light, opposite of the last post in posted.json).
+- Slug: `YYYY-MM-DD-short-topic`. Folder: `posts/<slug>/`. Put `concept`, `caption`, `linkedin` and `sources` in the spec.
 - **Instagram caption**: hook (first 5 words matter) · 2-4 short lines · one question · 4-6 hashtags, always
   `#KrayonMedias`. Under 2,000 characters.
-- **LinkedIn text**: rewrite for LinkedIn (not a copy): a strong first line, 3-6 short lines with the takeaway,
-  a question, 3 hashtags incl. `#KrayonMedias`. Under 1,300 characters. Save as `posts/<slug>/linkedin.md`.
+- **LinkedIn text**: rewritten for LinkedIn (not a copy): a strong first line, 3-6 short lines with the takeaway,
+  a question, 3 hashtags incl. `#KrayonMedias`. Under 1,300 characters. Also save it as `posts/<slug>/linkedin.md`.
 
 ```bash
-python3 render.py posts/<slug>/spec.json
+python3 render_agency.py posts/<slug>/spec.json
 ```
 Open `preview.jpg` and every slide with the Read tool. Fix any WARNING, or anything cramped, overlapping, cut off
 or too empty, by editing text and re-rendering.
@@ -115,12 +136,12 @@ or too empty, by editing text and re-rendering.
 ## 4. Reel, LinkedIn PDF and YouTube package
 
 ```bash
-python3 render_kinetic.py posts/<slug>/spec.json   # reel.mp4 + reel-cover.jpg (1080x1920, original beat)
-python3 render_thumbs.py posts/<slug>/spec.json    # yt-thumbnail.jpg (1280x720)
-python3 -c "from PIL import Image;import glob,sys;d=sys.argv[1];f=sorted(glob.glob(d+'/slide-*.jpg'));f=[x for x in f if 'overlay' not in x];ims=[Image.open(x).convert('RGB') for x in f];ims[0].save(d+'/carousel.pdf',save_all=True,append_images=ims[1:],resolution=150)" posts/<slug>
+python3 render_agency_reel.py posts/<slug>/spec.json      # reel.mp4 + reel-cover.jpg (1080x1920, silent)
+python3 render_agency.py posts/<slug>/spec.json --thumb   # yt-thumbnail.jpg (1280x720)
+python3 -c "from PIL import Image;import glob,sys;d=sys.argv[1];f=sorted(glob.glob(d+'/slide-*.jpg'));ims=[Image.open(x).convert('RGB') for x in f];ims[0].save(d+'/carousel.pdf',save_all=True,append_images=ims[1:],resolution=150)" posts/<slug>
 ```
 Check the reel: pull 4-6 frames with ffmpeg (`-ss <t> -frames:v 1`) and look at them; ffprobe must show
-h264 + aac, 1080x1920, 30 fps, 5-90 s.
+h264 (+ a silent aac track), 1080x1920, 30 fps, 5-90 s.
 Write `posts/<slug>/youtube.md`: **Title** under 100 characters ending in `#Shorts`; **Description** 2-3 short
 paragraphs, then "Krayon Medias: colouring ideas into reality." and "Instagram: @krayon_medias", 3-5 hashtags
 incl. #Shorts; **Tags** 6-10 search phrases. Same writing rules.
@@ -169,7 +190,7 @@ Then set `status` to `published`, store media ids and times, commit and push, an
 ## posted.json entry
 
 ```json
-{"slug": "...", "series": 1, "pillar": "tips|trend|lab|festival", "headline": "...", "format": "single|carousel",
+{"slug": "...", "pillar": "tips|trend|lab|festival", "theme": "dark|light", "headline": "...", "format": "single|carousel",
  "status": "pending|published|expired|rejected", "created": "ISO time", "published": "ISO time or null",
  "instagram_media_id": null, "reel_media_id": null, "linkedin_urn": null, "sources": ["..."]}
 ```
