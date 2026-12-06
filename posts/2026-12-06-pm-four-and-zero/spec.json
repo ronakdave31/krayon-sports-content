@@ -1,0 +1,32 @@
+{
+ "slug": "2026-12-06-pm-four-and-zero",
+ "tag": "HOCKEY",
+ "sport": "indian",
+ "series": "103 / THE BREAKDOWN",
+ "thumb": {"title": "India has never hosted this World Cup", "sub": "Hockey India bids for 2027 and 2030", "ghost": "0"},
+ "slides": [
+  {"type": "hero", "kicker": "HOCKEY · WORLD CUP BIDS",
+   "grey": "India has hosted the men's World Cup four times.",
+   "white": "The women's World Cup? Never.",
+   "sub": "Hockey India now plans to bid for both in 2030.",
+   "facts": [["4", "men's World Cups in India"], ["0", "women's, in 16 editions"]]},
+  {"type": "text", "kicker": "THE FOUR BIDS", "title": "Four World Cups on the table",
+   "bullets": ["Junior Men's World Cup, 2027", "Junior Women's World Cup, 2027", "Men's World Cup, 2030", "Women's World Cup, 2030"],
+   "footnote": "Confirmed by Hockey India secretary general Bhola Nath Singh."},
+  {"type": "text", "kicker": "THE MEN'S HISTORY", "title": "Four times since 1982",
+   "bullets": ["1982: Bombay", "2010: New Delhi", "2018: Bhubaneswar", "2023: Bhubaneswar and Rourkela"],
+   "footnote": "The women's World Cup began in 1974. It has never come to India."},
+  {"type": "text", "kicker": "WHAT'S NEXT", "title": "FIH has the final say",
+   "bullets": ["Eight states have shown interest", "Punjab, Odisha and Tamil Nadu lead the 2030 race", "Other countries are expected to bid", "FIH picks after assessing every bid"],
+   "question": "Should India host the women's World Cup?"}
+ ],
+ "concept": "The whole story fits in two numbers: 4 and 0. India has hosted the men's Hockey World Cup four times and the women's World Cup never, in 16 editions since 1974. The hero uses the Krayon grey/white flip to set them side by side, with 4 and 0 as the fact row. Slide 2 lists the four bids Hockey India just confirmed as a clean checklist, slide 3 shows the four men's hosts to make the gap feel real, and the last slide explains who decides and asks whether the women's World Cup should finally come home. Indian orange, type only: no player photos, no FIH or Hockey India logos.",
+ "caption": "Four men's World Cups. Zero women's.\n\nIndia has hosted the men's Hockey World Cup four times: 1982, 2010, 2018 and 2023. The women's World Cup has had 16 editions since 1974 and none of them came to India.\n\nThat could change. Hockey India secretary general Bhola Nath Singh says India will bid for four FIH events: the 2027 Junior Men's and Women's World Cups and the 2030 senior Men's and Women's World Cups.\n\nEight states have shown interest. Punjab, Odisha and Tamil Nadu are seen as the frontrunners for 2030. New Hockey India president RP Singh is confident but says the final call rests with FIH after it weighs the other bids.\n\nShould India host the women's World Cup? Tell us below.\n\nVia News On AIR, PTI via ThePrint and possible11.\n\n#KrayonSports #IndianHockey #HockeyWorldCup #HockeyIndia #WomensHockey",
+ "sources": [
+  "https://newsonair.gov.in/india-to-bid-for-next-years-fih-junior-mens-womens-world-cups-as-well-as-2030-senior-mens-and-womens-world-cups/",
+  "https://possible11.com/news/hockey-india-to-bid-for-2027-junior-2030-senior-men-and-womens-world-cups/",
+  "https://theprint.in/sport/punjab-tn-odisha-in-race-to-host-mens-and-womens-fih-wc-in-2030/3085856/",
+  "https://en.wikipedia.org/wiki/Women%27s_FIH_Hockey_World_Cup",
+  "https://khelnow.com/olympic-sports/2023-01-list-of-hockey-fih-mens-world-cup-host-so-far"
+ ]
+}
