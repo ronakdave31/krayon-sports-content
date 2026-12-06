@@ -2002,5 +2002,30 @@
    "https://en.wikipedia.org/wiki/Women%27s_FIH_Hockey_World_Cup",
    "https://khelnow.com/olympic-sports/2023-01-list-of-hockey-fih-mens-world-cup-host-so-far"
   ]
+ },
+ {
+  "slug": "2026-12-06-pm-since-1960",
+  "series": 104,
+  "sport": "cricket",
+  "headline": "St George's Park last hosted a women's Test in 1960. On Wednesday, India play there.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-06T12:13:00Z",
+  "published": "2026-12-06T12:18:00Z",
+  "media_id": null,
+  "carousel_status": "unconfirmed",
+  "note": "Carousel call at ~12:17 UTC returned 'Application request limit reached'; get_data only had an ~8h-old cache so it could not confirm. Not retried, Ronak to check the grid. Reel published.",
+  "reel_media_id": "18192556384414681",
+  "reel_published": "2026-12-06T12:18:00Z",
+  "sources": [
+   "https://www.crictracker.com/cricket-news/drs-to-be-used-in-south-africa-women-vs-india-women-test-at-st-georges-park/",
+   "https://newsx.com/sports/india-womens-test-against-south-africa-to-create-history-drs-set-for-first-ever-use-297198",
+   "https://www.indiatvnews.com/sports/cricket/india-vs-south-africa-women-s-test-to-feature-drs-for-first-time-in-country-s-history-2026-12-05-1061120",
+   "https://femalecricket.com/women-cricket-news/101110-south-africa-to-introduce-drs-in-womens-tests-for-first-time-during-india-series.html",
+   "https://womencricket.com/2026/11/09/smriti-mandhana-to-lead-as-bcci-announces-multi-format-squads-for-south-africa-tour/",
+   "https://www.aljazeera.com/sports/2026/10/6/harmanpreet-kaur-steps-down-as-captain-of-indias-womens-cricket-team",
+   "https://www.wisden.com/series/south-africa-in-india-women-2024/cricket-news/india-amass-world-record-womens-test-total-against-south-africa",
+   "https://newsonair.gov.in/india-secure-10-wicket-win-over-south-africa-in-one-off-test-match"
+  ]
  }
 ]
