@@ -1960,5 +1960,26 @@
    "https://www.flashscore.com/news/soccer-premier-league-chelsea-thrash-10-man-liverpool-as-barcola-sees-red/GG4qT8hJ/",
    "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026"
   ]
+ },
+ {
+  "slug": "2026-12-06-am-first-pole",
+  "series": 102,
+  "sport": "f1",
+  "headline": "Isack Hadjar, 22. First F1 pole. He beat Verstappen in Q1, Q2 and Q3.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-06T04:05:00Z",
+  "published": "2026-12-06T04:13:54Z",
+  "media_id": "18035846510681559",
+  "note": "Carousel call returned 'Application request limit reached' but get_data confirmed it live at 04:13:54 UTC; not retried.",
+  "reel_media_id": "17979165717176535",
+  "reel_published": "2026-12-06T04:15:00Z",
+  "sources": [
+   "https://www.grandprix.com/races/abu-dhabi-gp-2026-qualifying-report.html",
+   "https://www.thenationalnews.com/sport/f1/2026/12/05/abu-dhabi-gp-isack-hadjar-claims-maiden-pole-in-final-race-of-season/",
+   "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
+   "https://www.malaymail.com/news/sports/2026/12/06/red-bulls-hadjar-beats-verstappen-yet-again-to-grab-abu-dhabi-pole/246149",
+   "https://sports.yahoo.com/f1/articles/f1-qualifying-results-2026-abu-152438854.html"
+  ]
  }
 ]
