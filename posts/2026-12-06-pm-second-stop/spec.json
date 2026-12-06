@@ -1,0 +1,58 @@
+{
+ "slug": "2026-12-06-pm-second-stop",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "105 / THE GRID",
+ "thumb": {
+  "title": "Verstappen wins Abu Dhabi from P4",
+  "sub": "Season finale · the second stop won it",
+  "ghost": "P1"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "F1 · ABU DHABI GP · RESULT",
+   "grey": "Verstappen started fourth.",
+   "white": "He took the lead on lap 57 of 58.",
+   "sub": "A second stop for fresh softs won it.",
+   "facts": [
+    [
+     "P4",
+     "Verstappen's grid slot"
+    ],
+    [
+     "P8",
+     "pole-sitter Hadjar's finish"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE GAMBLE · LAP",
+   "big": "35",
+   "body": "Verstappen pitted a second time for new soft tyres and rejoined seventh. Piastri made his only stop on the same lap.",
+   "note": "Verstappen called his middle stint on mediums \"very tough\"."
+  },
+  {
+   "type": "text",
+   "kicker": "FROM SEVENTH TO FIRST",
+   "title": "23 laps on fresh softs",
+   "bullets": [
+    "Past Russell, Antonelli and Norris",
+    "McLaren's mediums struggled late on",
+    "Piastri held on until the penultimate lap",
+    "Podium: Verstappen, Piastri, Antonelli"
+   ],
+   "question": "Two stops or one: would you have gambled?"
+  }
+ ],
+ "concept": "A race decided in the pit lane, told as one number. The hero sets up the twist in grey (started fourth, pitted twice) and lands the result in white: the pass on lap 57 of 58, with the pole-sitter's slide to eighth as the counterweight fact. Slide 2 puts 'Lap 35' huge, because that one decision (a second stop for new softs while Piastri stopped once) is the whole explainer. Slide 3 shows what the gamble bought: 23 laps of fresh rubber that carried him from seventh to first. F1 red throughout, no cars, drivers or team logos.",
+ "caption": "Started fourth. Pitted twice. Won on lap 57 of 58.\n\nMax Verstappen won the Abu Dhabi GP season finale by passing Oscar Piastri on the penultimate lap. The race turned on lap 35: Verstappen came in for a second stop and new soft tyres, rejoining seventh. Piastri made his only stop on the same lap.\n\nOn fresh softs Verstappen picked off Russell, Antonelli and Norris, then caught Piastri. Kimi Antonelli completed the podium. Pole-sitter Isack Hadjar finished eighth.\n\nTwo stops or one: would you have gambled?\n\n#KrayonSports #F1 #AbuDhabiGP #Formula1 #MaxVerstappen #OscarPiastri",
+ "sources": [
+  "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+  "https://sports.yahoo.com/f1/articles/verstappen-caps-sensational-race-win-154839376.html",
+  "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+  "https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight/",
+  "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake"
+ ]
+}
