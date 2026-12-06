@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-06-am-first-pole",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "102 / THE GRID",
+ "thumb": {
+  "title": "Hadjar beats Verstappen to pole",
+  "sub": "Abu Dhabi GP · first career pole",
+  "ghost": "P1"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "F1 · ABU DHABI · QUALIFYING",
+   "grey": "Isack Hadjar, 22. First F1 pole.",
+   "white": "He beat Verstappen in Q1, Q2 and Q3.",
+   "sub": "And it tilts the fight for third.",
+   "facts": [
+    [
+     "1:23.956",
+     "Hadjar's pole lap"
+    ],
+    [
+     "0.208s",
+     "ahead of Verstappen in Q3"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "HADJAR'S MARGIN OVER VERSTAPPEN",
+   "title": "Ahead in every round",
+   "rows": [
+    [
+     "Q1",
+     "1:24.544 v 1:24.635",
+     0.091,
+     "0.091s"
+    ],
+    [
+     "Q2",
+     "1:24.110 v 1:24.171",
+     0.061,
+     "0.061s"
+    ],
+    [
+     "Q3",
+     "1:23.956 v 1:24.164",
+     0.208,
+     "0.208s"
+    ]
+   ],
+   "note": "Times via GrandPrix.com."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT MATTERS",
+   "title": "Red Bull start ahead of McLaren",
+   "bullets": [
+    "Red Bull and McLaren: 456 points each",
+    "Red Bull start P1 (Hadjar) and P4 (Verstappen)",
+    "McLaren start P5 (Piastri) and P7 (Norris)",
+    "Mercedes split them: Antonelli P2, Russell P3",
+    "Race: tonight, 6:30 pm IST"
+   ],
+   "question": "Can McLaren pass both Red Bulls by the flag?"
+  }
+ ],
+ "concept": "A first-pole moment told as a team-mate story. The hero puts the human line in grey (22, first pole) and the sharper fact in white: he beat Verstappen in all three rounds. Slide 2 proves it with three bars, one per qualifying round, so the Q3 margin visibly jumps. Slide 3 turns the grid into stakes for the tied fight for third: two Red Bulls ahead of two McLarens, with Mercedes in between. F1 red throughout, no car images or team logos.",
+ "caption": "First pole. And he beat Max Verstappen to it.\n\nIsack Hadjar, 22, took his first F1 pole at the Abu Dhabi finale with a 1:23.956. He was quicker than his Red Bull team-mate Verstappen in Q1, Q2 and Q3, by 0.208s in the last round.\n\nWhy it matters tonight: Red Bull and McLaren are level on 456 points in the fight for third. Red Bull start P1 and P4. McLaren start P5 and P7, with both Mercedes cars of Antonelli and Russell in between.\n\nThe race starts at 6:30 pm IST.\n\nCan McLaren pass both Red Bulls by the flag?\n\n#KrayonSports #F1 #AbuDhabiGP #Formula1 #IsackHadjar #RedBullRacing",
+ "sources": [
+  "https://www.grandprix.com/races/abu-dhabi-gp-2026-qualifying-report.html",
+  "https://www.thenationalnews.com/sport/f1/2026/12/05/abu-dhabi-gp-isack-hadjar-claims-maiden-pole-in-final-race-of-season/",
+  "https://www.skysports.com/f1/news/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
+  "https://www.malaymail.com/news/sports/2026/12/06/red-bulls-hadjar-beats-verstappen-yet-again-to-grab-abu-dhabi-pole/246149",
+  "https://sports.yahoo.com/f1/articles/f1-qualifying-results-2026-abu-152438854.html"
+ ]
+}
