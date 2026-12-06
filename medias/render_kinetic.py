@@ -26,7 +26,7 @@ W, H, FPS = 1080, 1920, 30
 BPM = 116
 BEAT = 60 / BPM
 X0, XMAX = 80, 1000
-BG = (14, 14, 14)
+BG = (242, 240, 234)
 ACCENT = "#ff5436"
 SPORT_NAMES = {"tips": "DESIGN TIP", "trend": "TREND BREAKDOWN", "lab": "KRAYON LAB", "festival": "FESTIVE BRIEF",
                "work": "OUR WORK", "other": "KRAYON MEDIAS"}
@@ -176,7 +176,7 @@ def fmt_num(v, dec, commas):
 class Counter:
     """A big number that counts up (or pops in when it isn't a plain number)."""
 
-    def __init__(self, text, size, y, start, fill="#ffffff", x=X0, dur=0.9):
+    def __init__(self, text, size, y, start, fill="#0e0e0e", x=X0, dur=0.9):
         self.text, self.size, self.y, self.t, self.fill, self.x, self.dur = text, size, y, start, fill, x, dur
         self.num = parse_num(text)
         img, by, w = text_sprite(text, R.BOLD, size, fill, -0.04 * size)
@@ -256,7 +256,7 @@ class Bars:
         for i, r in enumerate(rows):
             ry = y + i * rh
             champ = hl and i == 0
-            name_img, nby, _ = text_sprite(r[0].upper(), R.BOLD, 30, "#ffffff" if champ else "#d8d6cf", 2)
+            name_img, nby, _ = text_sprite(r[0].upper(), R.BOLD, 30, "#0e0e0e" if champ else "#3a3a37", 2)
             sub_img = text_sprite(r[1], R.REG, 22, R.MUTED)[0] if r[1] else None
             w = max(10, bmax * r[2] / vmax)
             label = r[3] if len(r) > 3 else str(r[2])
@@ -278,7 +278,7 @@ class Bars:
             if it["sub"]:
                 paste(fr, it["sub"], X0 - 8, y + 34, clamp(p * 2) * a_out)
             w = it["w"] * p
-            col = (255, 84, 54) if it["champ"] else (70, 70, 66)
+            col = (255, 84, 54) if it["champ"] else (214, 211, 203)
             if w > 4:
                 if it["champ"]:
                     # gradient bar
@@ -296,7 +296,7 @@ class Bars:
             if num and p < 1:
                 pre, v, suf, dec, commas = num
                 txt = pre + fmt_num(v * p, dec, commas) + suf
-            li = text_sprite(txt, R.BOLD, 32 if it["champ"] else 28, "#ffffff" if it["champ"] else "#d8d6cf")[0]
+            li = text_sprite(txt, R.BOLD, 32 if it["champ"] else 28, "#0e0e0e" if it["champ"] else "#3a3a37")[0]
             paste(fr, li, it["bx"] + w + 14, y - 6, clamp(p * 2) * a_out)
 
 
@@ -380,7 +380,7 @@ def draw_motif(fr, lines, p, alpha=40):
             a, b = l[int(k)], l[int(k) + 1]
             pts = pts + [(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f)]
         if len(pts) > 1:
-            d.line(pts, fill=(255, 255, 255, alpha), width=3)
+            d.line(pts, fill=(14, 14, 14, alpha), width=3)
     fr.alpha_composite(ov)
 
 
@@ -412,10 +412,10 @@ class Scene:
         words = 0
         if typ == "hero":
             if s.get("grey"):
-                g = Words(s["grey"], R.BOLD, 86, "#8f8d86", y, t0, 0.06); self.items.append(g)
+                g = Words(s["grey"], R.BOLD, 86, "#9a978f", y, t0, 0.06); self.items.append(g)
                 y, t0 = g.bottom + 10, g.end_t
                 words += wordcount(s["grey"])
-            wv = Words(s["white"], R.BOLD, 104, "#ffffff", y, t0, 0.08); self.items.append(wv)
+            wv = Words(s["white"], R.BOLD, 104, "#0e0e0e", y, t0, 0.08); self.items.append(wv)
             self.items.append(DotFly(wv.last_end, wv.last_base, 104, wv.end_t - 0.1))
             y, t0 = wv.bottom + 40, wv.end_t + 0.2
             words += wordcount(s["white"])
@@ -430,7 +430,7 @@ class Scene:
                 for i, (big, small) in enumerate(facts):
                     c = Counter(big, 64, fy, t0 + 0.15 * i, x=X0 + i * colw, dur=0.8)
                     self.items.append(c); self.ticks += c.ticks
-                    self.items.append(Fade(small, R.REG, 28, "#9a9a93", fy + 84, t0 + 0.15 * i + 0.2, maxw=colw - 30, x=X0 + i * colw))
+                    self.items.append(Fade(small, R.REG, 28, "#6e6e68", fy + 84, t0 + 0.15 * i + 0.2, maxw=colw - 30, x=X0 + i * colw))
                 words += wordcount(*[f[1] for f in facts])
                 y = fy + 150
         elif typ == "stat":
@@ -439,27 +439,27 @@ class Scene:
             if s.get("dot", True) and not c.num:
                 self.items.append(DotFly(X0 + c.w, c.base, 150, t0 + 0.4))
             y = c.base + 70; t0 += 0.9
-            wv = Words(s["body"], R.BOLD, 56, "#ffffff", y, t0, 0.045); self.items.append(wv)
+            wv = Words(s["body"], R.BOLD, 56, "#0e0e0e", y, t0, 0.045); self.items.append(wv)
             y, t0 = wv.bottom + 40, wv.end_t
             words += wordcount(s["body"])
             if s.get("note"):
-                fn = Fade(s["note"], R.REG, 36, "#9a9a93", y, t0); self.items.append(fn); words += wordcount(s["note"])
+                fn = Fade(s["note"], R.REG, 36, "#6e6e68", y, t0); self.items.append(fn); words += wordcount(s["note"])
                 y = fn.bottom
         elif typ == "text":
-            wv = Words(s["title"], R.BOLD, 92, "#ffffff", y, t0, 0.07); self.items.append(wv)
+            wv = Words(s["title"], R.BOLD, 92, "#0e0e0e", y, t0, 0.07); self.items.append(wv)
             y, t0 = wv.bottom + 50, wv.end_t
             words += wordcount(s["title"])
             for b in s.get("bullets", []):
-                f = Fade(b, R.REG, 40, "#f2f0ea", y, t0, maxw=XMAX - X0 - 40, x=X0 + 34)
+                f = Fade(b, R.REG, 40, "#2a2a28", y, t0, maxw=XMAX - X0 - 40, x=X0 + 34)
                 self.items.append(f); self.items.append(BulletBar(y, f.bottom, t0, self.sport_col))
                 y, t0 = f.bottom + 34, t0 + 0.45
                 words += wordcount(b)
             if s.get("question"):
-                wq = Words(s["question"], R.BOLD, 52, "#ffffff", y + 20, t0, 0.05); self.items.append(wq)
+                wq = Words(s["question"], R.BOLD, 52, "#0e0e0e", y + 20, t0, 0.05); self.items.append(wq)
                 words += wordcount(s["question"])
                 y = wq.bottom
         elif typ == "bars":
-            wv = Words(s["title"], R.BOLD, 84, "#ffffff", y, t0, 0.07); self.items.append(wv)
+            wv = Words(s["title"], R.BOLD, 84, "#0e0e0e", y, t0, 0.07); self.items.append(wv)
             y, t0 = wv.bottom + 60, wv.end_t
             b = Bars(s["rows"], y, t0, s.get("highlight_first", False), self.sport_col)
             self.items.append(b); self.ticks += b.ticks
@@ -534,11 +534,11 @@ class EndCard:
     kind = "end"
 
     def __init__(self):
-        svg = open(os.path.join(R.HERE, "brand/krayon-logo-white.svg")).read()
+        svg = open(os.path.join(R.HERE, "brand/krayon-logo-black.svg")).read()
         inner = re.search(r"<svg[^>]*>(.*)</svg>", svg, re.S).group(1).replace('id="kdot"', 'id="edot"').replace("url(#kdot)", "url(#edot)")
         sc = 740 / 316.59
         self.logo = svg_img(f'<g transform="translate({-44.64*sc+30:.1f} {-150.71*sc+4:.1f}) scale({sc:.3f})">{inner}</g>', 800, 240)
-        self.follow = Words("Follow for ideas that grow brands.", R.BOLD, 46, "#ffffff", 1080, 0.35, 0.05, maxw=900, x=150)
+        self.follow = Words("Follow for ideas that grow brands.", R.BOLD, 46, "#0e0e0e", 1080, 0.35, 0.05, maxw=900, x=150)
         self.handle = text_sprite("@KRAYON_MEDIAS", R.BOLD, 34, ACCENT, 6)
         self.dur = 6 * BEAT
         self.ticks = []
@@ -570,7 +570,7 @@ def make_ticker(spec):
 def overlays(fr, t, total, ticker, show):
     d = ImageDraw.Draw(fr)
     # progress bar
-    d.rectangle([X0, 300, XMAX, 304], fill=(42, 42, 40, 255))
+    d.rectangle([X0, 300, XMAX, 304], fill=(214, 211, 203, 255))
     d.rectangle([X0, 300, X0 + (XMAX - X0) * clamp(t / total), 304], fill=(255, 84, 54, 255))
     if not show:
         return
@@ -590,7 +590,8 @@ def background():
     bg = Image.new("RGBA", (W, H), BG + (255,))
     glow = Image.new("RGBA", (W, H))
     g = ImageDraw.Draw(glow)
-    g.ellipse([300, 500, 1500, 1700], fill=(255, 84, 54, 40))
+    g.ellipse([300, 500, 1500, 1700], fill=(255, 84, 54, 34))
+    g.ellipse([-500, -200, 500, 800], fill=(46, 91, 255, 26))
     glow = glow.filter(ImageFilter.GaussianBlur(160))
     bg.alpha_composite(glow)
     return bg

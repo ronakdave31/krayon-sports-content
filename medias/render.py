@@ -31,13 +31,15 @@ from fontTools.pens.boundsPen import BoundsPen
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOLD = TTFont(os.path.join(HERE, "fonts/BricolageGrotesque-Bold.ttf"))
 REG = TTFont(os.path.join(HERE, "fonts/BricolageGrotesque-Regular.ttf"))
+MONO = TTFont(os.path.join(HERE, "fonts/DMMono-Regular.ttf"))
 W, H = 1080, 1350
 X0, XMAX = 80, 1000            # content column
 CONTENT_BOTTOM = 1140
 COLOURS = {"tips": "#2e5bff", "trend": "#ff5436", "lab": "#7c3aed", "festival": "#f5b301",
            "work": "#22c55e", "other": "#9a9a93"}
 ACCENT = "#ff5436"
-WHITE, OFF, GREY, MUTED, DIM, LINE = "#ffffff", "#f2f0ea", "#9a9a93", "#6e6e68", "#3a3a37", "#2a2a28"
+WHITE, OFF, GREY, MUTED, DIM, LINE = "#0e0e0e", "#0e0e0e", "#9a978f", "#6e6e68", "#dedbd3", "#d6d3cb"
+PAPER = "#f2f0ea"
 
 
 # ---------------- text as outlines ----------------
@@ -231,7 +233,7 @@ def slide_bars(c, s):
         w = max(8, bmax * val / vmax)
         champ = hl and i == 0
         c.mark(f"row{i}")
-        c.text(name.upper(), BOLD, 26, X0, ry + 22, WHITE if champ else "#d8d6cf", ls=2)
+        c.text(name.upper(), BOLD, 26, X0, ry + 22, WHITE if champ else "#3a3a37", ls=2)
         if sub:
             c.text(sub, REG, 20, X0, ry + 50, MUTED)
         if champ:
@@ -240,7 +242,7 @@ def slide_bars(c, s):
             c.text(label, BOLD, 30, bx + w + 22, ry + 28, WHITE)
         else:
             c.add(f'<rect x="{bx}" y="{ry}" width="{w:.0f}" height="34" rx="6" fill="{DIM}"/>')
-            c.text(label, BOLD, 26, bx + w + 16, ry + 27, "#d8d6cf")
+            c.text(label, BOLD, 26, bx + w + 16, ry + 27, "#3a3a37")
     br = s.get("bracket")
     if br:
         c.mark("bracket")
@@ -271,7 +273,7 @@ def slide_photo(c, s):
     dot_after(c, end, last, size)
     y = last + 20
     if s.get("sub"):
-        y, _ = c.block(s["sub"], REG, 30, y + 44, "#d8d6cf", 1.3)
+        y, _ = c.block(s["sub"], REG, 30, y + 44, "#3a3a37", 1.3)
         y += 10
     dy = 1120 - y
     c.parts[start:] = [f'<g transform="translate(0 {dy:.0f})">' + "".join(c.parts[start:]) + "</g>"]
@@ -288,7 +290,7 @@ TYPES = {"hero": slide_hero, "stat": slide_stat, "text": slide_text, "bars": sli
 
 # ---------------- frame ----------------
 def logo_group():
-    svg = open(os.path.join(HERE, "brand/krayon-logo-white.svg")).read()
+    svg = open(os.path.join(HERE, "brand/krayon-logo-black.svg")).read()
     inner = re.search(r"<svg[^>]*>(.*)</svg>", svg, re.S).group(1)
     inner = inner.replace('id="kdot"', 'id="ldot"').replace("url(#kdot)", "url(#ldot)")
     sc = 250 / 316.59
@@ -328,12 +330,18 @@ def render_slide(spec, i, n, overlay=False, spec_dir="."):
     # header
     c.text("KRAYON MEDIAS", BOLD, 26, X0, 128, OFF, ls=6)
     tag = spec.get("tag", "").upper()
-    tw = measure(tag, REG, 22, 5)
+    tw = measure(tag, MONO, 20, 3)
     c.add(f'<circle cx="{XMAX-tw-24:.0f}" cy="105" r="7" fill="{tagcol}"/>')
-    c.text(tag, REG, 22, XMAX, 112, MUTED, ls=5, anchor="end")
-    c.text(spec.get("series", "").upper(), REG, 22, XMAX, 140, MUTED, ls=5, anchor="end")
+    c.text(tag, MONO, 20, XMAX, 112, MUTED, ls=3, anchor="end")
+    c.text(spec.get("series", "").upper(), MONO, 20, XMAX, 140, MUTED, ls=3, anchor="end")
     c.add(f'<rect x="{X0}" y="170" width="{XMAX-X0}" height="2" fill="{LINE}"/>')
+    start = len(c.parts)
     bottom = TYPES[s["type"]](c, s)
+    if s["type"] != "photo":
+        # Krayon Medias: centre the content block in the space between the header and the footer
+        dy = max(0, min(260, (CONTENT_BOTTOM - bottom) * 0.5))
+        if dy > 4:
+            c.parts[start:] = [f'<g transform="translate(0 {dy:.0f})">' + "".join(c.parts[start:]) + "</g>"]
     if bottom > CONTENT_BOTTOM:
         print(f"WARNING slide {i+1}: content runs to y={bottom:.0f} (limit {CONTENT_BOTTOM}) - shorten text", file=sys.stderr)
     # footer
@@ -342,7 +350,7 @@ def render_slide(spec, i, n, overlay=False, spec_dir="."):
         c.add(logo_group())
         c.text("FOLLOW  →", BOLD, 28, XMAX, 1258, OFF, ls=4, anchor="end")
     else:
-        c.text(f"{i+1:02d} / {n:02d}", REG, 26, X0, 1258, MUTED, ls=5)
+        c.text(f"{i+1:02d} / {n:02d}", MONO, 24, X0, 1258, MUTED, ls=3)
         c.text("SWIPE  →", BOLD, 26, XMAX, 1258, OFF, ls=5, anchor="end")
     body = "\n".join(c.parts)
     if s["type"] == "photo":
@@ -350,12 +358,14 @@ def render_slide(spec, i, n, overlay=False, spec_dir="."):
                  f'<rect y="480" width="{W}" height="{H-480}" fill="url(#shadeBot)"/>')
         background = shade if overlay else photo_layer(s, spec_dir) + shade
     else:
-        background = (f'<rect width="{W}" height="{H}" fill="#0e0e0e"/>'
-                      f'<circle cx="{gx}" cy="{gy}" r="500" fill="url(#glow)"/>')
+        background = (f'<rect width="{W}" height="{H}" fill="{PAPER}"/>'
+                      f'<circle cx="{gx}" cy="{gy}" r="520" fill="url(#glow)"/>'
+                      f'<circle cx="{W-gx+120}" cy="{H-gy+200}" r="380" fill="url(#glow2)"/>')
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
 <defs>
  <radialGradient id="dot" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2e5bff"/><stop offset=".5" stop-color="#ff5436"/><stop offset="1" stop-color="#7c3aed"/></radialGradient>
- <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff5436" stop-opacity=".22"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff5436" stop-opacity=".16"/><stop offset="1" stop-color="#ff5436" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2e5bff" stop-opacity=".12"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
  <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed" stop-opacity="0"/><stop offset="1" stop-color="#ff5436"/></linearGradient>
  <linearGradient id="barg" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".15"/><stop offset="1" stop-color="#ff5436"/></linearGradient>
  {PHOTO_SHADE}
@@ -390,7 +400,7 @@ def main(spec_path):
             os.remove(osp)
     # contact sheet for previews
     ims = [Image.open(f).resize((432, 540)) for f in files]
-    sheet = Image.new("RGB", (432 * len(ims), 540), "#0e0e0e")
+    sheet = Image.new("RGB", (432 * len(ims), 540), "#f2f0ea")
     for k, im in enumerate(ims):
         sheet.paste(im, (k * 432, 0))
     sheet.save(os.path.join(outdir, "preview.jpg"), quality=85)

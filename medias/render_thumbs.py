@@ -24,7 +24,7 @@ DEFS = """<defs>
 
 
 def lines_for(sport):
-    o = 'stroke="#ffffff" stroke-opacity="0.08" stroke-width="3" fill="none"'
+    o = 'stroke="#0e0e0e" stroke-opacity="0.08" stroke-width="3" fill="none"'
     if sport == "football":
         return (f'<rect x="40" y="40" width="1200" height="640" {o}/><line x1="640" y1="40" x2="640" y2="680" {o}/>'
                 f'<circle cx="640" cy="360" r="110" {o}/><rect x="40" y="194" width="190" height="332" {o}/>'
@@ -59,11 +59,11 @@ def main(spec_path):
     tagcol = R.COLOURS.get(sport, R.GREY)
     kick = (hero.get("kicker") or spec.get("tag", "")).upper()
 
-    parts = [f'<rect width="{W}" height="{H}" fill="#0e0e0e"/>', lines_for(sport),
+    parts = [f'<rect width="{W}" height="{H}" fill="#f2f0ea"/>', lines_for(sport),
              f'<circle cx="980" cy="380" r="520" fill="url(#glow)"/>']
     if ghost:
-        p, _ = R.text_path(str(ghost), R.BOLD, 420, 1250, 600, "#ffffff", -16, "end")
-        parts.append(p.replace('fill="#ffffff"', 'fill="#ffffff" fill-opacity="0.06"'))
+        p, _ = R.text_path(str(ghost), R.BOLD, 420, 1250, 600, "#0e0e0e", -16, "end")
+        parts.append(p.replace('fill="#0e0e0e"', 'fill="#0e0e0e" fill-opacity="0.05"'))
     parts.append(f'<circle cx="77" cy="78" r="8" fill="{tagcol}"/>')
     ks = 30
     while R.measure(kick, R.BOLD, ks, 5) > 1080 and ks > 18:
@@ -82,20 +82,20 @@ def main(spec_path):
     block = len(sl) * sub_size * 1.1 + (16 if sl else 0) + len(tl) * lh
     y = 130 + (520 - block) / 2 + (sub_size * 0.85 if sl else size * 0.82)
     for ln in sl:
-        parts.append(R.text_path(ln, R.BOLD, sub_size, 62, y, "#8f8d86", -1)[0])
+        parts.append(R.text_path(ln, R.BOLD, sub_size, 62, y, "#9a978f", -1)[0])
         y += sub_size * 1.1
     if sl:
         y += 16 - sub_size * 1.1 + size * 0.85 + sub_size * 0.25
     end = 62
     for i, ln in enumerate(tl):
-        p, end = R.text_path(ln, R.BOLD, size, 58, y + i * lh, "#ffffff", -0.035 * size)
+        p, end = R.text_path(ln, R.BOLD, size, 58, y + i * lh, "#0e0e0e", -0.035 * size)
         parts.append(p)
     last = y + (len(tl) - 1) * lh
     r = max(16, size * 0.16)
     cx = min(end + 18 + r, 1240 - r)
     parts.append(mdot(cx, last - r, r))
 
-    logo = open(os.path.join(R.HERE, "brand/krayon-logo-white.svg")).read()
+    logo = open(os.path.join(R.HERE, "brand/krayon-logo-black.svg")).read()
     inner = re.search(r"<svg[^>]*>(.*)</svg>", logo, re.S).group(1).replace('id="kdot"', 'id="ldot"').replace("url(#kdot)", "url(#ldot)")
     sc = 230 / 316.59
     parts.append(f'<g transform="translate({1240 - 361.23 * sc:.1f} {690 - 247.27 * sc:.1f}) scale({sc:.4f})">{inner}</g>')

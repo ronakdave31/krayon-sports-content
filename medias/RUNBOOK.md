@@ -13,6 +13,33 @@ Image host: this repo. Public URL of a file:
 `https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/<commit-sha>/medias/posts/<slug>/<file>`
 (always the commit SHA from `git rev-parse HEAD` after pushing, never `main`).
 
+## Look (Krayon Medias brand guide, not the Krayon Sports theme)
+
+The renderers in this folder use the Krayon Medias brand: off-white paper background `#F2F0EA`, near-black ink
+`#0E0E0E` text, coral `#FF5436` kickers, soft blue and coral glows, grey `#6E6E68` meta text, the gradient dot
+(blue centre, coral, violet edge) after headlines, Bricolage Grotesque for type, DM Mono for small labels,
+and the black "krayon MEDIAS" logo on the last slide and end card. Never switch to the dark Krayon Sports look.
+Pillar colour chips: tips blue `#2E5BFF`, trend coral `#FF5436`, lab violet `#7C3AED`, festival gold `#F5B301`.
+
+## Peak posting time (changes every day)
+
+Each weekday has its own scheduled run, about 75 minutes before that day's peak time, so Ronak can approve before it.
+Publish at the peak time below (IST), not when the run starts:
+
+| Day | Peak time (IST) | Why |
+|---|---|---|
+| Mon | 7:00 pm | Indian audiences peak in the evening; Monday's strongest hour is around 7 pm |
+| Tue | 12:30 pm | Midweek lunch scroll, also a good LinkedIn slot |
+| Wed | 6:00 pm | Wednesday is the strongest day; 6 pm is one of its top slots |
+| Thu | 9:00 am | Thursday morning is a top Instagram slot and LinkedIn's work-morning peak |
+| Fri | 11:00 am | Friday afternoons drop off, so go late morning |
+| Sat | 7:30 pm | Weekend audiences scroll in the evening |
+| Sun | 8:30 pm | Sunday 8-10 pm catches people preparing for the week |
+
+If Ronak approves before the peak time, wait (sleep in short steps) and publish at the peak time.
+If he approves after it, publish right away. If Instagram Insights later show a better time for @krayon_medias,
+Ronak can change this table and the run times.
+
 ## Hard rules
 
 - **Preview first, always** (Ronak, 2026-12-06). Never publish anything until Ronak replies in this run.
@@ -115,9 +142,9 @@ Send Ronak (SendUserMessage + SendUserFile, then a short push notification):
 - "For YouTube": youtube.md text and yt-thumbnail.jpg
 - "Reply **yes** to publish to Instagram and LinkedIn, or **instagram only**, **linkedin only**, **post only**,
   **reel only**, or tell me what to change."
-Then wait for his reply in this run. If he asks for changes: edit, re-render, re-push, show again.
+Say in the message what time it will go live (today's peak time). Then wait for his reply in this run. If he asks for changes: edit, re-render, re-push, show again.
 
-## 6. Publish (only after Ronak's reply)
+## 6. Publish (only after Ronak's reply, at today's peak time)
 
 Find the accounts with Windsor.ai `get_connectors`: connector `instagram`, the account named `krayon_medias`
 (NOT `krayon_sports`, id 17841463737212811); connector `linkedin_organic`, the Krayon Medias company page.
