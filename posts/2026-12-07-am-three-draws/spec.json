@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-07-am-three-draws",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "106 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Three draws from the title",
+  "sub": "Game 10 drawn · Sindarov leads 6-4",
+  "ghost": "6-4"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 10",
+   "grey": "Gukesh had the edge. It ended in a draw.",
+   "white": "Three more draws make Sindarov champion.",
+   "sub": "Game 10 in Geneva was drawn in 43 moves.",
+   "facts": [["6-4", "Sindarov leads"], ["4", "games left"]]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW GAME 10 SLIPPED",
+   "title": "The edge that got away",
+   "bullets": [
+    "With White, Gukesh gave up the exchange with 17.Ng5",
+    "After 24.Be4 he had a clear advantage",
+    "27.a4 let Sindarov's king escape",
+    "Sindarov held and the game was drawn on move 43"
+   ],
+   "footnote": "ChessMars' engine check: 27.Qg5 was the stronger try."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT SINDAROV NEEDS",
+   "big": "1.5 / 4",
+   "body": "points from the last four games to reach 7.5 and win the title. Three draws would do it.",
+   "note": "Games 7 to 10 were all drawn."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT GUKESH NEEDS",
+   "big": "3 / 4",
+   "body": "points to make it 7-7 and force tiebreaks on 12 December. 3.5 keeps his title outright.",
+   "note": "Either way, he needs at least two wins."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 11 is today",
+   "bullets": [
+    "Sindarov has White",
+    "Starts at 7:30 pm IST in Geneva",
+    "Tiebreaks, if needed, on 12 December"
+   ],
+   "question": "Can Gukesh win two of the last four?"
+  }
+ ],
+ "concept": "After four straight draws the match is now a countdown, so the post is built on the maths. The hero flips from what Game 10 felt like (Gukesh had the edge) to what it means (three more draws make Sindarov champion), with the 6-4 score and four games left as facts. Slide 2 shows in four lines where the edge came from and where it slipped. Slides 3 and 4 put the two targets side by side as giant fractions: 1.5 / 4 for Sindarov, 3 / 4 for Gukesh. The last slide sets up today's Game 11 and the comment question. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Three draws. That is all Sindarov needs now.\n\nGame 10 of the World Chess Championship in Geneva was drawn in 43 moves. With White, Gukesh gave up the exchange with 17.Ng5 and had a clear advantage after 24.Be4. Then 27.a4 let Sindarov's king escape and the position levelled out.\n\nSindarov leads 6-4 with four games left. First to 7.5 is champion, so 1.5 more points will do it. Gukesh needs 3 from 4 to force tiebreaks on 12 December or 3.5 to keep his title outright. That means at least two wins.\n\nGame 11 is today at 7:30 pm IST. Sindarov has White.\n\nCan Gukesh win two of the last four? Tell us below.\n\nVia ChessMars, ChessItUp and Wikipedia.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://chessmars.com/blog/world-chess-championship-2026-game-10-gukesh-sindarov/",
+  "https://chessitup.com/live/world-championship/game-10",
+  "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+ ]
+}
