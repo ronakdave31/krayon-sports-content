@@ -1,0 +1,27 @@
+{
+ "slug": "2026-12-07-cheap-clicks",
+ "pillar": "service",
+ "service": "performance marketing",
+ "sector": "D2C & e-commerce",
+ "theme": "dark",
+ "slides": [
+  {"eyebrow": "MYTH VS TRUTH", "line1": "Cheap clicks are", "line2": "expensive.", "accent": "coral",
+   "body": "The quiet trap hiding in most ad dashboards.",
+   "visual": {"type": "compare", "items": [["Myth", "A low cost per click means the ads are working."], ["Truth", "Only the cost of a customer tells you that."]]}},
+  {"eyebrow": "DO THE MATHS", "line1": "Two ads.", "line2": "One real winner.", "accent": "blue",
+   "body": "Same ₹10,000 budget. An example for a D2C store.",
+   "visual": {"type": "compare", "items": [["Ad A: ₹5 a click", "2,000 clicks, 10 orders. ₹1,000 per order."], ["Ad B: ₹20 a click", "500 clicks, 20 orders. ₹500 per order."]]}},
+  {"eyebrow": "WHAT WE WATCH", "line1": "Track what", "line2": "pays the bills.", "accent": "violet",
+   "body": "Clicks are a means. These are the ends.",
+   "visual": {"type": "bullets", "items": ["Cost per customer, not per click", "Revenue for every rupee spent", "Customers who come back", "What happens after the click"]}},
+  {"eyebrow": "THE FIX", "line1": "Fix the page", "line2": "before the ad.", "accent": "coral", "theme": "light",
+   "body": "Most money is lost after the click, not before it.",
+   "visual": {"type": "steps", "items": ["Keep the ad's promise on the page", "One clear action per page", "Test one change at a time"]}},
+  {"eyebrow": "YOUR TURN", "line1": "What does one", "line2": "customer cost you?", "accent": "blue",
+   "body": "If that answer takes more than ten seconds, let's talk. Krayon Medias plans, runs and reads performance campaigns around that one number."}
+ ],
+ "concept": "A myth vs truth service spotlight for performance marketing. The cover flips a founder's favourite dashboard number on its head: 'Cheap clicks are expensive.' Slide 2 proves it with simple illustrative maths (clearly labelled as an example, not a client result): the ad with the pricier click wins because it brings customers at half the cost. Slides 3 and 4 show how a good performance partner thinks (track cost per customer, fix the landing page before spending more) and the last slide hands the founder one question they should be able to answer in ten seconds. Dark carousel with a light 'fix' slide in the middle, to start the grid pattern.",
+ "caption": "Cheap clicks can be the most expensive thing in your ad account. 💸\n\nAd A costs ₹5 a click. Ad B costs ₹20. Most dashboards cheer for Ad A.\nBut follow the clicks to the checkout (example numbers) and Ad B brings customers at half the cost.\n\nClicks are a means. Customers are the point. Track cost per customer, revenue for every rupee spent and what happens after the click. And fix the landing page before you raise the budget.\n\nQuick one: what does one new customer cost your brand today? 👇\n\nKrayon Medias plans, runs and reads performance campaigns around that number. Link in bio, or DM us. hello@krayonmedias.com\n\n#KrayonMedias #PerformanceMarketing #D2CIndia #DigitalMarketing #MetaAds #GoogleAds",
+ "linkedin": "Cheap clicks are expensive.\n\nTwo ads, same ₹10,000 budget (an illustrative example):\nAd A: ₹5 a click, 2,000 clicks, 10 orders. ₹1,000 per order.\nAd B: ₹20 a click, 500 clicks, 20 orders. ₹500 per order.\n\nMost dashboards would scale Ad A. The business should scale Ad B.\n\nCost per click tells you what traffic costs. Cost per customer tells you whether the ads work. So we watch cost per customer, revenue for every rupee spent, repeat buyers and what happens after the click. Often the fastest win is fixing the landing page, not raising the bid.\n\nFounders and marketing heads: how quickly can your team tell you what one new customer costs?\n\nKrayon Medias plans, runs and reads performance campaigns around that number: https://krayonmedias.com/performance-marketing or hello@krayonmedias.com\n\n#PerformanceMarketing #D2C #KrayonMedias",
+ "sources": ["https://neilpatel.com/blog/cpa-vs-cpc/", "https://searchenginejournal.com/which-metrics-matter-in-ppc/516710"]
+}
