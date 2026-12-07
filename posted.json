@@ -2040,14 +2040,15 @@
   "media_id": "6b159818584d9bf481deb47a",
   "reel_media_id": "6b159829d2f760b7338959c9",
   "reel_published": "2026-12-06T17:15:21Z",
-  "note": "Published via Buffer shareNow; both posts were 'sending' at last check. Constructors' P3 (Norris stewards' review) deliberately left out: no decision published at time of posting.",
+  "note": "Published via Buffer shareNow; both posts were 'sending' at last check. Constructors' P3 (Norris stewards' review) deliberately left out: no decision published at time of posting. CORRECTION (2026-12-07 pm run): the carousel Buffer post 6b159818584d9bf481deb47a actually failed with 'Instagram flagged this post as potential spam'; only the reel went live.",
   "sources": [
    "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
    "https://sports.yahoo.com/f1/articles/verstappen-caps-sensational-race-win-154839376.html",
    "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
    "https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight/",
    "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake"
-  ]
+  ],
+  "carousel_failed": true
  },
  {
   "slug": "2026-12-07-am-three-draws",
@@ -2061,12 +2062,13 @@
   "media_id": "6b16326c214dac02093ab1b2",
   "reel_media_id": "6b16327c1a952c2c384bd0d8",
   "reel_published": "2026-12-07T04:13:48Z",
-  "note": "Published via Buffer shareNow; both posts were 'sending' at last check.",
+  "note": "Published via Buffer shareNow; both posts were 'sending' at last check. CORRECTION (2026-12-07 pm run): the carousel Buffer post 6b16326c214dac02093ab1b2 actually failed with 'Instagram flagged this post as potential spam'; only the reel went live.",
   "sources": [
    "https://chessmars.com/blog/world-chess-championship-2026-game-10-gukesh-sindarov/",
    "https://chessitup.com/live/world-championship/game-10",
    "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-  ]
+  ],
+  "carousel_failed": true
  },
  {
   "slug": "2026-12-07-pm-four-draws",
@@ -2074,17 +2076,18 @@
   "sport": "football",
   "headline": "Four league draws in a row. Arsenal are still four points clear.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-07T08:13:38+00:00",
-  "published": null,
+  "published": "2026-12-07T08:14:15Z",
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b166ad785735df213aa9d9d",
   "sources": [
    "https://theanalyst.com/articles/tottenham-vs-arsenal-stats-north-london-derby-premier-league-12-2026",
    "https://www.thenationalnews.com/sport/football/2026/12/06/gabriel-rescues-point-for-arsenal-at-tottenham-as-north-london-derby-ends-in-draw/",
    "https://www.sportsmole.co.uk/football/arsenal/title-race/news/how-bad-gunners-match-unwanted-60-year-record-as-spurs-open-title-race_610656.html",
    "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-1-1-arsenal-183853258.html",
    "https://africa.espn.com/football/story/_/id/50702540/tottenham-arsenal-live-premier-league-latest-updates"
-  ]
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, 'sending' at last check). Carousel NOT published: Buffer post 6b166ac634ef1bbed711c18f failed with 'Instagram flagged this post as potential spam'. Not retried; Ronak told."
  }
 ]
