@@ -1,0 +1,110 @@
+{
+  "slug": "2026-12-07-pm-282-for-66",
+  "tag": "IPL BUSINESS",
+  "sport": "business",
+  "series": "108 / THE BREAKDOWN",
+  "slides": [
+    {
+      "type": "hero",
+      "kicker": "IPL 2027 AUCTION · GOA · DEC 16",
+      "grey": "1,220 signed up. 282 made the list.",
+      "white": "Only 66 will be bought.",
+      "sub": "The final auction list is out. About 4 names for every open spot.",
+      "facts": [
+        [
+          "282",
+          "players on the final list"
+        ],
+        [
+          "66",
+          "squad spots, 25 overseas"
+        ]
+      ]
+    },
+    {
+      "type": "bars",
+      "kicker": "WHO MADE THE CUT",
+      "title": "The 282, by group",
+      "rows": [
+        [
+          "Indians",
+          "uncapped",
+          196,
+          "196"
+        ],
+        [
+          "Overseas",
+          "capped",
+          64,
+          "64"
+        ],
+        [
+          "Indians",
+          "capped by India",
+          12,
+          "12"
+        ],
+        [
+          "Overseas",
+          "uncapped",
+          10,
+          "10"
+        ]
+      ],
+      "highlight_first": true,
+      "note": "208 Indians and 74 overseas players in total"
+    },
+    {
+      "type": "stat",
+      "kicker": "THE TOP BRACKET",
+      "big": "25",
+      "body": "Players at the top base price of Rs 2 crore, from Ben Stokes to Deepak Chahar and Avesh Khan.",
+      "note": "At the other end, 196 players start at Rs 30 lakh."
+    },
+    {
+      "type": "bars",
+      "kicker": "THE MONEY GAP",
+      "title": "Purse left, Rs crore",
+      "rows": [
+        [
+          "LSG",
+          "the most of any team",
+          47.45,
+          "47.45"
+        ],
+        [
+          "GT",
+          "the least of any team",
+          8.75,
+          "8.75"
+        ]
+      ],
+      "highlight_first": true,
+      "note": "Bidding starts 11 am IST, Dec 16, Goa"
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT IT MEANS",
+      "title": "An auction of unknowns",
+      "bullets": [
+        "7 in 10 on the list are uncapped Indians",
+        "Only 25 overseas spots for 74 overseas names",
+        "LSG can outspend GT more than five to one"
+      ],
+      "question": "Which of the 282 would you buy first?"
+    }
+  ],
+  "thumb": {
+    "title": "282 players. Only 66 IPL spots.",
+    "sub": "The IPL 2027 auction list, explained",
+    "ghost": "282"
+  },
+  "concept": "A funnel post. The register story (1,220 names) already ran, so this one picks up at the next cut: the hero stacks the three numbers of the funnel, 1,220 in muted grey, 282 and then 66 in white, so the eye drops through the narrowing pool. Slide 2 is a bar chart where the single lit bar, 196 uncapped Indians, towers over the 12 capped India players: the auction is mostly a bet on unknowns. Slide 3 is one giant gold 25 for the crowded Rs 2 crore bracket. Slide 4 sets the richest purse (LSG) against the poorest (GT) as two bars, so the gap is the visual. The close turns the ratios into what they mean and asks who fans would buy first. Business gold, type and charts only: no player photos, no team logos.",
+  "caption": "1,220 signed up. 282 made the list. Only 66 will be bought.\n\nThe final list for the IPL 2027 auction is out. Ten teams will bid for 66 squad spots in Goa on December 16, 25 of them for overseas players. That is about 4 names for every place.\n\nThis is an auction of unknowns. 196 of the 282 are uncapped Indians. Only 12 capped India players made the list.\n\n25 players sit at the top base price of Rs 2 crore, Ben Stokes among them. The money is uneven too: LSG have Rs 47.45 crore left to spend, GT just Rs 8.75 crore.\n\nWhich of the 282 would you buy first? Tell us below.\n\nList figures via Wisden, Khel Now, Udayavani and OneIndia.\n\n#KrayonSports #IPL2027 #IPLAuction #IPL #CricketBusiness",
+  "sources": [
+    "https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-shortlisted-players-full-list-auction",
+    "https://khelnow.com/cricket/ipl-2027-auction-players-shortlisted-202612",
+    "https://udayavani.com/sports/ipl-2027-auction-282-players-shortlisted-66-slots-available-check-team-wise-purse-and-top-players-006067?lang=en",
+    "https://www.oneindia.com/sports/cricket/ipl-2027-auction-282-players-shortlisted-ben-stokes-among-25-players-in-rs-2-crore-bracket-8279361.html"
+  ]
+}
