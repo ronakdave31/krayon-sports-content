@@ -54,6 +54,23 @@ So pick an angle that explains **why** something happened or **what it means**, 
   comments · 4–6 hashtags, always `#KrayonSports`. Under 2,000 characters. Credit sources in plain words
   when a figure is reported.
 
+### Tagging (Ronak, 2026-12-07)
+
+Tag the Instagram accounts of the main people and teams the story is about, on every post and reel:
+- **Who:** the 1-3 people and/or teams at the centre of the story (e.g. the player who scored, both clubs in a
+  result, the franchise in an auction story). Max 3 tags, so it never looks like spam. No tags for leagues/boards
+  unless they are the story, never betting or fantasy brands, and none on held sensitive stories.
+- **Verify every handle**: only use a handle you saw on the official website of the team or person, on their
+  verified profile in search results, or in `handles.json`. Never guess a handle from the name. If you cannot
+  confirm it, leave that tag out (and say so in the message to Ronak). Add each newly verified handle to
+  `handles.json` (`{"name": {"handle": "...", "source": "url", "verified": "date"}}`) so later runs reuse it.
+- **Caption (post and reel):** put the @handle right after the first mention of that person or team, e.g.
+  "Ben Stokes (@stokesy)" style, or add a line `Tagged: @a @b` just before the source credit if inline reads badly.
+- **Carousel:** also add Instagram user tags on slide 1: in the first image asset,
+  `"metadata": {"altText": ..., "userTags": [{"handle": "<handle without @>", "x": 0.5, "y": 0.5}, ...]}`
+  (spread x between 0.3 and 0.7 when there are several). Reels get caption mentions only.
+- Log the handles used in `posted.json` as `"tags": ["@a", "@b"]` and list them in the message to Ronak.
+
 Slug: `YYYY-MM-DD-am|pm-short-topic`. Series: last number + 1, format `NN / BREAKING`, `NN / THE BREAKDOWN`,
 `NN / THE GRID`, etc. Sport colour keys: `cricket` blue, `football` green, `f1`/`motorsport` red,
 `indian` orange, `business` gold.
