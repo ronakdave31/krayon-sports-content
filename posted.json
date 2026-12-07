@@ -2067,5 +2067,24 @@
    "https://chessitup.com/live/world-championship/game-10",
    "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
   ]
+ },
+ {
+  "slug": "2026-12-07-pm-four-draws",
+  "series": 107,
+  "sport": "football",
+  "headline": "Four league draws in a row. Arsenal are still four points clear.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-07T08:13:38+00:00",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "sources": [
+   "https://theanalyst.com/articles/tottenham-vs-arsenal-stats-north-london-derby-premier-league-12-2026",
+   "https://www.thenationalnews.com/sport/football/2026/12/06/gabriel-rescues-point-for-arsenal-at-tottenham-as-north-london-derby-ends-in-draw/",
+   "https://www.sportsmole.co.uk/football/arsenal/title-race/news/how-bad-gunners-match-unwanted-60-year-record-as-spurs-open-title-race_610656.html",
+   "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-1-1-arsenal-183853258.html",
+   "https://africa.espn.com/football/story/_/id/50702540/tottenham-arsenal-live-premier-league-latest-updates"
+  ]
  }
 ]

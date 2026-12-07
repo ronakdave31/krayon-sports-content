@@ -1,0 +1,85 @@
+{
+ "slug": "2026-12-07-pm-four-draws",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "107 / THE BREAKDOWN",
+ "thumb": {
+  "title": "Four draws in a row. Still top.",
+  "sub": "Tottenham 1-1 Arsenal",
+  "ghost": "1-1"
+ },
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "NORTH LONDON DERBY · SPURS 1-1 ARSENAL",
+   "grey": "Four league draws in a row.",
+   "white": "Arsenal are still four points clear.",
+   "sub": "Kudus scored first. Gabriel headed the equaliser.",
+   "facts": [
+    [
+     "1-1",
+     "Kudus 37', Gabriel 74'"
+    ],
+    [
+     "+4",
+     "lead over Man City"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE CHANCES",
+   "title": "Spurs made the better ones",
+   "rows": [
+    [
+     "Tottenham",
+     "Expected goals",
+     1.81,
+     "1.81"
+    ],
+    [
+     "Arsenal",
+     "Expected goals",
+     0.95,
+     "0.95"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "xG via Opta Analyst and Yahoo Sports"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY THEY'RE STILL TOP",
+   "big": "9",
+   "body": "Points Arsenal have won from losing positions this season. No Premier League team has more.",
+   "note": "Via The National"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE RESCUE ACT",
+   "big": "28",
+   "body": "Arsenal set-piece goals since the start of last season, the most of any side. Gabriel's header came from a Rice free-kick.",
+   "note": "Via Opta Analyst"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Top, but not running away",
+   "bullets": [
+    "Five straight draws in all competitions",
+    "Man City also failed to win on Saturday",
+    "Spurs stay 10th after leading until the 74th minute"
+   ],
+   "question": "Is a drawing Arsenal still the title favourite?"
+  }
+ ],
+ "concept": "The story is a paradox: a leader that keeps drawing yet stays clear. The hero runs the grey/white flip on it, grey for the worrying run (four league draws), white for the reassuring fact (still four points clear). Slide 2 puts the xG side by side as two bars to show Spurs had the better chances, then two giant numbers explain why Arsenal survive: 9 points won from losing positions and 28 set-piece goals since last season. The last slide reads the table before the question. Football green, type and shapes only: no player photos, no club or league logos.",
+ "caption": "Four league draws in a row. Arsenal are still top.\n\nMohammed Kudus put Spurs ahead with a scissor kick on 37 minutes. Gabriel headed in Declan Rice's free-kick on 74 minutes to make it 1-1.\n\nSpurs had the better chances (xG 1.81 to 0.95). But Arsenal keep finding a way back. They have won 9 points from losing positions this season, more than any Premier League team, and their 28 set-piece goals since the start of last season are the most of any side.\n\nMan City also failed to win on Saturday, so the lead is now four points. It is five straight draws for Arsenal in all competitions.\n\nIs a drawing Arsenal still the title favourite? Tell us below.\n\nStats via Opta Analyst, The National, Sports Mole and Yahoo Sports.\n\n#KrayonSports #PremierLeague #Arsenal #Tottenham #NorthLondonDerby",
+ "sources": [
+  "https://theanalyst.com/articles/tottenham-vs-arsenal-stats-north-london-derby-premier-league-12-2026",
+  "https://www.thenationalnews.com/sport/football/2026/12/06/gabriel-rescues-point-for-arsenal-at-tottenham-as-north-london-derby-ends-in-draw/",
+  "https://www.sportsmole.co.uk/football/arsenal/title-race/news/how-bad-gunners-match-unwanted-60-year-record-as-spurs-open-title-race_610656.html",
+  "https://sports.yahoo.com/soccer/articles/tottenham-hotspur-1-1-arsenal-183853258.html",
+  "https://africa.espn.com/football/story/_/id/50702540/tottenham-arsenal-live-premier-league-latest-updates"
+ ]
+}
