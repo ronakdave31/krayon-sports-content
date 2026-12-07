@@ -27,8 +27,9 @@ Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` 
 - One short body line, then ONE visual idea: bullets, steps, chat (client POV), compare, stat, swatches, receipt.
 - `krayon.` logo bottom-left, krayonmedias.com bottom-right. No emoji inside slides (the fonts can't draw them);
   emoji are fine in captions.
-- Reels: calm editorial motion (panels wipe up, lines rise in, arcs drift), **silent: no music of any kind**.
-  Ronak can add audio in the Instagram app himself if he wants.
+- Reels: calm editorial motion (panels wipe up, lines rise in, arcs drift), with an **original music bed**
+  composed in code by `agency_music.py` (Ronak, 2026-12-07: "add music according to you"). Never licensed or
+  trending tracks: they get muted or flagged when uploaded through the API.
 
 ## Think like an agency (the creative angle)
 
@@ -72,7 +73,7 @@ Ronak can change this table and the run times.
 - Facts, figures and trend claims only from pages you actually opened, at least 2 independent sources for any
   number you print. Label estimates as "est." and name the source in the caption.
 - No other brands' logos, no screenshots of other people's work, no photos of real people, no licensed or trending
-  music (no music in reels at all). Brand names may appear as plain text when they are the news.
+  music (only the original `agency_music.py` bed). Brand names may appear as plain text when they are the news.
 - Never claim results, clients or numbers for Krayon Medias that Ronak has not given. No fake testimonials.
 - Don't repeat a topic already in `posted.json` within 60 days.
 - Stay politically and religiously neutral; festival posts are warm greetings plus a useful marketing angle.
@@ -162,12 +163,12 @@ or too empty, by editing text and re-rendering.
 ## 4. Reel, LinkedIn PDF and YouTube package
 
 ```bash
-python3 render_agency_reel.py posts/<slug>/spec.json      # reel.mp4 + reel-cover.jpg (1080x1920, silent)
+python3 render_agency_reel.py posts/<slug>/spec.json      # reel.mp4 + reel-cover.jpg (1080x1920, original music)
 python3 render_agency.py posts/<slug>/spec.json --thumb   # yt-thumbnail.jpg (1280x720)
 python3 -c "from PIL import Image;import glob,sys;d=sys.argv[1];f=sorted(glob.glob(d+'/slide-*.jpg'));ims=[Image.open(x).convert('RGB') for x in f];ims[0].save(d+'/carousel.pdf',save_all=True,append_images=ims[1:],resolution=150)" posts/<slug>
 ```
 Check the reel: pull 4-6 frames with ffmpeg (`-ss <t> -frames:v 1`) and look at them; ffprobe must show
-h264 (+ a silent aac track), 1080x1920, 30 fps, 5-90 s.
+h264 + aac (the music bed, mean volume around -20 dB), 1080x1920, 30 fps, 5-90 s.
 Write `posts/<slug>/youtube.md`: **Title** under 100 characters ending in `#Shorts`; **Description** 2-3 short
 paragraphs, then "Krayon Medias: colouring ideas into reality." and "Instagram: @krayon_medias", 3-5 hashtags
 incl. #Shorts; **Tags** 6-10 search phrases. Same writing rules.

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Krayon Medias AGENCY reel (not the Krayon Sports kinetic/news format): 1080x1920, 30 fps, NO music.
+"""Krayon Medias AGENCY reel (not the Krayon Sports kinetic/news format): 1080x1920, 30 fps, original music bed.
 
 Usage:  python3 render_agency_reel.py posts/<slug>/spec.json   -> reel.mp4 + reel-cover.jpg
 
 Each slide of the agency spec becomes a calm, editorial scene in the @krayon_medias house style:
 the background panel wipes up from the bottom, the eyebrow, headline lines, body and visual rise in
 one by one, the corner arcs drift slowly, then the next panel wipes over it. It ends on a krayon end card.
-The audio track is silent on purpose (Ronak: no music). Ronak can add Instagram audio in the app if he wants.
+Audio: an original calm lo-fi bed composed in code by agency_music.py (no licensed or trending tracks).
+The slug picks the key and chord progression. Pass --silent for a silent track.
 """
 import io, json, math, os, subprocess, sys, shutil, tempfile
 from PIL import Image, ImageDraw
@@ -85,7 +86,7 @@ def end_frame(a, lt):
     return fr
 
 
-def main(path):
+def main(path, silent=False):
     spec = json.load(open(path)); out = os.path.dirname(os.path.abspath(path))
     scenes = [("s", scene_assets(spec, i)) for i in range(len(spec["slides"]))] + [("e", end_assets())]
     for w in A.warnings:
@@ -106,13 +107,20 @@ def main(path):
         if k == 0:
             scene_frame(a, a["dur"]).convert("RGB").save(os.path.join(out, "reel-cover.jpg"), quality=92)
     mp4 = os.path.join(out, "reel.mp4")
+    if silent:
+        audio = ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+    else:
+        import agency_music, zlib
+        wav = f"{tmp}/music.wav"
+        agency_music.write_wav(wav, agency_music.compose(n / FPS, zlib.crc32(spec.get("slug", out).encode()) % 1000))
+        audio = ["-i", wav]
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", str(FPS), "-i", f"{tmp}/%05d.jpg",
-                    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+                    *audio, "-shortest",
                     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-preset", "medium",
-                    "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", mp4], check=True)
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", mp4], check=True)
     shutil.rmtree(tmp)
-    print(f"{mp4}  ({n / FPS:.1f} s, silent, {len(scenes) - 1} scenes + end card)")
+    print(f"{mp4}  ({n / FPS:.1f} s, {'silent' if silent else 'original music'}, {len(scenes) - 1} scenes + end card)")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], "--silent" in sys.argv)
