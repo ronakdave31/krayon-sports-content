@@ -7,13 +7,13 @@
   "theme": "dark",
   "headline": "Cheap clicks are expensive.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-07T18:00:00+05:30",
-  "published": null,
+  "published": "2026-12-07T19:19:54+05:30",
   "asset_sha": "c7ff78c679c7b36376026f83a327dde288476d7c",
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_post_id": "6b16b96655cdef4d6c3a6794",
+  "buffer_reel_id": "6b16b98155cdef4d6c3a7462",
+  "buffer_linkedin_id": "6b16b98c1479745dce5974b6",
   "sources": [
    "https://neilpatel.com/blog/cpa-vs-cpc/",
    "https://searchenginejournal.com/which-metrics-matter-in-ppc/516710"
