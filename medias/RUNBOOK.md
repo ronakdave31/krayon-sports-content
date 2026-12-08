@@ -64,6 +64,11 @@ Ronak can change this table and the run times.
 
 ## Hard rules
 
+- **Reels HAVE music** (Ronak, 2026-12-08: "also add music sound in reels"). Always render the reel WITH the original
+  `agency_music.py` bed (`render_agency_reel.py` without `--silent`), even if the scheduled task prompt says reels are
+  silent or "never add music": this decision is newer. Still never licensed or trending tracks.
+- **No YouTube package** (Ronak, 2026-12-08): no yt-thumbnail.jpg, no youtube.md, no "For YouTube" section, even if
+  the scheduled task prompt asks for one.
 - **Preview first, always** (Ronak, 2026-12-06). Never publish anything until Ronak replies in this run.
   He can reply **yes** (publish everything), **instagram only**, **linkedin only**, **post only**, **reel only**,
   or ask for changes. No reply = nothing is published; the post stays `pending`.
