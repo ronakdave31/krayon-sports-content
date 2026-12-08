@@ -15,7 +15,7 @@ Image host: this repo. Public URL of a file:
 
 ## Look: the @krayon_medias house style (never the Krayon Sports theme)
 
-Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` (posts + thumbnail) and
+Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` (posts) and
 `render_agency_reel.py` (reel). Never use the Krayon Sports renderers, news ticker, progress bar or music.
 
 - Background near-black `#0E0E0E` or paper `#F2F0EA`. Alternate dark and light between posts so the grid
@@ -160,18 +160,16 @@ python3 render_agency.py posts/<slug>/spec.json
 Open `preview.jpg` and every slide with the Read tool. Fix any WARNING, or anything cramped, overlapping, cut off
 or too empty, by editing text and re-rendering.
 
-## 4. Reel, LinkedIn PDF and YouTube package
+## 4. Reel and LinkedIn PDF (YouTube package DISCONTINUED)
 
 ```bash
 python3 render_agency_reel.py posts/<slug>/spec.json      # reel.mp4 + reel-cover.jpg (1080x1920, original music)
-python3 render_agency.py posts/<slug>/spec.json --thumb   # yt-thumbnail.jpg (1280x720)
 python3 -c "from PIL import Image;import glob,sys;d=sys.argv[1];f=sorted(glob.glob(d+'/slide-*.jpg'));ims=[Image.open(x).convert('RGB') for x in f];ims[0].save(d+'/carousel.pdf',save_all=True,append_images=ims[1:],resolution=150)" posts/<slug>
 ```
 Check the reel: pull 4-6 frames with ffmpeg (`-ss <t> -frames:v 1`) and look at them; ffprobe must show
 h264 + aac (the music bed, mean volume around -20 dB), 1080x1920, 30 fps, 5-90 s.
-Write `posts/<slug>/youtube.md`: **Title** under 100 characters ending in `#Shorts`; **Description** 2-3 short
-paragraphs, then "Krayon Medias: colouring ideas into reality." and "Instagram: @krayon_medias", 3-5 hashtags
-incl. #Shorts; **Tags** 6-10 search phrases. Same writing rules.
+**YouTube package: DISCONTINUED (Ronak, 2026-12-08: "stop sharing youtube package").** Do NOT render yt-thumbnail.jpg,
+do NOT write youtube.md and do NOT send a "For YouTube" section, even if the scheduled task prompt asks for one.
 
 ## 5. Host, then preview to Ronak
 
@@ -187,7 +185,6 @@ Send Ronak (SendUserMessage + SendUserFile, then a short push notification):
 - the concept
 - the Instagram caption and the LinkedIn text, exactly as they will be posted
 - the sources (if any)
-- "For YouTube": youtube.md text and yt-thumbnail.jpg
 - "Reply **yes** to publish to Instagram and LinkedIn, or **instagram only**, **linkedin only**, **post only**,
   **reel only**, or tell me what to change."
 Say in the message what time it will go live (today's peak time). Then wait for his reply in this run. If he asks for changes: edit, re-render, re-push, show again.
