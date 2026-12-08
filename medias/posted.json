@@ -27,12 +27,12 @@
   "theme": "light",
   "headline": "Aqua Splash. Don't repaint your logo.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-08T14:55:00+05:30",
-  "published": null,
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "published": "2026-12-08T09:11:50Z",
+  "buffer_post_id": "6b17c9b5ba8b7883dc9708e8",
+  "buffer_reel_id": "6b17c9c9cdd08555a8e2ed15",
+  "buffer_linkedin_id": "6b17c9d40d89778d62040b8d",
   "asset_sha": "af24961201d24b48a2415f84bc2b4e338338fc24",
   "topic": "Pantone Colour of the Year 2027 (Ronak's request)",
   "sources": [
@@ -41,6 +41,12 @@
    "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/",
    "https://hextoral.com/hex-color/85CED1/pantone-fashion-home-interiors/",
    "https://pantonecolors.net/pantone/aqua-splash-14-4812-tcx/"
-  ]
+  ],
+  "links": {
+   "instagram_post": "https://www.instagram.com/p/DgrpxF6nBgq/",
+   "instagram_reel": "https://www.instagram.com/reel/DgrpzjcB_5O/",
+   "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535994619289858048"
+  },
+  "reel_audio": "silent"
  }
 ]
