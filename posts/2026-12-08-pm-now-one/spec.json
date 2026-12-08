@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-08-pm-now-one",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "109 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 11",
+   "grey": "Two points down with four games left.",
+   "white": "Gukesh won with Black. Now it's 6-5.",
+   "sub": "His first win of the match. Game 12 is tonight.",
+   "facts": [
+    [
+     "6-5",
+     "Sindarov leads"
+    ],
+    [
+     "3",
+     "games left"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE LAST THREE GAMES",
+   "title": "What each side needs",
+   "rows": [
+    [
+     "Gukesh",
+     "to keep his title outright",
+     2.5,
+     "2.5"
+    ],
+    [
+     "Gukesh",
+     "to force tiebreaks at 7-7",
+     2,
+     "2"
+    ],
+    [
+     "Sindarov",
+     "to become champion",
+     1.5,
+     "1.5"
+    ]
+   ],
+   "note": "First to 7.5 points wins the 14-game match.",
+   "highlight_first": true
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY TONIGHT MATTERS",
+   "big": "2 of 3",
+   "body": "games left give Gukesh White: Game 12 tonight and Game 14 on Friday.",
+   "note": "Three draws would still make Sindarov champion."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "Game 12 is tonight",
+   "bullets": [
+    "Starts at 7:30 pm IST",
+    "Gukesh has White",
+    "Tiebreaks, if needed, on 12 December"
+   ],
+   "question": "Can Gukesh take it to tiebreaks?"
+  }
+ ],
+ "concept": "Yesterday the match was a countdown to Sindarov's title. Game 11 turned it back into a chase, so the post is built on the new maths. The hero flips from where Gukesh was (two points down, four games left) to where he is now (a win with Black, 6-5). Slide 2 is a three-bar ladder showing exactly what each player needs from the last three games: 2.5, 2 and 1.5. Slide 3 makes the colour advantage the reason to watch tonight: Gukesh has White in two of the last three. The last slide sets up Game 12 and the comment question. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Gukesh is back in the match.\n\nTwo points down with four games left, Gukesh beat Javokhir Sindarov with Black in Game 11 of the World Chess Championship. It was his first win of the match and it cuts the lead to 6-5.\n\nFirst to 7.5 is champion. Sindarov needs 1.5 from the last three games, so three draws would still do it. Gukesh needs 2 to force tiebreaks on 12 December and 2.5 to keep his title outright.\n\nThe good news for him: he has White in two of the last three. Game 12 is tonight at 7:30 pm IST.\n\nCan Gukesh take it to tiebreaks? Tell us below.\n\nVia ChessBase India and ESPN.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://chessbase.in/news/world-championship-2026-game-11-report",
+  "https://www.espn.in/espn/story/_/id/50714913/gukesh-vs-sindarov-game-12-world-chess-championship-shooting-nationals-pvl-continue-indian-sports-live-december-8",
+  "https://www.sportscapemagazine.com/blog/gukesh-vs-sindarov-game-11-fide-world-chess-championship-2026"
+ ]
+}
