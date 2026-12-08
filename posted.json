@@ -2118,18 +2118,39 @@
   "sport": "indian",
   "headline": "Two points down with four games left. Gukesh won with Black. Now it's 6-5.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-08T09:05:00Z",
   "published": null,
   "media_id": null,
   "reel_media_id": "6b17c8dc413a550e6a1ca5a6",
   "reel_published": "2026-12-08T09:07:40Z",
   "tags": [],
-  "note": "Reel published via Buffer shareNow (Reels tab only). Carousel HELD (pending): the last five Buffer carousels were all rejected by Instagram as 'potential spam', so not retried without Ronak's go-ahead. No tags: no officially verifiable Instagram handle for Gukesh or Sindarov. YouTube package discontinued per Ronak (2026-12-08).",
+  "note": "Reel published via Buffer shareNow (Reels tab only). Carousel HELD (pending): the last five Buffer carousels were all rejected by Instagram as 'potential spam', so not retried without Ronak's go-ahead. No tags: no officially verifiable Instagram handle for Gukesh or Sindarov. YouTube package discontinued per Ronak (2026-12-08). Carousel expired by the next run (2026-12-08 10:40 pm IST): stale pending posts are never published.",
   "sources": [
    "https://chessbase.in/news/world-championship-2026-game-11-report",
    "https://www.espn.in/espn/story/_/id/50714913/gukesh-vs-sindarov-game-12-world-chess-championship-shooting-nationals-pvl-continue-indian-sports-live-december-8",
    "https://www.sportscapemagazine.com/blog/gukesh-vs-sindarov-game-11-fide-world-chess-championship-2026"
+  ]
+ },
+ {
+  "slug": "2026-12-08-pm-40-for-3",
+  "series": 110,
+  "sport": "cricket",
+  "headline": "40/3 chasing 272. South Africa still won, with two overs left.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-08T17:17:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b183c3ac1c9f3d548afca40",
+  "reel_published": "2026-12-08T17:19:54Z",
+  "tags": [],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were all rejected by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for the Proteas or players confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Buffer upload_asset needs reconnect permission; create_post with asset url works.",
+  "sources": [
+   "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/south-africa-create-history-at-cape-town-in-cwc27-warning",
+   "https://sporty.com/news/qeshile-stubbs-power-south-africa-to-odi-series-sweep-over-bangladesh/pvusog843ou41m8yu52fvw4db",
+   "https://www.bjsports.live/latest-news-en/stubbs-qeshile-secure-odi-series-sweep-for-south-africa-in-cape-town",
+   "https://wisevoter.com/world/2026/12/08/south-africa-chase-bangladesh-series-win"
   ]
  }
 ]
