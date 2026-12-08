@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-08-pm-40-for-3",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "110 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SA v BAN · 3RD ODI · NEWLANDS",
+   "grey": "40/3 chasing 272.",
+   "white": "South Africa still won, with two overs left.",
+   "sub": "Won by 3 wickets. Series sweep, 3-0.",
+   "facts": [
+    [
+     "274/7",
+     "highest ODI chase at Newlands"
+    ],
+    [
+     "3-0",
+     "series v Bangladesh"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE OLD RECORD",
+   "big": "259/3",
+   "body": "The highest ODI chase at Newlands until Monday: South Africa v England, 2020. This one ended on 274/7.",
+   "note": "Successful chases only. Via ICC and Sporty."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE REBUILD",
+   "big": "90",
+   "body": "Sinethemba Qeshile made 90 off 115 balls from 40/3, his best ODI score.",
+   "note": "Via Sporty and BJ Sports."
+  },
+  {
+   "type": "stat",
+   "kicker": "BALL, THEN BAT",
+   "big": "56",
+   "body": "Tristan Stubbs had already taken 3/52 with the ball. Then he made 56 in the chase.",
+   "note": "Via ICC and Sporty."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY BANGLADESH LOST",
+   "title": "A hundred wasn't enough",
+   "bullets": [
+    "Mohammad Naim: 102, his first ODI hundred",
+    "Jaker Ali added 67 in 271/9",
+    "Dropped catches at crucial moments, said Litton Das"
+   ],
+   "question": "SA co-host the 2027 World Cup. Team to beat?"
+  }
+ ],
+ "concept": "The hook is a scoreboard flip. The hero puts the low point first in grey (40/3 after eight overs, chasing 272) and the result in white, so the slide reads like the comeback itself. Slide 2 puts the old Newlands record, 259/3, up as one big number so the new 274/7 reads as the line it crossed. Slides 3 and 4 are single big numbers for the two men who rebuilt it: Qeshile's 90 and Stubbs' 56, after his 3/52 with the ball. The last slide explains the Bangladesh side (Naim's hundred, dropped catches) and asks whether the 2027 World Cup co-hosts are now the team to beat. Cricket blue, type only: no player photos and no board or ICC logos.",
+ "caption": "40/3 chasing 272. South Africa still won.\n\nBangladesh made 271/9 at Newlands on Monday, built on Mohammad Naim's first ODI hundred (102) and 67 from Jaker Ali. South Africa were then 40/3 after eight overs.\n\nSinethemba Qeshile rebuilt it with 90 off 115 balls, his best ODI score. Tristan Stubbs, who had taken 3/52 with the ball, added 56. South Africa got home at 274/7 with two overs to spare.\n\nIt is the highest successful ODI chase at Newlands. The old mark was 259/3 by South Africa against England in 2020. The series ends 3-0. Bangladesh captain Litton Das said dropped catches at crucial moments cost them.\n\nSouth Africa co-host the 2027 World Cup in under a year. Are they the team to beat? Tell us below.\n\nVia ICC, Sporty and BJ Sports.\n\n#KrayonSports #SAvBAN #Proteas #ODICricket #CWC27",
+ "sources": [
+  "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/south-africa-create-history-at-cape-town-in-cwc27-warning",
+  "https://sporty.com/news/qeshile-stubbs-power-south-africa-to-odi-series-sweep-over-bangladesh/pvusog843ou41m8yu52fvw4db",
+  "https://www.bjsports.live/latest-news-en/stubbs-qeshile-secure-odi-series-sweep-for-south-africa-in-cape-town",
+  "https://wisevoter.com/world/2026/12/08/south-africa-chase-bangladesh-series-win"
+ ]
+}
