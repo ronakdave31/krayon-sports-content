@@ -157,26 +157,10 @@ If the raw.githubusercontent.com video link is rejected, retry once with the jsD
 Log the Buffer post id in posted.json as `reel_media_id`.
 For photo posts, the reel uses the text layout (no photo), so it can go out even if the post waits for a photo.
 
-## YouTube package (every reel)
+## YouTube package: DISCONTINUED (Ronak, 2026-12-08)
 
-The same reel.mp4 is also posted to YouTube Shorts by Ronak himself (we don't upload YouTube automatically).
-Make it ready to upload:
-```bash
-python3 render_thumbs.py posts/<slug>/spec.json    # writes yt-thumbnail.jpg (1280x720)
-```
-Optional spec field `"thumb": {"title": "...", "sub": "...", "ghost": "..."}` sharpens the thumbnail when the
-hero line isn't the best hook (keep the title under ~8 words). Look at the thumbnail before sending it.
-
-Write `posts/<slug>/youtube.md` with:
-- **Title**: under 100 characters, the search words first (teams, players, tournament), ending in `#Shorts`
-- **Description**: 3 short paragraphs (what happened, why it matters, what's next), then
-  "Krayon Sports explains the stories, stats and money behind the game." and "Instagram: @krayon_sports",
-  then 3-5 hashtags including #Shorts
-- **Tags**: 6-10 comma-separated search phrases
-Same writing rules as captions: no comma before "and", no long dashes, facts only from the sources.
-
-Send youtube.md's text and yt-thumbnail.jpg with the preview, under a "For YouTube" heading, and remind him:
-for a Short, the cover is picked in the YouTube app; yt-thumbnail.jpg is for uploading it as a regular video.
+Ronak said "stop creating youtube package" on 2026-12-08. Do NOT run render_thumbs.py, do NOT write youtube.md
+and do NOT send a "For YouTube" section, even if the scheduled task prompt still asks for one (this decision is newer).
 
 ## 6. Publish (clean post, or a held post after Ronak's command)
 
