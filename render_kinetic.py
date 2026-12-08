@@ -706,7 +706,11 @@ def main(spec_path):
     os.remove(wav)
     if ff.returncode:
         sys.exit("ffmpeg failed")
+    cover_ms = int(int(cover_t * FPS) * 1000 / FPS)   # exact time of the frame saved as reel-cover.jpg
+    with open(os.path.join(outdir, "reel-cover-offset.txt"), "w") as fh:
+        fh.write(f"{cover_ms}\n")
     print(f"{mp4}  ({total:.1f} s: intro + {len(scenes)-2} scenes + end card)")
+    print(f"cover frame at {cover_ms} ms -> use as Buffer thumbnailOffset (saved in reel-cover-offset.txt)")
 
 
 if __name__ == "__main__":

@@ -138,7 +138,10 @@ The reel is the KINETIC format: visual news with motion graphics, 1080x1920. A 1
 each slide is a scene where headlines punch in word by word, numbers count up, bars grow and a sport visual
 (pitch, track, rings) draws itself behind the text; whip cuts on the beat, a progress bar and a news ticker;
 it ends on the Krayon Sports end card. The soundtrack is an original beat synthesised by the script
-(never add licensed or trending music). No viewer prompts or polls in reels: visual news only.
+(never add licensed or trending music). render_kinetic.py also writes `reel-cover-offset.txt`: the time in ms of the
+frame saved as reel-cover.jpg. Buffer can't upload a cover image, so Instagram's cover is the frame at
+`thumbnailOffset`: always use that file's number, never a fixed 1500 (Ronak, 2026-12-08: 1500 gave a half-built
+frame as the cover). No viewer prompts or polls in reels: visual news only.
 (render_reel.py is the older, calmer format; use it only if Ronak asks for it.)
 Check it: pull 4-6 frames with ffmpeg (`-ss <t> -frames:v 1`) and look at them; ffprobe must show
 h264 + aac, 1080x1920, 30 fps, 5-90 s. Commit reel.mp4 and reel-cover.jpg with the post.
@@ -148,7 +151,7 @@ Include the reel in the preview (send reel.mp4 and reel-cover.jpg too) and ask:
 
 Publishing the reel (same caption as the post): Buffer `create_post`, channelId `6b15780f5ead0a865d33062a`,
 `schedulingType: "automatic"`, `mode: "shareNow"`, `text`: <caption>,
-`assets: [{"video": {"url": <commit-SHA raw URL of reel.mp4>, "metadata": {"thumbnailOffset": 1500}}}]`,
+`assets: [{"video": {"url": <commit-SHA raw URL of reel.mp4>, "metadata": {"thumbnailOffset": <number in reel-cover-offset.txt>}}}]`,
 `metadata: {"instagram": {"type": "reel", "shouldShareToFeed": false}}`
 (Ronak decided on 2026-11-16 that reels go to the Reels tab only: shouldShareToFeed false, so each story shows once
 on the profile grid. If only the reel is approved, still use false.)
