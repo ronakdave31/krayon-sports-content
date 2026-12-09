@@ -2211,13 +2211,15 @@
   "created": "2026-12-09T12:40:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b1947d73f0e5576325b9501",
   "tags": [],
   "sources": [
    "https://www.tribuneindia.com/news/sports/lakshya-stuns-world-no-1-kunlavut-at-world-tour-finals-sindhu-loses-opener",
    "https://ianslive.in/bwf-world-tour-finals-lakshya-starts-campaign-with-win-sindhu-loses--20261209161859",
    "https://www.indiasportshub.com/articles/lakshya-sen-stuns-world-no-1-kunlavut-vitidsarn-in-35-minutes-at-bwf-world-tour-finals-2026",
    "https://kiosknews.app/article/5f0705cbdc5d3cee"
-  ]
+  ],
+  "reel_published": "2026-12-09T12:21:43Z",
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Buffer upload_asset now says the connector needs reconnecting with more permissions; create_post with a URL still worked. No tags: no Instagram handle for Lakshya Sen confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Dropped single-source figures (head-to-head 8-5, Lakshya world No. 11, 17-8 in game 1)."
  }
 ]
