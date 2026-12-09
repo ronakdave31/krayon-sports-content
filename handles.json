@@ -1,1 +1,12 @@
-{}
+{
+ "FC Bayern Munich": {
+  "handle": "fcbayern",
+  "source": "https://fcbayern.com/en/fans/social-media",
+  "verified": "2026-12-09"
+ },
+ "Slavia Prague": {
+  "handle": "slaviapraha",
+  "source": "https://en.slavia.cz",
+  "verified": "2026-12-09"
+ }
+}

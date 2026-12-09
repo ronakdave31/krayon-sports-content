@@ -2159,19 +2159,46 @@
   "sport": "indian",
   "headline": "On his 21st birthday, he gave up his queen. Sindarov is half a point from the title.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-09T04:12:00Z",
   "published": null,
   "media_id": null,
   "reel_media_id": "6b18d59b94ff6218563c52ab",
   "reel_published": "2026-12-09T04:14:19Z",
   "tags": [],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were rejected by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08).",
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were rejected by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Carousel expired by the next run (2026-12-09 1:40 pm IST): stale pending posts are never published.",
   "sources": [
    "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
    "https://www.tribuneindia.com/news/sports/world-chess-championship-sindarov-wins-game-12-in-style-with-queen-sacrifice-gukesh-in-must-win-situation-for-remaining-two-games",
    "https://chessenrich.com/world-championship/game-12",
    "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+  ]
+ },
+ {
+  "slug": "2026-12-09-pm-five-from-five",
+  "series": 112,
+  "sport": "football",
+  "headline": "Slavia Prague had five shots on target in Munich. All five went in. Bayern lost 5-3.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-09T08:15:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b190f14329a6542f170007a",
+  "reel_published": "2026-12-09T08:19:32Z",
+  "tags": [
+   "@slaviapraha",
+   "@fcbayern"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam' (one also appeared on Instagram despite the error), so not sent without Ronak's go-ahead. Tags verified on fcbayern.com/en/fans/social-media and en.slavia.cz. YouTube package discontinued per Ronak (2026-12-08). Dropped single-source figures (possession 70 vs 71%, corners 10 vs 13, table positions).",
+  "sources": [
+   "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/",
+   "https://www.espn.com/soccer/report/_/gameId/401915284",
+   "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/",
+   "https://www.thescore.com/bund/news/3679082/bayern-munich-humiliated-5-3-in-historic-ucl-home-loss-to-slavia-prague",
+   "https://the-goalpost.com/matches/bayern-munchen-vs-slavia-praha-2026-12-08",
+   "https://www.espn.com.au/football/match/_/gameId/401915284",
+   "https://www.besoccer.com/new/bayern-munich-3-5-slavia-prague-jurasek-freezes-bavaria-1446356"
   ]
  }
 ]
