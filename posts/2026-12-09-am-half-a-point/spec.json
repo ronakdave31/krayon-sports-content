@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-09-am-half-a-point",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "111 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 12",
+   "grey": "On his 21st birthday, he gave up his queen.",
+   "white": "Sindarov is half a point from the title.",
+   "sub": "He beat Gukesh with Black in 33 moves.",
+   "facts": [
+    [
+     "7-5",
+     "Sindarov leads"
+    ],
+    [
+     "2",
+     "games left"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE LAST TWO GAMES",
+   "title": "What each side needs",
+   "rows": [
+    [
+     "Sindarov",
+     "to become champion",
+     0.5,
+     "0.5"
+    ],
+    [
+     "Gukesh",
+     "to force tiebreaks at 7-7",
+     2,
+     "2"
+    ]
+   ],
+   "note": "First to 7.5 points wins the 14-game match.",
+   "highlight_first": true
+  },
+  {
+   "type": "text",
+   "kicker": "HOW GAME 12 TURNED",
+   "title": "Three moments",
+   "bullets": [
+    "Move 23: Gukesh's rook left the e-file",
+    "Moves 25 and 26: his king walked to the centre",
+    "Move 33: a queen sacrifice on e2. Gukesh resigned"
+   ],
+   "footnote": "FIDE: 23.g5 would have kept the balance."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT'S NEXT",
+   "big": "2 wins",
+   "body": "Gukesh must win Game 13 with Black on Thursday and Game 14 on Friday to reach rapid tiebreaks.",
+   "note": "A draw in either game makes Sindarov champion."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Game 13 is on Thursday",
+   "bullets": [
+    "Today is a rest day",
+    "Starts at 7:30 pm IST",
+    "Gukesh has Black"
+   ],
+   "question": "Can Gukesh win two in a row with the title on the line?"
+  }
+ ],
+ "concept": "Game 11 made it a chase; Game 12 nearly ends it. The whole post is built around one number: half a point. The hero pairs the human hook (a queen sacrifice on his 21st birthday) with the new reality (Sindarov is half a point from the crown). Slide 2 is a two-bar ladder that makes the gap visible: 0.5 for Sindarov against 2 for Gukesh. Slide 3 explains why it happened in three move-number beats, from Gukesh's rook leaving the e-file to the queen sacrifice on e2. Slide 4 is the size of Gukesh's task (two wins in two days) and the close sets up Thursday. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "A queen sacrifice on his 21st birthday.\n\nJavokhir Sindarov beat Gukesh with Black in Game 12 of the World Chess Championship in Geneva, finishing it with a queen sacrifice on e2 on move 33. He now leads 7-5.\n\nFirst to 7.5 is champion. Sindarov needs half a point from the last two games, so one draw is enough. Gukesh needs to win both to force rapid tiebreaks.\n\nWhy it turned: FIDE says Gukesh's rook move on move 23 gave up the e-file, and two king moves toward the centre made it worse. Sindarov called it the best day of his life.\n\nToday is a rest day. Game 13 is on Thursday at 7:30 pm IST with Gukesh on Black.\n\nCan Gukesh win two in a row with the title on the line? Tell us below.\n\nVia FIDE, The Tribune and ChessEnrich.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/",
+  "https://www.tribuneindia.com/news/sports/world-chess-championship-sindarov-wins-game-12-in-style-with-queen-sacrifice-gukesh-in-must-win-situation-for-remaining-two-games",
+  "https://chessenrich.com/world-championship/game-12",
+  "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+ ]
+}
