@@ -2180,7 +2180,7 @@
   "sport": "football",
   "headline": "Slavia Prague had five shots on target in Munich. All five went in. Bayern lost 5-3.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-09T08:15:00Z",
   "published": null,
   "media_id": null,
@@ -2190,7 +2190,7 @@
    "@slaviapraha",
    "@fcbayern"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam' (one also appeared on Instagram despite the error), so not sent without Ronak's go-ahead. Tags verified on fcbayern.com/en/fans/social-media and en.slavia.cz. YouTube package discontinued per Ronak (2026-12-08). Dropped single-source figures (possession 70 vs 71%, corners 10 vs 13, table positions).",
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam' (one also appeared on Instagram despite the error), so not sent without Ronak's go-ahead. Tags verified on fcbayern.com/en/fans/social-media and en.slavia.cz. YouTube package discontinued per Ronak (2026-12-08). Dropped single-source figures (possession 70 vs 71%, corners 10 vs 13, table positions). Expired by the 2026-12-09 17:40 IST run (carousel never sent; reel was live).",
   "sources": [
    "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/",
    "https://www.espn.com/soccer/report/_/gameId/401915284",
@@ -2199,6 +2199,25 @@
    "https://the-goalpost.com/matches/bayern-munchen-vs-slavia-praha-2026-12-08",
    "https://www.espn.com.au/football/match/_/gameId/401915284",
    "https://www.besoccer.com/new/bayern-munich-3-5-slavia-prague-jurasek-freezes-bavaria-1446356"
+  ]
+ },
+ {
+  "slug": "2026-12-09-pm-35-minutes",
+  "series": 113,
+  "sport": "indian",
+  "headline": "Kunlavut Vitidsarn is the world No. 1. Lakshya Sen beat him in 35 minutes.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-09T12:40:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.tribuneindia.com/news/sports/lakshya-stuns-world-no-1-kunlavut-at-world-tour-finals-sindhu-loses-opener",
+   "https://ianslive.in/bwf-world-tour-finals-lakshya-starts-campaign-with-win-sindhu-loses--20261209161859",
+   "https://www.indiasportshub.com/articles/lakshya-sen-stuns-world-no-1-kunlavut-vitidsarn-in-35-minutes-at-bwf-world-tour-finals-2026",
+   "https://kiosknews.app/article/5f0705cbdc5d3cee"
   ]
  }
 ]

@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-09-pm-35-minutes",
+ "tag": "BADMINTON",
+ "sport": "indian",
+ "series": "113 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "BWF WORLD TOUR FINALS · HANGZHOU",
+   "grey": "Kunlavut Vitidsarn is the world No. 1.",
+   "white": "Lakshya Sen beat him in 35 minutes.",
+   "sub": "Straight games in their Group B opener on Wednesday.",
+   "facts": [
+    [
+     "21-10",
+     "Game 1"
+    ],
+    [
+     "21-12",
+     "Game 2"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Total points won",
+   "rows": [
+    [
+     "Lakshya",
+     "Sen, India",
+     42,
+     "42"
+    ],
+    [
+     "Kunlavut",
+     "Vitidsarn, world No. 1",
+     22,
+     "22"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "He led 11-7 at the break in both games."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "Three reasons",
+   "bullets": [
+    "Form: back-to-back titles at the Hylo Open and Kumamoto Masters",
+    "Fast starts: 11-7 up at the interval in both games",
+    "No way back: he pulled clear to 14-7 and 14-9"
+   ],
+   "footnote": "His first win over Kunlavut since the 2023 Canada Open."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT MATTERS",
+   "big": "2021",
+   "body": "Lakshya's only other World Tour Finals. He reached the semi-finals on debut.",
+   "note": "Top two in each group go through."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Next: Anders Antonsen",
+   "bullets": [
+    "Denmark's world No. 3",
+    "Group B, on Thursday",
+    "A second win puts Lakshya close to the semi-finals"
+   ],
+   "question": "Can Lakshya reach the semi-finals again?"
+  }
+ ],
+ "concept": "One scoreline does the work: the world No. 1 held to 22 points across two games. The hero states the upset as two plain lines (who Kunlavut is, how fast Lakshya beat him) with both game scores as the big facts. The bars slide turns 21-10, 21-12 into a single comparison, 42 points to 22, so the gap is visible at a glance. Slide 3 gives the why in three beats (title-winning form, identical 11-7 starts, no comeback allowed), slide 4 uses one year, 2021, to show what this run could become, and the close sets up Thursday's match with Antonsen. Indian-sport orange, shapes and type only: no player photos, no BWF logos.",
+ "caption": "The world No. 1 got 22 points in two games.\n\nLakshya Sen beat Thailand's Kunlavut Vitidsarn 21-10, 21-12 in 35 minutes in his Group B opener at the BWF World Tour Finals in Hangzhou on Wednesday.\n\nWhy it happened: he arrived on back-to-back titles at the Hylo Open and the Kumamoto Masters. He led 11-7 at the break in both games and never let Kunlavut back in. It is his first win over him since the 2023 Canada Open.\n\nLakshya reached the semi-finals on his World Tour Finals debut in 2021. The top two in each group go through. Next up is Denmark's world No. 3 Anders Antonsen on Thursday.\n\nPV Sindhu lost her opener 19-21, 18-21 to Chen Yu Fei and plays Akane Yamaguchi next.\n\nCan Lakshya reach the semi-finals again? Tell us below.\n\nVia PTI, IANS, IndiaSportsHub and Sportstar.\n\n#KrayonSports #Badminton #LakshyaSen #BWFWorldTourFinals #IndianSports",
+ "sources": [
+  "https://www.tribuneindia.com/news/sports/lakshya-stuns-world-no-1-kunlavut-at-world-tour-finals-sindhu-loses-opener",
+  "https://ianslive.in/bwf-world-tour-finals-lakshya-starts-campaign-with-win-sindhu-loses--20261209161859",
+  "https://www.indiasportshub.com/articles/lakshya-sen-stuns-world-no-1-kunlavut-vitidsarn-in-35-minutes-at-bwf-world-tour-finals-2026",
+  "https://kiosknews.app/article/5f0705cbdc5d3cee"
+ ]
+}
