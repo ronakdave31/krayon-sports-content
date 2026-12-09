@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-09-pm-five-from-five",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "112 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CHAMPIONS LEAGUE · MATCHDAY 6",
+   "grey": "Slavia Prague had five shots on target in Munich.",
+   "white": "All five went in. Bayern lost 5-3.",
+   "sub": "Slavia had one point from five games before Tuesday.",
+   "facts": [
+    [
+     "5-3",
+     "Slavia win away"
+    ],
+    [
+     "3-1",
+     "at half-time"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Shots on target that went in",
+   "rows": [
+    [
+     "Slavia",
+     "5 on target, 5 goals",
+     100,
+     "5/5"
+    ],
+    [
+     "Bayern",
+     "9 on target, 3 goals",
+     33,
+     "3/9"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Bayern had about 70% of the ball."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "Three reasons",
+   "bullets": [
+    "David Jurásek: 2 goals and 2 assists",
+    "Two Slavia goals in the last 6 minutes of the first half",
+    "Bayern were without Harry Kane and Jamal Musiala"
+   ],
+   "footnote": "Both Kubiak goals were set up by Jurásek."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT MATTERS",
+   "big": "1997",
+   "body": "The last time Bayern lost a home Champions League game to a club from outside Europe's top five leagues.",
+   "note": "It is also Slavia's first ever Champions League away win."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Two games left",
+   "bullets": [
+    "Bayern have 8 points",
+    "Slavia have 4 points",
+    "Top 8 go straight to the last 16"
+   ],
+   "question": "Ruthless Slavia or a bad night for Bayern?"
+  }
+ ],
+ "concept": "The whole post hangs on one ratio: five shots on target, five goals. The hero gives the shock (Slavia, with one point from five games, scored five in Munich) and the bars slide makes the 'why' visible by putting both teams' conversion side by side: 5 of 5 for Slavia against 3 of 9 for Bayern. Slide 3 gives the three causes in plain beats (Jurásek's four goal contributions, two goals in six minutes before half-time, Bayern missing Kane and Musiala), slide 4 frames how rare this is with a single year, 1997, and the close sets up the table with two games left. Football green, type and shapes only: no player photos, no club or UEFA logos.",
+ "caption": "Five shots on target. Five goals.\n\nSlavia Prague (@slaviapraha) beat Bayern Munich (@fcbayern) 5-3 at the Allianz Arena in the Champions League on Tuesday. Slavia had one point from their first five games.\n\nWhy it happened: Bayern had around 70% of the ball and nine shots on target, but Slavia scored with every one of their five. David Jurásek scored twice and set up two more for Oskar Kubiak. Slavia led 3-1 at half-time. Bayern were without Harry Kane and Jamal Musiala.\n\nIt is Bayern's first home Champions League defeat to a club from outside Europe's top five leagues since 1997. It is also Slavia's first ever away win in the competition.\n\nRuthless Slavia or a bad night for Bayern? Tell us below.\n\nVia UEFA, ESPN, CBS Sports, theScore and BeSoccer.\n\n#KrayonSports #ChampionsLeague #UCL #SlaviaPraha #FCBayern",
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/news/02ac-2242b030ab60-4f125932b336-1000--champions-league-highlights-and-round-up-slavia-praha-stun-/",
+  "https://www.espn.com/soccer/report/_/gameId/401915284",
+  "https://www.cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live/",
+  "https://www.thescore.com/bund/news/3679082/bayern-munich-humiliated-5-3-in-historic-ucl-home-loss-to-slavia-prague",
+  "https://the-goalpost.com/matches/bayern-munchen-vs-slavia-praha-2026-12-08",
+  "https://www.espn.com.au/football/match/_/gameId/401915284",
+  "https://www.besoccer.com/new/bayern-munich-3-5-slavia-prague-jurasek-freezes-bavaria-1446356"
+ ]
+}
