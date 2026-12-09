@@ -57,17 +57,22 @@
   "theme": "dark",
   "headline": "Your website is not a brochure.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-09T17:00:00+05:30",
-  "published": null,
+  "published": "2026-12-09T18:01:07+05:30",
   "asset_sha": "5e6ead48be53afa0e75703f8fcce369856a8970d",
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_post_id": "6b1949de0939607f55360f1c",
+  "buffer_reel_id": "6b1949e982d9b3519eb351af",
+  "buffer_linkedin_id": "6b1949f497ce14ed7cbd63f9",
   "reel_audio": "agency_music.py bed",
   "sources": [
    "https://rera.ap.gov.in/RERA/Views/AdvertisementGuidelines.aspx",
    "https://www.livelaw.in/consumer-cases/west-bengal-rera-registration-website-addresses-advertisements-252995"
-  ]
+  ],
+  "links": {
+   "instagram_post": "https://www.instagram.com/p/DgulcvRm54U/",
+   "instagram_reel": "https://www.instagram.com/reel/DgulWfBMDSP/",
+   "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536407074809774080"
+  }
  }
 ]
