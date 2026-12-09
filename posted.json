@@ -2221,5 +2221,26 @@
   ],
   "reel_published": "2026-12-09T12:21:43Z",
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Buffer upload_asset now says the connector needs reconnecting with more permissions; create_post with a URL still worked. No tags: no Instagram handle for Lakshya Sen confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Dropped single-source figures (head-to-head 8-5, Lakshya world No. 11, 17-8 in game 1). Carousel expired by the 2026-12-09 22:40 IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-09-pm-276-in-a-day",
+  "series": 114,
+  "sport": "cricket",
+  "headline": "South Africa chose to bat. India bowled them out for 276 in a day.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-09T17:05:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b198c439538c72ed5a45006",
+  "reel_published": "2026-12-09T17:13:39Z",
+  "tags": [],
+  "sources": [
+   "https://ianslive.in/one-off-test-sayali-satghare-takes-four-as-india-bowl-out-south-africa-for-276-on-day-1--20261209212905",
+   "https://womencricket.com/2026/12/09/sayali-satghare-shines-as-india-restricts-south-africa-for-276-on-day-1-of-the-one-off-test/",
+   "https://www.thedailyjagran.com/cricket/news/south-africa-women-vs-india-women-sayali-satghare-sneh-rana-lead-indias-fightback-as-deepti-sharma-strikes-late-on-day-1-10339314",
+   "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-1-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for the India women's team or players confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Dropped figures where sources disagreed (Kapp-Dercksen stand 86 vs 58, Rana's two first-session victims) or single-source (167/4 at tea, Deepti 2/46, Meso and Kapp in one over)."
  }
 ]
