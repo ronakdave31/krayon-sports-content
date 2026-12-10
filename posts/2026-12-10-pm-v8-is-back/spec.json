@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-10-pm-v8-is-back",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "117 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "F1 · ENGINES FROM 2030",
+   "grey": "This year, about half of an F1 car's power was electric.",
+   "white": "In 2030, the V8 comes back.",
+   "sub": "The FIA has approved the framework for a 2.1-litre turbo V8.",
+   "facts": [
+    [
+     "2030",
+     "first season"
+    ],
+    [
+     "2.1L",
+     "turbo V8"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE BIG SHIFT",
+   "title": "Electric power, kW",
+   "rows": [
+    [
+     "2026 rules",
+     "1.6-litre turbo V6",
+     350,
+     "350"
+    ],
+    [
+     "2030 rules",
+     "2.1-litre turbo V8",
+     100,
+     "~100"
+    ],
+    [
+     "2030 + boost",
+     "with Overtake Mode",
+     200,
+     "~200"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "2026 target: around 50% of total power electric."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY THE U-TURN",
+   "title": "What the FIA wants",
+   "bullets": [
+    "Lower costs for engine makers",
+    "An easier way in for new manufacturers",
+    "Lighter, faster, more agile cars",
+    "Sustainable fuel stays in"
+   ],
+   "footnote": "The 2026 rules drew heavy criticism from drivers."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "The road to 2030",
+   "bullets": [
+    "16 Nov: F1 Commission backed it unanimously",
+    "June 2027: detailed engine rules due",
+    "End of 2027: chassis rules due"
+   ],
+   "question": "Is the V8 the right call for F1?"
+  }
+ ],
+ "concept": "Two engines, one number. The hero sets the swing in two lines: this year about half of an F1 car's power was electric, and in 2030 the V8 returns. The bars slide makes the shift visible with a single measure, electric power in kW: 350 under the 2026 V6 rules against about 100 for the 2030 V8 (about 200 with Overtake Mode), so fans see the battery shrink rather than read about it. Slide 3 gives the FIA's reasons in four short lines, and the close lays out the timeline to 2030 before asking fans whether the V8 is the right call. F1 red, type and shapes only: no driver photos, no car images, no F1 or FIA logos.",
+ "caption": "The V8 is coming back to F1 (@f1).\n\nThe FIA's World Motor Sport Council has approved the framework for 2030 engines: a 2.1-litre turbocharged V8 on sustainable fuel.\n\nThe big shift is the battery. This year's 1.6-litre V6 hybrids get 350 kW of electric power, around half the total. The 2030 V8 gets around 100 kW, plus another 100 kW in Overtake Mode.\n\nWhy? The FIA wants lower costs, an easier way in for new engine makers and lighter, faster cars. The F1 Commission backed the plan unanimously on 16 November. Detailed engine rules are due in June 2027.\n\nIs the V8 the right call for F1? Tell us below.\n\nVia The Race, Crash.net, Motorsport Week, RacingNews365 and Formula1.com.\n\n#KrayonSports #F1 #Formula1 #V8 #F12030",
+ "sources": [
+  "https://motorsportweek.com/2026/12/10/fia-f1-v8-meeting",
+  "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
+  "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
+  "https://racingnews365.com/f1-overcomes-final-hurdle-for-highly-anticipated-v8-return",
+  "https://www.gpblog.com/en/news/world-motor-sport-council-gives-green-light-for-f1-v8-return",
+  "https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd",
+  "https://www.the-race.com/formula-1/f1-2026-new-power-unit-engine-rules-explained/"
+ ]
+}
