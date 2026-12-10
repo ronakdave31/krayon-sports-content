@@ -74,5 +74,23 @@
    "instagram_reel": "https://www.instagram.com/reel/DgulWfBMDSP/",
    "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536407074809774080"
   }
+ },
+ {
+  "slug": "2026-12-10-trust-not-a-colour",
+  "pillar": "service",
+  "service": "branding",
+  "sector": "banking & finance",
+  "theme": "light",
+  "headline": "Trust is not a colour.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-10T07:50:00+05:30",
+  "published": null,
+  "asset_sha": "07261cae1a0ee14130cb54247af70b2e3a55b90b",
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "reel_audio": "agency_music.py bed",
+  "sources": []
  }
 ]
