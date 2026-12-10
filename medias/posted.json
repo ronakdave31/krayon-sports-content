@@ -83,14 +83,19 @@
   "theme": "light",
   "headline": "Trust is not a colour.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-10T07:50:00+05:30",
-  "published": null,
+  "published": "2026-12-10T10:52:14+05:30",
   "asset_sha": "07261cae1a0ee14130cb54247af70b2e3a55b90b",
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_post_id": "6b1a36e0eaf8fcd7aca747b4",
+  "buffer_reel_id": "6b1a36f3563a660e279d0198",
+  "buffer_linkedin_id": "6b1a36fe563a660e279d0450",
   "reel_audio": "agency_music.py bed",
-  "sources": []
+  "sources": [],
+  "links": {
+   "instagram_post": "https://www.instagram.com/p/DgwZFJ1DiH9/",
+   "instagram_reel": "https://www.instagram.com/reel/DgwZE6FBOct/",
+   "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536661589341556736"
+  }
  }
 ]
