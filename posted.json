@@ -2228,7 +2228,7 @@
   "sport": "cricket",
   "headline": "South Africa chose to bat. India bowled them out for 276 in a day.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-09T17:05:00Z",
   "published": null,
   "media_id": null,
@@ -2241,6 +2241,30 @@
    "https://www.thedailyjagran.com/cricket/news/south-africa-women-vs-india-women-sayali-satghare-sneh-rana-lead-indias-fightback-as-deepti-sharma-strikes-late-on-day-1-10339314",
    "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-1-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for the India women's team or players confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Dropped figures where sources disagreed (Kapp-Dercksen stand 86 vs 58, Rana's two first-session victims) or single-source (167/4 at tea, Deepti 2/46, Meso and Kapp in one over)."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for the India women's team or players confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Dropped figures where sources disagreed (Kapp-Dercksen stand 86 vs 58, Rana's two first-session victims) or single-source (167/4 at tea, Deepti 2/46, Meso and Kapp in one over). Carousel expired by the 2026-12-10 9:40 am IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-10-am-four-in-one-half",
+  "series": 115,
+  "sport": "football",
+  "headline": "Arsenal let in 4 goals in five Champions League games. Real Madrid scored 4 at the Emirates before half-time.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-10T04:30:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [
+   "@realmadrid"
+  ],
+  "sources": [
+   "https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson",
+   "https://sports.yahoo.com/soccer/articles/arsenal-2-4-real-madrid-224500456.html",
+   "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
+   "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9",
+   "https://reportersatlarge.com/uefa-champions-league-results-december-2026/",
+   "https://worldinsport.com/champions-league-round-up-matchday-6-december-2026/"
+  ],
+  "note": ""
  }
 ]

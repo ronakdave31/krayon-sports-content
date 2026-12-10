@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-10-am-four-in-one-half",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "115 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CHAMPIONS LEAGUE · MATCHDAY 6",
+   "grey": "Arsenal let in 4 goals in five Champions League games.",
+   "white": "Real Madrid scored 4 at the Emirates before half-time.",
+   "sub": "Arsenal 2-4 Real Madrid. Nobody scored after the break.",
+   "facts": [
+    [
+     "2-0",
+     "Madrid lead inside 4 minutes"
+    ],
+    [
+     "6",
+     "goals in the first half"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Goals Arsenal conceded in Europe",
+   "rows": [
+    [
+     "Real Madrid",
+     "one half",
+     100,
+     "4"
+    ],
+    [
+     "Games 1-5",
+     "five full games",
+     100,
+     "4"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Arsenal were unbeaten until Wednesday."
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT HAPPENED",
+   "title": "2-0 down in four minutes",
+   "bullets": [
+    "Mbappé scored inside 90 seconds",
+    "Yan Diomande made it 2-0 on a counter",
+    "Ødegaard 1-2, then Mbappé 1-3",
+    "Gyökeres 2-3, then Bellingham 2-4"
+   ],
+   "footnote": "Gyökeres headed in a Declan Rice corner."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT MATTERS",
+   "big": "6/6",
+   "body": "Real Madrid have won all six league-phase games. It is their first ever win over Arsenal in Europe.",
+   "note": "Arsenal have now gone six games without a win."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Two games left",
+   "bullets": [
+    "Arsenal have 11 points, outside the top 8",
+    "Next: Real Betis away, Sabah at home",
+    "Top 8 go straight to the last 16"
+   ],
+   "question": "One bad half or a real Arsenal problem?"
+  }
+ ],
+ "concept": "One number does the work: four. Arsenal had conceded four goals across their first five Champions League games, and Real Madrid matched that in a single half at the Emirates. The hero states the contrast in two lines, and the bars slide draws it literally: two bars of identical length, one labelled 'five full games', the other 'one half'. Slide 3 walks through the chaotic first half in four short beats (2-0 inside four minutes, Arsenal's two replies, Madrid's two answers), slide 4 puts Madrid's perfect 6/6 next to Arsenal's six-game winless run, and the close sets up the top-eight race with two games left. Football green, type and shapes only: no player photos, no club or UEFA logos.",
+ "caption": "Four goals in five games. Then four in one half.\n\nArsenal had conceded only four times in their first five Champions League games. On Wednesday night Real Madrid (@realmadrid) scored four at the Emirates before half-time and won 4-2.\n\nHow it happened: Kylian Mbappé scored inside 90 seconds and Yan Diomande made it 2-0 on a counter. Martin Ødegaard pulled one back, Mbappé scored again, Viktor Gyökeres headed in a Declan Rice corner and Jude Bellingham made it 4-2 in first-half stoppage time. Nobody scored after the break.\n\nWhy it matters: Real Madrid have won all six league-phase games and it is their first ever win over Arsenal in Europe. Arsenal are winless in six, have 11 points and sit outside the top eight with Real Betis away and Sabah at home to come.\n\nOne bad half or a real Arsenal problem? Tell us below.\n\nVia Sky Sports, CBS Sports, Yahoo Sports and NBC Sports.\n\n#KrayonSports #ChampionsLeague #UCL #RealMadrid #Arsenal",
+ "sources": [
+  "https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson",
+  "https://sports.yahoo.com/soccer/articles/arsenal-2-4-real-madrid-224500456.html",
+  "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
+  "https://www.nbcsports.com/soccer/live/arsenal-vs-real-madrid-live-updates-score-goals-highlights-stats-champions-league-2026-27-december-9",
+  "https://reportersatlarge.com/uefa-champions-league-results-december-2026/",
+  "https://worldinsport.com/champions-league-round-up-matchday-6-december-2026/"
+ ]
+}
