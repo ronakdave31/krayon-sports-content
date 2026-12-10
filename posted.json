@@ -2298,7 +2298,7 @@
   "sport": "f1",
   "headline": "This year, about half of an F1 car's power was electric. In 2030, the V8 comes back.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-10T12:10:00Z",
   "published": null,
   "media_id": null,
@@ -2316,6 +2316,29 @@
    "https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd",
    "https://www.the-race.com/formula-1/f1-2026-new-power-unit-engine-rules-explained/"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @f1 verified on formula1.com footer; FIA handle not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Dropped details where sources disagreed (WMSC meeting city Paris vs Shanghai, Wednesday vs Thursday) and single-source items (last V8 season 2013, Verstappen quote). Fixed a bar label overlapping its bar on slide 2."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @f1 verified on formula1.com footer; FIA handle not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Dropped details where sources disagreed (WMSC meeting city Paris vs Shanghai, Wednesday vs Thursday) and single-source items (last V8 season 2013, Verstappen quote). Fixed a bar label overlapping its bar on slide 2. Carousel expired by the 2026-12-10 22:40 IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-10-pm-hundred-in-every-format",
+  "series": 118,
+  "sport": "cricket",
+  "headline": "Harmanpreet Kaur had hundreds in ODIs and T20Is. Today she got her first in Tests.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-10T17:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1adde5ddcaa13e656106f9",
+  "reel_published": "2026-12-10T17:14:13Z",
+  "tags": [],
+  "sources": [
+   "https://www.sacricketmag.com/harmanpreet-ton-puts-proteas-women-on-back-foot/",
+   "https://crickettimes.com/2026/12/india-takes-112-runs-lead-over-south-africa-after-harmanpreet-kaur-slams-maiden-test-century/",
+   "https://revsportz.in/sa-w-vs-ind-w-harmanpreet-kaurs-maiden-test-century-puts-india-in-control-on-day-2/",
+   "https://www.india.com/sports/cricket/watch-harmanpreet-kaur-slams-maiden-test-century-india-take-112-run-lead-against-south-africa-8552096/",
+   "https://crex.com/cricket-records/all-records-broken-by-harmanpreet-kaur-with-her-maiden-test-century-for-india-6b1acbf84de6019f84ea60c8",
+   "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Harmanpreet's Instagram handle only seen on third-party analytics sites, not an official/verified page. YouTube package discontinued per Ronak (2026-12-08). Day 2 follow-up to post 114 (Day 1). Dropped single-source or conflicting items: 'second Indian after Mandhana' with hundreds in all formats, highest score at No. 5 or lower, Sneh Rana's score at stumps (3* vs yet to bat). Chess World Championship Game 13 result could not be confirmed at run time, so not used. Fixed: slide 2 note ran past the right margin, slide 4 note and slide 5 title had one-word orphan lines."
  }
 ]
