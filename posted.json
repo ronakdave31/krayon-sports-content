@@ -2274,7 +2274,7 @@
   "sport": "football",
   "headline": "Five Premier League clubs played in Europe this week. Not one of them won.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-10T08:15:00Z",
   "published": null,
   "media_id": null,
@@ -2290,6 +2290,32 @@
    "https://www.winonbetonline.com/english-clubs-champions-league-week-to-forget/",
    "https://www.fanzword.com/champions-league-standings-2026-27-after-matchday-6/"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: story covers five clubs (max 3 tags) and Porto's handle could not be confirmed on fcporto.pt (site blocked). YouTube package discontinued per Ronak (2026-12-08). Dropped figures where sources disagreed (Porto goal minutes 80/84 vs 89, league positions e.g. Arsenal 8th vs 9th)."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: story covers five clubs (max 3 tags) and Porto's handle could not be confirmed on fcporto.pt (site blocked). YouTube package discontinued per Ronak (2026-12-08). Dropped figures where sources disagreed (Porto goal minutes 80/84 vs 89, league positions e.g. Arsenal 8th vs 9th). Carousel expired by the 2026-12-10 17:40 IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-10-pm-v8-is-back",
+  "series": 117,
+  "sport": "f1",
+  "headline": "This year, about half of an F1 car's power was electric. In 2030, the V8 comes back.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-10T12:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1a97bf9a7fee9704855b81",
+  "reel_published": "2026-12-10T12:14:55Z",
+  "tags": [
+   "@f1"
+  ],
+  "sources": [
+   "https://motorsportweek.com/2026/12/10/fia-f1-v8-meeting",
+   "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
+   "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
+   "https://racingnews365.com/f1-overcomes-final-hurdle-for-highly-anticipated-v8-return",
+   "https://www.gpblog.com/en/news/world-motor-sport-council-gives-green-light-for-f1-v8-return",
+   "https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-power-units.14jfv7a36905uDJDdNyfQd",
+   "https://www.the-race.com/formula-1/f1-2026-new-power-unit-engine-rules-explained/"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @f1 verified on formula1.com footer; FIA handle not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Dropped details where sources disagreed (WMSC meeting city Paris vs Shanghai, Wednesday vs Thursday) and single-source items (last V8 season 2013, Verstappen quote). Fixed a bar label overlapping its bar on slide 2."
  }
 ]
