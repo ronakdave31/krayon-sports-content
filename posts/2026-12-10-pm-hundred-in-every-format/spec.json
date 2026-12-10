@@ -1,0 +1,96 @@
+{
+ "slug": "2026-12-10-pm-hundred-in-every-format",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "118 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WOMEN'S TEST · GQEBERHA · DAY 2",
+   "grey": "Harmanpreet Kaur had hundreds in ODIs and T20Is.",
+   "white": "Today she got her first in Tests.",
+   "sub": "122 not out at stumps. India lead by 112.",
+   "facts": [
+    [
+     "122*",
+     "Harmanpreet Kaur"
+    ],
+    [
+     "388/6",
+     "India at stumps"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Who made India's 388",
+   "rows": [
+    [
+     "Harmanpreet",
+     "190 balls, not out",
+     122,
+     "122*"
+    ],
+    [
+     "Mandhana",
+     "Bowled by Luus",
+     95,
+     "95"
+    ],
+    [
+     "Richa Ghosh",
+     "110 balls",
+     88,
+     "88"
+    ],
+    [
+     "Bhatia",
+     "Yastika",
+     46,
+     "46"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Wyngaard took 3/66 on Test debut."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "How India took control",
+   "bullets": [
+    "Mandhana and Bhatia added 100 for the 2nd wicket",
+    "Debutant Wyngaard hit back with 3 wickets",
+    "Harmanpreet and Richa Ghosh added 160 for the 6th"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE STAND",
+   "big": "160",
+   "body": "runs for the sixth wicket. Harmanpreet and Richa Ghosh turned a close game into a lead.",
+   "note": "15 fours and a six. Her 100 came up in 180 balls."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "India lead by 112",
+   "bullets": [
+    "Day 3 starts with four wickets in hand",
+    "Harmanpreet resumes on 122",
+    "It is a one-off Test: no second chance"
+   ],
+   "question": "How big should the lead get?"
+  }
+ ],
+ "concept": "The story is a set completed: Harmanpreet Kaur already had hundreds in ODIs and T20Is, and the Test one finally arrived. The hero uses the grey/white pair to go from 'had' to 'today', with 122* and 388/6 as the fact row. The bars slide shows who built India's 388 so her innings stands out in its context, slide 3 gives the why in three moments, slide 4 puts the 160-run sixth-wicket stand on its own as the turning point, and the close sets up Day 3. It follows our Day 1 post (114). Cricket blue, type and shapes only: no player photos, no board or ICC logos.",
+ "caption": "Hundreds in ODIs. Hundreds in T20Is. Today, the Test one.\n\nHarmanpreet Kaur made her maiden Test century on Day 2 of the one-off women's Test at St George's Park in Gqeberha. She is 122 not out off 190 balls, with 15 fours and a six.\n\nWhy India are in control: Smriti Mandhana made 95 and added 100 with Yastika Bhatia (46). Debutant Caitlin Wyngaard then took three wickets. Harmanpreet and Richa Ghosh (88) hit back with 160 for the sixth wicket.\n\nIndia are 388/6 at stumps, a lead of 112 over South Africa's 276.\n\nHow big should the lead get before India bowl again? Tell us below.\n\nVia SA Cricket Mag, Cricket Times and RevSportz.\n\n#KrayonSports #INDvSA #WomensCricket #HarmanpreetKaur #TeamIndia",
+ "sources": [
+  "https://www.sacricketmag.com/harmanpreet-ton-puts-proteas-women-on-back-foot/",
+  "https://crickettimes.com/2026/12/india-takes-112-runs-lead-over-south-africa-after-harmanpreet-kaur-slams-maiden-test-century/",
+  "https://revsportz.in/sa-w-vs-ind-w-harmanpreet-kaurs-maiden-test-century-puts-india-in-control-on-day-2/",
+  "https://www.india.com/sports/cricket/watch-harmanpreet-kaur-slams-maiden-test-century-india-take-112-run-lead-against-south-africa-8552096/",
+  "https://crex.com/cricket-records/all-records-broken-by-harmanpreet-kaur-with-her-maiden-test-century-for-india-6b1acbf84de6019f84ea60c8",
+  "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+ ]
+}
