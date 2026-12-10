@@ -1,0 +1,37 @@
+{
+ "slug": "2026-12-10-pm-zero-from-five",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "116 / THE BREAKDOWN",
+ "slides": [
+  {"type": "hero", "kicker": "CHAMPIONS LEAGUE · MATCHDAY 6",
+   "grey": "Five Premier League clubs played in Europe this week.",
+   "white": "Not one of them won.",
+   "sub": "Four of the five games were at home.",
+   "facts": [["0", "wins from 5 games"], ["3", "defeats, 2 draws"]]},
+  {"type": "text", "kicker": "THE RESULTS", "title": "Tuesday and Wednesday",
+   "bullets": ["Barcelona 2-1 Man City", "Aston Villa 1-1 PSG", "Man United 1-1 RB Leipzig", "Arsenal 2-4 Real Madrid", "Liverpool 1-2 Porto"],
+   "footnote": "Only Man City played away."},
+  {"type": "stat", "kicker": "THE SHOCK", "big": "26",
+   "body": "Porto's 26th competitive visit to England. Their first ever win came at Anfield.",
+   "note": "Wirtz scored first. Pepê and Borja Sainz turned it late."},
+  {"type": "bars", "kicker": "WHAT IT MEANS", "title": "Points after six games",
+   "rows": [["Real Madrid", "leaders, 6 wins from 6", 18, "18"], ["Liverpool", "", 12, "12"], ["Arsenal", "", 11, "11"], ["Aston Villa", "", 10, "10"], ["Man City", "", 10, "10"], ["Man United", "", 8, "8"]],
+   "highlight_first": true,
+   "note": "Two league-phase games left, both in January."},
+  {"type": "text", "kicker": "YOUR CALL", "title": "Two games left",
+   "bullets": ["Top 8 go straight to the last 16", "9th to 24th go to the play-offs", "English clubs have between 8 and 12 points"],
+   "question": "Which English club is in the most trouble?"}
+ ],
+ "concept": "A zero does the work. The hero states it in two lines (five clubs played, none won) and adds the sting: four of the five games were at home. Slide 2 is a plain results board so fans can check every score at a glance, slide 3 zooms in on the night's biggest surprise with one big number (Porto's 26th visit to England, their first ever win, at Anfield), and the bars slide puts the five English clubs' points under Real Madrid's perfect 18 so the gap reads instantly. The close explains what is at stake in January (top 8 straight through, 9th to 24th into the play-offs) and asks fans to pick the club in most trouble. Football green, type and shapes only: no player photos, no club or UEFA logos.",
+ "caption": "Five English clubs. Zero wins.\n\nPremier League clubs played five Champions League games this week and did not win one. Four of those games were at home.\n\nThe results: Barcelona 2-1 Man City, Aston Villa 1-1 PSG, Man United 1-1 RB Leipzig, Arsenal 2-4 Real Madrid and Liverpool 1-2 Porto.\n\nThe shock came at Anfield. Florian Wirtz put Liverpool ahead but Porto scored twice late through Pepê and Borja Sainz. It was Porto's first ever competitive win in England, on their 26th visit.\n\nWhat it means: with two league-phase games left in January, the English clubs sit on between 8 and 12 points. Real Madrid lead with 18. The top eight go straight to the last 16 and 9th to 24th go to the play-offs.\n\nWhich English club is in the most trouble? Tell us below.\n\nVia CBS Sports, Sky Sports, Yahoo Sports and Portugoal.\n\n#KrayonSports #ChampionsLeague #UCL #PremierLeague #Liverpool",
+ "sources": [
+  "https://cbssports.com/soccer/news/champions-league-matchday-6-tuesday-scores-barca-down-man-city-bayern-munich-upset-man-united-draw-more/live",
+  "https://www.peopleandpolitics.net/2026/12/10/uefa-cl-matchday-6-madrid-gun-down-hosts-arsenal-as-two-more-epl-teams-join-city-on-losing-spree-super-eagles-sanusis-porto-finally-overcome-liverpool-please-find-below-full-results-of-matches/",
+  "https://uk.sports.yahoo.com/news/mbappe-excels-premier-league-falters-223440014.html",
+  "https://www.skysports.com/football/news/13621468/aston-villa-1-1-psg-willian-pacho-denies-villa-win-late-on-as-champions-league-holders-rescue-a-point-at-villa-park",
+  "https://portugoal.net/club-news/6360-liverpool-1-2-porto-dragons-make-history-at-anfield",
+  "https://www.winonbetonline.com/english-clubs-champions-league-week-to-forget/",
+  "https://www.fanzword.com/champions-league-standings-2026-27-after-matchday-6/"
+ ]
+}
