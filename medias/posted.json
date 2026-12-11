@@ -106,16 +106,18 @@
   "theme": "dark",
   "headline": "They taste it on a screen first.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-11T09:51:18+05:30",
-  "published": null,
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "published": "2026-12-11T11:36:48+05:30",
+  "buffer_post_id": "6b1b92d8f8a960ad80ef4557",
+  "buffer_reel_id": "6b1b92e38bef3245b35d13a8",
+  "buffer_linkedin_id": "6b1b92ee8bef3245b35d1fe2",
   "sources": [
    "https://krayonmedias.com/branding-for-restaurants",
    "https://krayonmedias.com/photography",
    "https://krayonmedias.com/industries"
-  ]
+  ],
+  "instagram_url": "https://www.instagram.com/p/DgzC-iTnIj3/",
+  "approved": "yes (Ronak, 2026-12-11)"
  }
 ]
