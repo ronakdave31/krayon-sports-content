@@ -2384,5 +2384,26 @@
    "https://www.thehawk.in/news/sports/badminton/world-tour-finals-lakshya-beats-antonsen-in-thriller-moves-closer-to-sf-berth"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Lakshya Sen confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on post 113 (group finished, semi-final place). Waited for the Lanier result (2:55 pm IST) before building. Dropped: semi-final opponent (one source named Antonsen, impossible from the same group), Lanier's ranking, head-to-head, 'only unbeaten player' (single source), 0-4 comeback detail (single source). Fixed: slide 1 grey line split 'No. / 3.', slide 3 score split across lines, orphan words on slides 4 and 5. Carousel expired by the 2026-12-11 5:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-11-pm-sold-before-it-races",
+  "series": 121,
+  "sport": "f1",
+  "headline": "Unraced. Unseen. McLaren sold its 2027 car for $9M.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-11T12:12:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1bea773cb2c55640db45a5",
+  "reel_published": "2026-12-11T12:20:07Z",
+  "tags": [],
+  "sources": [
+   "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
+   "https://www.thesupercarblog.com/2027-mclaren-mcl41-f1-car-sells-for-9-million-at-abu-dhabi-auction/",
+   "https://sports.yahoo.com/collectibles/articles/mclaren-sold-2027-formula-1-075615164.html",
+   "https://www.motorbiscuit.com/mclaren-is-selling-its-2027-f1-car-before-it-races-last-years-went-for-11-48-million/"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8266; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tag: @mclaren handle not found on any official McLaren page opened (mclaren.com pages show no Instagram link). YouTube package discontinued per Ronak (2026-12-08). Dropped single-source details: $9-11M estimate, Abu Dhabi venue (one opened page), payment split, Dec 9 auction date. Fixed: slide 1 render WARNING (overflow) and two grey-line orphans by shortening the hero to 'Unraced. Unseen.' and '$9M'."
  }
 ]
