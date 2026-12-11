@@ -16,7 +16,8 @@ Image host: this repo. Public URL of a file:
 ## Look: the @krayon_medias house style (never the Krayon Sports theme)
 
 Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` (posts) and
-`render_agency_reel.py` (reel). Never use the Krayon Sports renderers, news ticker, progress bar or music.
+`render_agency_motion.py` (reel, the motion-graphics format). Never use the old text-animation
+`render_agency_reel.py`, and never the Krayon Sports renderers, news ticker, progress bar or music.
 
 - Background near-black `#0E0E0E` or paper `#F2F0EA`. Alternate dark and light between posts so the grid
   reads as a pattern; inside a carousel, mixing both is fine.
@@ -27,8 +28,15 @@ Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` 
 - One short body line, then ONE visual idea: bullets, steps, chat (client POV), compare, stat, swatches, receipt.
 - `krayon.` logo bottom-left, krayonmedias.com bottom-right. No emoji inside slides (the fonts can't draw them);
   emoji are fine in captions.
-- Reels: calm editorial motion (panels wipe up, lines rise in, arcs drift), with an **original music bed**
-  composed in code by `agency_music.py` (Ronak, 2026-12-07: "add music according to you"). Never licensed or
+- Reels: **motion graphics, not just text animation** (Ronak, 2026-12-11: "keep this format for all schedules").
+  `render_agency_motion.py` turns each slide into a visual scene drawn in code: chat -> a phone with typing dots
+  and messages popping in; compare -> two cards sliding in (before/myth pairs get crossed out and ticked);
+  bullets -> checklist cards that tick; steps -> a timeline; stat -> a count-up; the last slide (no visual) ->
+  a cursor tapping a krayonmedias.com button. A crayon-stroke wipe joins scenes and it ends on an animated
+  krayon end card. Give **every slide an `"art"` sticker** that fits the post: plate, phone, camera, chart,
+  bulb, megaphone, house, cart, laptop or box (e.g. plate for restaurants, house for real estate, chart for
+  performance marketing, box for FMCG packaging, laptop for websites/SaaS, megaphone for social/influencer).
+  Music: the **original music bed** composed in code by `agency_music.py` (Ronak, 2026-12-07). Never licensed or
   trending tracks: they get muted or flagged when uploaded through the API.
 
 ## Think like an agency (the creative angle)
@@ -64,8 +72,10 @@ Ronak can change this table and the run times.
 
 ## Hard rules
 
+- **Reels use the motion-graphics format** (Ronak, 2026-12-11): always `render_agency_motion.py`, never the old
+  `render_agency_reel.py`, even if an older scheduled task prompt names it: this decision is newer.
 - **Reels HAVE music** (Ronak, 2026-12-08: "also add music sound in reels"). Always render the reel WITH the original
-  `agency_music.py` bed (`render_agency_reel.py` without `--silent`), even if the scheduled task prompt says reels are
+  `agency_music.py` bed (`render_agency_motion.py` without `--silent`), even if the scheduled task prompt says reels are
   silent or "never add music": this decision is newer. Still never licensed or trending tracks.
 - **No YouTube package** (Ronak, 2026-12-08): no yt-thumbnail.jpg, no youtube.md, no "For YouTube" section, even if
   the scheduled task prompt asks for one.
@@ -152,7 +162,8 @@ Topic rules:
 - 3-6 slides is the default (cover, 1-4 idea slides, last slide asks a question or gives the takeaway).
   A single slide is fine for a first-principle post or a festival greeting.
 - Spec format is documented at the top of `render_agency.py`. Set `"pillar"` (service|sector|combo|festival) plus `"service"` and `"sector"` keys and
-  `"theme"` (dark|light, opposite of the last post in posted.json).
+  `"theme"` (dark|light, opposite of the last post in posted.json). Add an `"art"` key to every slide for the reel
+  (see the look section; the slides ignore it).
 - Slug: `YYYY-MM-DD-short-topic`. Folder: `posts/<slug>/`. Put `concept`, `caption`, `linkedin` and `sources` in the spec.
 - **Instagram caption**: hook (first 5 words matter) · 2-4 short lines · one question · 4-6 hashtags, always
   `#KrayonMedias`. Under 2,000 characters.
@@ -168,11 +179,14 @@ or too empty, by editing text and re-rendering.
 ## 4. Reel and LinkedIn PDF (YouTube package DISCONTINUED)
 
 ```bash
-python3 render_agency_reel.py posts/<slug>/spec.json      # reel.mp4 + reel-cover.jpg (1080x1920, original music)
+python3 render_agency_motion.py posts/<slug>/spec.json --frames 3,9,15     # quick stills: reel-frame-<t>.jpg (delete after checking)
+python3 render_agency_motion.py posts/<slug>/spec.json    # reel.mp4 + reel-cover.jpg (1080x1920, motion graphics, original music, ~1 min)
 python3 -c "from PIL import Image;import glob,sys;d=sys.argv[1];f=sorted(glob.glob(d+'/slide-*.jpg'));ims=[Image.open(x).convert('RGB') for x in f];ims[0].save(d+'/carousel.pdf',save_all=True,append_images=ims[1:],resolution=150)" posts/<slug>
 ```
-Check the reel: pull 4-6 frames with ffmpeg (`-ss <t> -frames:v 1`) and look at them; ffprobe must show
-h264 + aac (the music bed, mean volume around -20 dB), 1080x1920, 30 fps, 5-90 s.
+Check the reel: pull 6-8 frames with ffmpeg (`-ss <t> -frames:v 1`), including one at the end of each scene, and look
+at them: nothing overlapping, text readable, compare cards crossed out only when the first label is Before/Myth;
+ffprobe must show h264 + aac (the music bed, mean volume around -20 dB), 1080x1920, 30 fps, 5-90 s.
+Delete any reel-frame-*.jpg stills before committing.
 **YouTube package: DISCONTINUED (Ronak, 2026-12-08: "stop sharing youtube package").** Do NOT render yt-thumbnail.jpg,
 do NOT write youtube.md and do NOT send a "For YouTube" section, even if the scheduled task prompt asks for one.
 
