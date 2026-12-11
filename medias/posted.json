@@ -97,5 +97,25 @@
    "instagram_reel": "https://www.instagram.com/reel/DgwZE6FBOct/",
    "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536661589341556736"
   }
+ },
+ {
+  "slug": "2026-12-11-taste-on-a-screen",
+  "pillar": "sector",
+  "service": "photography",
+  "sector": "food & restaurants",
+  "theme": "dark",
+  "headline": "They taste it on a screen first.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-11T09:51:18+05:30",
+  "published": null,
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "sources": [
+   "https://krayonmedias.com/branding-for-restaurants",
+   "https://krayonmedias.com/photography",
+   "https://krayonmedias.com/industries"
+  ]
  }
 ]
