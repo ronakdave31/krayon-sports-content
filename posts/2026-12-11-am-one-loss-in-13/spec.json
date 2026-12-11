@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-11-am-one-loss-in-13",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "119 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WORLD CHESS CHAMPIONSHIP · GAME 13",
+   "grey": "Gukesh needed a win. Game 13 was a draw.",
+   "white": "Javokhir Sindarov is world champion at 21.",
+   "sub": "He won the match 7.5-5.5 with a game to spare.",
+   "facts": [
+    [
+     "7.5-5.5",
+     "final score"
+    ],
+    [
+     "19th",
+     "undisputed champion"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE MATCH IN 13 GAMES",
+   "title": "Who won what",
+   "rows": [
+    [
+     "Sindarov",
+     "Won games 5, 6 and 12",
+     3,
+     "3 wins"
+    ],
+    [
+     "Gukesh",
+     "Won game 11",
+     1,
+     "1 win"
+    ],
+    [
+     "Draws",
+     "Games 1-4, 7-10, 13",
+     9,
+     "9 draws"
+    ]
+   ],
+   "note": "A win is 1 point. A draw is half a point each.",
+   "highlight_first": true
+  },
+  {
+   "type": "text",
+   "kicker": "WHY HE WON",
+   "title": "Two quick wins, then no gifts",
+   "bullets": [
+    "Games 5 and 6: back-to-back wins, a 2-point lead",
+    "Games 7 to 10: four draws kept the gap",
+    "Game 11: Gukesh won. Game 12: Sindarov hit back"
+   ],
+   "footnote": "Sindarov: \"I didn't lose any stupid games.\""
+  },
+  {
+   "type": "stat",
+   "kicker": "THE CLINCHER",
+   "big": "1 draw",
+   "body": "After Game 12 he needed half a point. The Game 13 draw gave it to him. Game 14 was never played.",
+   "note": "Gukesh had held the title since December 2024."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "The final count",
+   "bullets": [
+    "Sindarov: 3 wins, 1 loss",
+    "Gukesh: 1 win, 3 losses",
+    "9 of 13 games drawn"
+   ],
+   "question": "Can Gukesh win the crown back?"
+  }
+ ],
+ "concept": "The match is over, so the post answers one question: how did Sindarov beat Gukesh? The answer is a ledger, not a single brilliant move. The hero gives the result and the clinching draw. Slide 2 is a three-bar count of the 13 games (9 draws, 3 Sindarov wins, 1 Gukesh win) so the gap is visible at a glance. Slide 3 tells the match as three beats: the early two-game burst, four draws to protect it, and the Game 11-12 swing. Slide 4 lands on the clincher: one draw was all he needed. The close is a final count and a question for Indian fans about Gukesh's comeback. Indian orange, type and shapes only: no player photos, no FIDE or event logos.",
+ "caption": "Nine draws. Three wins. One loss.\n\nThat is how Javokhir Sindarov became world champion. Game 13 in Geneva ended in a draw, which took him to 7.5 points and ended the 14-game match 7.5-5.5 with a game to spare. At 21 he is the 19th undisputed world champion.\n\nWhy he won: back-to-back wins in Games 5 and 6 gave him a two-point lead, and four straight draws protected it. Gukesh won Game 11 to make it close, but Sindarov hit straight back in Game 12. After that one draw was enough.\n\nGukesh had held the title since December 2024. \"It's kind of sad and relieving at the same time,\" he said. Sindarov's verdict: \"I didn't lose any stupid games.\"\n\nCan Gukesh win the crown back? Tell us below.\n\nVia Chess.com and UzDaily.\n\n#KrayonSports #Gukesh #WorldChessChampionship #Chess #Sindarov",
+ "sources": [
+  "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+  "https://www.uzdaily.uz/en/sindarov-becomes-world-chess-champion-after-draw-with-gukesh/",
+  "https://www.outlookindia.com/sports/others/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13-latest-updates"
+ ]
+}
