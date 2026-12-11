@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-11-pm-two-in-72-overs",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "122 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WOMEN'S TEST · GQEBERHA · DAY 3",
+   "grey": "India led by 181.",
+   "white": "In 72 overs, India took two wickets.",
+   "sub": "South Africa 159/2 at stumps. 22 behind going into the final day.",
+   "facts": [
+    [
+     "159/2",
+     "SA at stumps"
+    ],
+    [
+     "22",
+     "runs behind"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE STAND",
+   "big": "119",
+   "body": "runs together. Wolvaardt (70) and Candler (54) set a South Africa record for the first wicket in women's Tests.",
+   "note": "Candler's 54 was her first Test fifty."
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "From 181 ahead to 22",
+   "rows": [
+    [
+     "India",
+     "1st innings",
+     457,
+     "457"
+    ],
+    [
+     "South Africa",
+     "1st innings",
+     276,
+     "276"
+    ],
+    [
+     "South Africa",
+     "2nd innings, 2 down",
+     159,
+     "159/2"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "India's lead after their innings: 181. At stumps: 22."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "Why India stalled",
+   "bullets": [
+    "The openers added 119 before the first wicket fell",
+    "Deepti Sharma bowled 30 overs for 1 wicket",
+    "Only Deepti and Sneh Rana broke through"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Final day: India need 8 wickets",
+   "bullets": [
+    "South Africa trail by 22 with 8 wickets left",
+    "India need all 8, then a small chase",
+    "A draw is now in play"
+   ],
+   "question": "Can India take 8 wickets on Day 4?"
+  }
+ ],
+ "concept": "The story is a lead that melted: India went 181 ahead and then bowled 72 overs for two wickets. The hero sets the two facts side by side in grey and white so the contrast does the work, with 159/2 and 22 as the fact row. Slide 2 isolates 119, the record opening stand that caused it. The bars slide shows the three innings so you can see SA's second innings closing in on the gap, slide 4 gives the why in three plain points and the close sets up the final day with one question. It follows our Day 1 (114) and Day 2 (118) posts on this Test. Cricket blue, type and shapes only: no player photos, no board or ICC logos.",
+ "caption": "India led by 181. Then they bowled 72 overs for two wickets.\n\nDay 3 of the one-off women's Test in Gqeberha belonged to South Africa's openers. Laura Wolvaardt (70) and Alexandra Candler (54) put on 119 for the first wicket, South Africa's highest opening stand in women's Tests. Candler's 54 was her first Test fifty.\n\nOnly Deepti Sharma and Sneh Rana broke through. Deepti bowled 30 overs for 1/30.\n\nSouth Africa are 159/2 at stumps, 22 behind with eight wickets left. One day to go.\n\nCan India take 8 wickets on the final day? Tell us below.\n\nVia SuperSport, ThePrint and IOL.\n\n#KrayonSports #INDvSA #WomensCricket #TeamIndia #TestCricket",
+ "sources": [
+  "https://supersport.com/cricket/news/f747812a-5f17-4969-b411-601064634b68/day-3-wolvaardt-and-candler-give-sa-a-solid-second-innings-start",
+  "https://theprint.in/sport/wolvaardt-candler-lead-south-africa-fightback-to-frustrate-india/3124341/",
+  "https://iol.co.za/sport/cricket/proteas-women/2026-12-11-wyngaard-claims-historic-five-for-before-wolvaardt-and-candler-lead-proteas-fightback/",
+  "https://www.nationpress.com/sports/wolvaardt-candler-fifties-cut-sa-deficit-to-22",
+  "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+ ]
+}
