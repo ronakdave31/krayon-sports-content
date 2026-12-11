@@ -2347,9 +2347,9 @@
   "sport": "indian",
   "headline": "Nine draws. Three wins. One loss. Javokhir Sindarov is world champion at 21.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-11T04:12:00Z",
-  "published": "2026-12-11T04:14:06Z",
+  "published": null,
   "media_id": null,
   "reel_media_id": "6b1b788e623bb28540473957",
   "tags": [],
@@ -2358,6 +2358,7 @@
    "https://www.uzdaily.uz/en/sindarov-becomes-world-chess-champion-after-draw-with-gukesh/",
    "https://www.outlookindia.com/sports/others/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13-latest-updates"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on posts 109/111 (match decided). Dropped details where sources disagreed (who had White in Game 13: Chess.com White Sindarov vs UzDaily White Gukesh) or single-source (prize money split, 69 moves, rankings, first Uzbek champion). Fixed: slide 2 label crowding its bar (reordered with Sindarov highlighted), orphan lines on slides 4 and 5."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on posts 109/111 (match decided). Dropped details where sources disagreed (who had White in Game 13: Chess.com White Sindarov vs UzDaily White Gukesh) or single-source (prize money split, 69 moves, rankings, first Uzbek champion). Fixed: slide 2 label crowding its bar (reordered with Sindarov highlighted), orphan lines on slides 4 and 5. Carousel expired by the 2026-12-11 1:40 pm IST run (never sent; reel was live).",
+  "reel_published": "2026-12-11T04:14:06Z"
  }
 ]
