@@ -2324,7 +2324,7 @@
   "sport": "cricket",
   "headline": "Harmanpreet Kaur had hundreds in ODIs and T20Is. Today she got her first in Tests.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-10T17:10:00Z",
   "published": null,
   "media_id": null,
@@ -2339,6 +2339,25 @@
    "https://crex.com/cricket-records/all-records-broken-by-harmanpreet-kaur-with-her-maiden-test-century-for-india-6b1acbf84de6019f84ea60c8",
    "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
   ],
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Harmanpreet's Instagram handle only seen on third-party analytics sites, not an official/verified page. YouTube package discontinued per Ronak (2026-12-08). Day 2 follow-up to post 114 (Day 1). Dropped single-source or conflicting items: 'second Indian after Mandhana' with hundreds in all formats, highest score at No. 5 or lower, Sneh Rana's score at stumps (3* vs yet to bat). Chess World Championship Game 13 result could not be confirmed at run time, so not used. Fixed: slide 2 note ran past the right margin, slide 4 note and slide 5 title had one-word orphan lines."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Harmanpreet's Instagram handle only seen on third-party analytics sites, not an official/verified page. YouTube package discontinued per Ronak (2026-12-08). Day 2 follow-up to post 114 (Day 1). Dropped single-source or conflicting items: 'second Indian after Mandhana' with hundreds in all formats, highest score at No. 5 or lower, Sneh Rana's score at stumps (3* vs yet to bat). Chess World Championship Game 13 result could not be confirmed at run time, so not used. Fixed: slide 2 note ran past the right margin, slide 4 note and slide 5 title had one-word orphan lines. Carousel expired by the 2026-12-11 9:40 am IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-11-am-one-loss-in-13",
+  "series": 119,
+  "sport": "indian",
+  "headline": "Nine draws. Three wins. One loss. Javokhir Sindarov is world champion at 21.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-11T04:12:00Z",
+  "published": "2026-12-11T04:14:06Z",
+  "media_id": null,
+  "reel_media_id": "6b1b788e623bb28540473957",
+  "tags": [],
+  "sources": [
+   "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+   "https://www.uzdaily.uz/en/sindarov-becomes-world-chess-champion-after-draw-with-gukesh/",
+   "https://www.outlookindia.com/sports/others/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13-latest-updates"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on posts 109/111 (match decided). Dropped details where sources disagreed (who had White in Game 13: Chess.com White Sindarov vs UzDaily White Gukesh) or single-source (prize money split, 69 moves, rankings, first Uzbek champion). Fixed: slide 2 label crowding its bar (reordered with Sindarov highlighted), orphan lines on slides 4 and 5."
  }
 ]
