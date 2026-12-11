@@ -2391,7 +2391,7 @@
   "sport": "f1",
   "headline": "Unraced. Unseen. McLaren sold its 2027 car for $9M.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-11T12:12:00Z",
   "published": null,
   "media_id": null,
@@ -2405,5 +2405,27 @@
    "https://www.motorbiscuit.com/mclaren-is-selling-its-2027-f1-car-before-it-races-last-years-went-for-11-48-million/"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8266; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tag: @mclaren handle not found on any official McLaren page opened (mclaren.com pages show no Instagram link). YouTube package discontinued per Ronak (2026-12-08). Dropped single-source details: $9-11M estimate, Abu Dhabi venue (one opened page), payment split, Dec 9 auction date. Fixed: slide 1 render WARNING (overflow) and two grey-line orphans by shortening the hero to 'Unraced. Unseen.' and '$9M'."
+ },
+ {
+  "slug": "2026-12-11-pm-two-in-72-overs",
+  "series": 122,
+  "sport": "cricket",
+  "headline": "India led by 181. In 72 overs, India took two wickets.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-11T17:05:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1c2f408f298016c651f9e1",
+  "reel_published": "2026-12-11T17:13:36Z",
+  "tags": [],
+  "sources": [
+   "https://supersport.com/cricket/news/f747812a-5f17-4969-b411-601064634b68/day-3-wolvaardt-and-candler-give-sa-a-solid-second-innings-start",
+   "https://theprint.in/sport/wolvaardt-candler-lead-south-africa-fightback-to-frustrate-india/3124341/",
+   "https://iol.co.za/sport/cricket/proteas-women/2026-12-11-wyngaard-claims-historic-five-for-before-wolvaardt-and-candler-lead-proteas-fightback/",
+   "https://www.nationpress.com/sports/wolvaardt-candler-fifties-cut-sa-deficit-to-22",
+   "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no verified Instagram handles for the players or teams in handles.json and none confirmed this run. YouTube package discontinued per Ronak (2026-12-08). Left out: single-source details (previous record stand figure, which differed between sources: 72 vs 76; Marx injury; second new ball timing; SuperSport's 'India's highest Test total' claim). Fixed: slide 4 title orphan ('Why the wickets dried up' to 'Why India stalled') and slide 2 widow by rewording the body. Previous pending 2026-12-11-pm-sold-before-it-races set to expired."
  }
 ]
