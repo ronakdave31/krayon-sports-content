@@ -1,0 +1,72 @@
+{
+  "slug": "2026-12-11-pm-sold-before-it-races",
+  "tag": "F1 BUSINESS",
+  "sport": "f1",
+  "series": "121 / THE BREAKDOWN",
+  "slides": [
+    {
+      "type": "hero",
+      "kicker": "MCLAREN MCL41 · RM SOTHEBY'S",
+      "grey": "Unraced. Unseen.",
+      "white": "McLaren sold its 2027 car for $9M.",
+      "sub": "The buyer gets it at the end of 2029.",
+      "facts": [
+        [
+          "$9.005M",
+          "final price"
+        ],
+        [
+          "2029",
+          "delivery"
+        ]
+      ]
+    },
+    {
+      "type": "stat",
+      "kicker": "WHY BUY IT NOW",
+      "big": "2029",
+      "body": "The buyer picks Lando Norris's or Oscar Piastri's chassis. It races for McLaren first, then it is handed over.",
+      "note": "Until then McLaren may lease the buyer a show car."
+    },
+    {
+      "type": "bars",
+      "kicker": "SOLD BEFORE IT RACED",
+      "title": "McLaren's pre-race sales, $ million",
+      "rows": [
+        [
+          "MCL41",
+          "2027 car, sold this week",
+          9.005,
+          "9.005"
+        ],
+        [
+          "MCL40",
+          "2026 car, sold last year",
+          11.48,
+          "11.48"
+        ]
+      ],
+      "highlight_first": true,
+      "note": "This year's car went for about $2.5M less"
+    },
+    {
+      "type": "text",
+      "kicker": "WHAT $9M ALSO BUYS",
+      "title": "More than a car",
+      "bullets": [
+        "A factory visit to meet Norris, Piastri and Zak Brown",
+        "Hospitality at two 2027 Grands Prix, Monaco included",
+        "Access to Le Mans and the Indy 500"
+      ],
+      "question": "Would you pay $9M and wait until 2029?"
+    }
+  ],
+  "concept": "A pre-order receipt for a race car. The hero sets the strange part in grey (it has not turned a wheel) against the price in white, then the two fact blocks read like an order slip: price paid, delivery date. Slide 2 is one giant red 2029, because the wait is the story: the buyer is paying for a season of history first. Slide 3 puts this year's sale next to last year's as two bars, so the drop shows at a glance. The close lists what else the money buys and asks fans if they would do it. F1 red with the race-line motif, type and charts only: no car photos, no team logos.",
+  "caption": "McLaren just sold a car nobody has seen race.\n\nThe 2027 MCL41 went for $9,005,000 at RM Sotheby's this week. It has not turned a wheel yet.\n\nWhy buy it now? The buyer picks Lando Norris's or Oscar Piastri's chassis. It races for McLaren first and is handed over at the end of 2029.\n\nThe price also buys a factory visit to meet both drivers and Zak Brown, hospitality at two 2027 Grands Prix including Monaco and access to Le Mans and the Indy 500.\n\nLast year's pre-race sale, the 2026 MCL40, fetched $11.48 million. This one went for about $2.5 million less.\n\nWould you pay $9 million and wait until 2029? Tell us below.\n\nVia GPFans, The Supercar Blog, Yahoo Sports and MotorBiscuit.\n\n#KrayonSports #F1 #McLaren #Formula1 #F1Business",
+  "sources": [
+    "https://www.gpfans.com/en/f1-news/1094097/f1-mclaren-mcl41-sold-9m-2027-season-lando-norris-oscar-piastri/",
+    "https://www.thesupercarblog.com/2027-mclaren-mcl41-f1-car-sells-for-9-million-at-abu-dhabi-auction/",
+    "https://sports.yahoo.com/collectibles/articles/mclaren-sold-2027-formula-1-075615164.html",
+    "https://www.motorbiscuit.com/mclaren-is-selling-its-2027-f1-car-before-it-races-last-years-went-for-11-48-million/"
+  ]
+}
