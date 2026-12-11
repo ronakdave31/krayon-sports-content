@@ -2360,5 +2360,29 @@
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Gukesh or Sindarov confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on posts 109/111 (match decided). Dropped details where sources disagreed (who had White in Game 13: Chess.com White Sindarov vs UzDaily White Gukesh) or single-source (prize money split, 69 moves, rankings, first Uzbek champion). Fixed: slide 2 label crowding its bar (reordered with Sindarov highlighted), orphan lines on slides 4 and 5. Carousel expired by the 2026-12-11 1:40 pm IST run (never sent; reel was live).",
   "reel_published": "2026-12-11T04:14:06Z"
+ },
+ {
+  "slug": "2026-12-11-pm-all-three",
+  "series": 120,
+  "sport": "indian",
+  "headline": "World No. 1. World No. 3. World champion. Lakshya Sen beat all three.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-11T11:20:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1bdfaabaead1aa1b005dec",
+  "reel_published": "2026-12-11T11:34:03Z",
+  "tags": [],
+  "sources": [
+   "https://www.mykhel.com/badminton/lakshya-sen-dismantles-world-champion-alex-lanier-to-storm-into-bwf-world-tour-finals-semi-finals-461469.html",
+   "https://revsportz.in/lakshya-sen-rolls-over-world-champion-alex-lanier-to-storm-into-world-tour-finals-semi-final/",
+   "https://www.newsbytesapp.com/news/sports/badminton-lakshya-sen-defeats-world-champion-alex-lanier/story",
+   "https://www.espn.in/espn/story/_/id/50742881/lakshya-sen-pv-sindhu-bwf-world-tour-finals-indian-sports-live-december-11",
+   "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-4249495",
+   "https://english.varthabharati.in/sports/lakshya-sen-reaches-world-tour-finals-semifinals-after-comeback-win-over-antonsen-sindhu-crashes-out-2297568",
+   "https://www.thehawk.in/news/sports/badminton/world-tour-finals-lakshya-beats-antonsen-in-thriller-moves-closer-to-sf-berth"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no Instagram handle for Lakshya Sen confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Real new development on post 113 (group finished, semi-final place). Waited for the Lanier result (2:55 pm IST) before building. Dropped: semi-final opponent (one source named Antonsen, impossible from the same group), Lanier's ranking, head-to-head, 'only unbeaten player' (single source), 0-4 comeback detail (single source). Fixed: slide 1 grey line split 'No. / 3.', slide 3 score split across lines, orphan words on slides 4 and 5."
  }
 ]
