@@ -1,0 +1,86 @@
+{
+ "slug": "2026-12-11-pm-all-three",
+ "tag": "BADMINTON",
+ "sport": "indian",
+ "series": "120 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "BWF WORLD TOUR FINALS · HANGZHOU",
+   "grey": "World No. 1.\nWorld No. 3.\nWorld champion.",
+   "white": "Lakshya Sen beat all three.",
+   "sub": "He tops Group B and is into the semi-finals.",
+   "facts": [
+    [
+     "3-0",
+     "Group B record"
+    ],
+    [
+     "7-1",
+     "Games won"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Points won in Group B",
+   "rows": [
+    [
+     "Lakshya",
+     "Sen, India",
+     144,
+     "144"
+    ],
+    [
+     "His opponents",
+     "Kunlavut, Antonsen, Lanier",
+     102,
+     "102"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Only Anders Antonsen took a game off him."
+  },
+  {
+   "type": "text",
+   "kicker": "HOW HE DID IT",
+   "title": "Three matches, three stories",
+   "bullets": [
+    "Kunlavut, world No. 1: 21-10, 21-12 in 35 minutes",
+    "Antonsen, world No. 3: 18-21, 21-19, 21-15",
+    "Lanier, world champion: 21-12, 21-13 in 45 minutes"
+   ],
+   "footnote": "After dropping a game to Antonsen, he won the next four."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT MATTERS",
+   "big": "2021",
+   "body": "Lakshya's only other World Tour Finals. He reached the semi-finals then too.",
+   "note": "This time he beat No. 1 and the world champion."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Two wins to go",
+   "bullets": [
+    "Semi-final this weekend",
+    "Final on Sunday",
+    "Unbeaten so far in Hangzhou"
+   ],
+   "question": "Can Lakshya win the World Tour Finals?"
+  }
+ ],
+ "concept": "Three opponents, three ranks, one answer. The hero lists who Lakshya faced as three short grey beats (world No. 1, world No. 3, world champion) and lands the punch in white: he beat all three. The bars slide adds up the whole group, 144 points to 102, so the dominance reads in one glance. Slide 3 gives each match its own line and scoreline, slide 4 uses 2021 to show how this run goes further than his debut, and the close looks ahead to the weekend. Indian-sport orange, shapes and type only: no player photos, no BWF logos.",
+ "caption": "World No. 1. World No. 3. The world champion. Lakshya Sen beat all three.\n\nHe finished Group B at the BWF World Tour Finals in Hangzhou on Friday with a 21-12, 21-13 win over France's reigning world champion Alex Lanier in 45 minutes. He tops the group and is into the semi-finals.\n\nHow he did it: world No. 1 Kunlavut Vitidsarn went 21-10, 21-12 on Wednesday. On Thursday he came from a game down to beat world No. 3 Anders Antonsen 18-21, 21-19, 21-15. Across the three matches he won 144 points to 102 and lost one game.\n\nHe came to Hangzhou with November titles at the Hylo Open and the Kumamoto Masters. He reached the semi-finals on his World Tour Finals debut in 2021. This time he has beaten the No. 1 and the world champion on the way.\n\nCan Lakshya win the title this weekend? Tell us below.\n\nVia ESPN, myKhel, RevSportz, NewsBytes and Deccan Herald.\n\n#KrayonSports #Badminton #LakshyaSen #BWFWorldTourFinals #IndianSports",
+ "sources": [
+  "https://www.mykhel.com/badminton/lakshya-sen-dismantles-world-champion-alex-lanier-to-storm-into-bwf-world-tour-finals-semi-finals-461469.html",
+  "https://revsportz.in/lakshya-sen-rolls-over-world-champion-alex-lanier-to-storm-into-world-tour-finals-semi-final/",
+  "https://www.newsbytesapp.com/news/sports/badminton-lakshya-sen-defeats-world-champion-alex-lanier/story",
+  "https://www.espn.in/espn/story/_/id/50742881/lakshya-sen-pv-sindhu-bwf-world-tour-finals-indian-sports-live-december-11",
+  "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-4249495",
+  "https://english.varthabharati.in/sports/lakshya-sen-reaches-world-tour-finals-semifinals-after-comeback-win-over-antonsen-sindhu-crashes-out-2297568",
+  "https://www.thehawk.in/news/sports/badminton/world-tour-finals-lakshya-beats-antonsen-in-thriller-moves-closer-to-sf-berth"
+ ]
+}
