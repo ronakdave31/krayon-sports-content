@@ -2477,7 +2477,7 @@
   "sport": "football",
   "headline": "He lifted the World Cup as France captain. At 39, Hugo Lloris has retired.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-12T14:30:00Z",
   "published": null,
   "media_id": null,
@@ -2491,5 +2491,26 @@
    "https://www.mykhel.com/more-sports/december-12-sports-bulletin-lakshya-sen-shines-in-china-neeraj-chopra-begins-comeback-vinesh-phog-461505.html"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1d5e669cca016117129e29). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Lloris, LAFC and Tottenham Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Story choice: waited about 2.5 h for Lakshya Sen's World Tour Finals semi-final vs Antonsen (started about 7 pm IST) but no result was published on any page by 8:15 pm IST, so it is left for the 10:40 pm run, together with the India women's Test result. Left out: France captaincy count (single source), Spurs captaincy seasons and Premier League appearance record (single source). Fixed: slide 1 sub orphan (also in reel), slide 3 number split across lines."
+ },
+ {
+  "slug": "2026-12-12-pm-178-in-28",
+  "series": 126,
+  "sport": "cricket",
+  "headline": "India led by 181. SA batted 142 overs. Then: chase 178 in 28 overs.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-12T17:05:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1d80ca6424bceeb22be91c",
+  "reel_published": "2026-12-12T17:13:46Z",
+  "tags": [],
+  "sources": [
+   "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105",
+   "https://www.thehawk.in/news/sports/cricket/one-off-test-india-hold-on-for-draw-in-gqeberha-after-late-collapse-against-south-africa",
+   "https://citizen.co.za/sport/cricket/proteas-women-settle-draw-india-test",
+   "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-4-live-score-updates-scorecard-latest-commentary"
+  ],
+  "note": "Result follow-up to 114/118/122 (new development: Test drawn). Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1d80c476dbfb0a59797463). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: India women and Proteas women Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: single-source details (collapse from 80/2 to 88/6, Harmanpreet and Rana 49-ball stand, SA's first draw-or-better since 2022). SA declared 358/6 in two sources (one body text says 356/6), so the total is not printed. Fixed: slide 1 and reel headline orphans and comet overlapping '178.', slide 3 note cut off, slide 4 bullet orphans, slide 5 bullet corrected (four wickets were left)."
  }
 ]
