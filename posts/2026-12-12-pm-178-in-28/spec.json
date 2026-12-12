@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-12-pm-178-in-28",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "126 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "WOMEN'S TEST · GQEBERHA · RESULT",
+   "grey": "India led by 181. SA batted 142 overs.",
+   "white": "Then: chase 178 in 28 overs.",
+   "sub": "Six wickets down, India held on for a draw.",
+   "facts": [
+    [
+     "103/6",
+     "India at the end"
+    ],
+    [
+     "DRAW",
+     "one-off Test"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY THERE WAS NO WIN",
+   "big": "142",
+   "body": "overs South Africa batted in their second innings. They wiped out a 181-run deficit and declared 177 ahead.",
+   "note": "That left India only 28 overs to chase."
+  },
+  {
+   "type": "bars",
+   "kicker": "THE CHASE",
+   "title": "178 needed. 103 made.",
+   "rows": [
+    [
+     "Target",
+     "in 28 overs",
+     178,
+     "178"
+    ],
+    [
+     "India",
+     "6 down, 27.3 overs",
+     103,
+     "103/6"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "About 6.4 an over needed."
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT TURNED",
+   "title": "From chase to survival",
+   "bullets": [
+    "Mandhana (34) and Bhatia (27) went for it",
+    "Mlaba's 3 for 16 stopped the chase",
+    "Harmanpreet and Sneh Rana saw out the end"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Right call or too risky?",
+   "bullets": [
+    "India chased instead of blocking for the draw",
+    "Six wickets fell before they shut up shop",
+    "Four were left when the overs ran out"
+   ],
+   "question": "Should India have gone for 178 in 28?"
+  }
+ ],
+ "concept": "The story is a result that only makes sense once you see the clock. South Africa batted 142 overs to erase India's 181-run lead, which left India a sprint: 178 in 28 overs. The hero puts the long grind in grey and the short chase in white, so the contrast between 142 overs and 28 does the explaining. Slide 2 isolates 142 as the reason there was no result, slide 3 uses two bars to show how far the chase got (103 of 178), slide 4 shows the turn from chase to survival and the close asks whether India were right to go for it. It closes our run on this Test after the Day 1 (114), Day 2 (118) and Day 3 (122) posts. Cricket blue, type and shapes only: no player photos, no board or ICC logos.",
+ "caption": "178 in 28 overs. India went for it. Then they had to survive.\n\nThe one-off women's Test in Gqeberha ended in a draw. India led by 181 after the first innings, but South Africa batted 142 overs in their second innings and declared 177 ahead.\n\nThat left India 28 overs to chase 178. Smriti Mandhana (34) and Yastika Bhatia (27) pushed the pace. Then Nonkululeko Mlaba took 3 for 16 and the chase turned into a rescue.\n\nHarmanpreet Kaur and Sneh Rana saw out the final overs. India finished on 103/6.\n\nShould India have gone for 178 in 28? Tell us below.\n\nVia Deccan Herald, The Hawk and The Citizen.\n\n#KrayonSports #INDvSA #WomensCricket #TeamIndia #TestCricket",
+ "sources": [
+  "https://www.deccanherald.com/sports/cricket/india-south-africa-settle-for-draw-in-one-off-womens-test-4252105",
+  "https://www.thehawk.in/news/sports/cricket/one-off-test-india-hold-on-for-draw-in-gqeberha-after-late-collapse-against-south-africa",
+  "https://citizen.co.za/sport/cricket/proteas-women-settle-draw-india-test",
+  "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-4-live-score-updates-scorecard-latest-commentary"
+ ]
+}
