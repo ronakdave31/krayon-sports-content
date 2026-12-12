@@ -119,5 +119,22 @@
   ],
   "instagram_url": "https://www.instagram.com/p/DgzC-iTnIj3/",
   "approved": "yes (Ronak, 2026-12-11)"
+ },
+ {
+  "slug": "2026-12-12-film-the-moment",
+  "pillar": "combo",
+  "service": "content creation",
+  "sector": "FMCG",
+  "theme": "light",
+  "headline": "Nobody craves a pack shot.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-12T18:21:07+05:30",
+  "published": null,
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "sources": [],
+  "commit": "35dca1d8defedf6b63dc6834fbf398021537f876"
  }
 ]
