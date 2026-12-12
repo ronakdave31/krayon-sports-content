@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-12-pm-captain-in-goal",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "125 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FOOTBALL · A CAREER ENDS",
+   "grey": "He lifted the World Cup as France captain.",
+   "white": "At 39, Hugo Lloris has retired.",
+   "sub": "A 21-year career ends after three seasons at LAFC.",
+   "facts": [
+    [
+     "145",
+     "France caps, a record"
+    ],
+    [
+     "447",
+     "games for Tottenham"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Games played",
+   "rows": [
+    [
+     "Tottenham",
+     "2012 to 2023",
+     447,
+     "447"
+    ],
+    [
+     "France",
+     "2008 to 2022",
+     145,
+     "145"
+    ],
+    [
+     "LAFC",
+     "three seasons",
+     132,
+     "132"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Plus his early years at Nice and Lyon."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE SHUTOUTS",
+   "big": "196",
+   "body": "Clean sheets for his last two clubs. Tottenham: 149. LAFC: 47.",
+   "note": "47 is an LAFC club record."
+  },
+  {
+   "type": "text",
+   "kicker": "THE BIG NIGHTS",
+   "title": "Four finals to remember",
+   "bullets": [
+    "2018: World Cup winner as captain",
+    "2019: Champions League final with Spurs",
+    "2022: World Cup final, his last France game",
+    "2024: US Open Cup winner with LAFC"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Where does he rank?",
+   "bullets": [
+    "France's most-capped player",
+    "A World Cup as captain",
+    "Four World Cup squads"
+   ],
+   "question": "Best keeper of his generation?"
+  }
+ ],
+ "concept": "A goodbye told in numbers. The hero puts the career high in muted grey (the World Cup he lifted as France captain) and the news in white (at 39, he has retired), with his two defining totals, 145 France caps and 447 Spurs games, in the fact row. The bars slide shows where the games came from, one big number (196 clean sheets at his last two clubs) shows what a keeper's career is really measured in, slide 4 is a timeline of four big nights and the close asks fans to rank him. Football green key, type and shapes only: no player photos, no club crests.",
+ "caption": "He lifted the World Cup as France captain. At 39, Hugo Lloris has retired.\n\nThe goalkeeper announced the end of his 21-year career on Friday after three seasons at LAFC in Major League Soccer.\n\nThe numbers: a record 145 caps for France between 2008 and 2022. 447 games for Tottenham from 2012 to 2023 with 149 clean sheets. 132 games for LAFC with 47 clean sheets, a club record.\n\nThe big nights: the 2018 World Cup as captain, the 2019 Champions League final with Spurs, the 2022 World Cup final in his last France game and the 2024 US Open Cup with LAFC.\n\nWhere does Lloris rank among the keepers of his generation? Tell us below.\n\nVia ESPN, GOAL and Sports Mole.\n\n#KrayonSports #Football #HugoLloris #Spurs #FrenchFootball",
+ "sources": [
+  "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc",
+  "https://www.goal.com/en/news/-world-cup-glory-tottenham-immortality-hugo-lloris-retirement-football-/blt1bdc734eafba75b5",
+  "https://www.sportsmole.co.uk/football/spurs/news/hugo-hangs-up-the-gloves-lloris-retires-aged-39-as-statement-released_611040.html",
+  "https://www.mykhel.com/more-sports/december-12-sports-bulletin-lakshya-sen-shines-in-china-neeraj-chopra-begins-comeback-vinesh-phog-461505.html"
+ ]
+}
