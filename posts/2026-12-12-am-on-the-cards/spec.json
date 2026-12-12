@@ -1,0 +1,69 @@
+{
+ "slug": "2026-12-12-am-on-the-cards",
+ "tag": "BOXING",
+ "sport": "other",
+ "series": "123 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "HEAVYWEIGHT · CARDIFF · 12 ROUNDS",
+   "grey": "Fury promised a knockout.",
+   "white": "Joshua won it on the cards.",
+   "sub": "Majority decision for Anthony Joshua and the vacant WBA 'super' heavyweight title.",
+   "facts": [
+    [
+     "116-112",
+     "on two cards"
+    ],
+    [
+     "114-114",
+     "on the third"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE SCORECARDS",
+   "big": "2 of 3",
+   "body": "judges scored it 116-112 for Joshua. The third, Michael Alexander, had it 114-114. That makes it a majority decision.",
+   "note": "A unanimous decision needs all three judges."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT HAPPENED",
+   "title": "Why Joshua won",
+   "bullets": [
+    "A sharp jab from the early rounds",
+    "Body shots, heaviest in round 10",
+    "Fury held and clinched instead of letting his hands go"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE HISTORY",
+   "big": "3rd",
+   "body": "time Joshua is a world heavyweight champion. His first reign began in 2016, his second in 2019.",
+   "note": "Fury: \"He was just a better man on the night.\""
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Rematch or move on?",
+   "bullets": [
+    "Joshua is champion again at 37",
+    "Fury, 38, said Joshua was the better man",
+    "The crowd booed the clinching"
+   ],
+   "question": "Do you want Fury vs Joshua 2?"
+  }
+ ],
+ "concept": "The story is a promise that didn't land: Fury spent fight week saying Joshua would be knocked out, and instead Joshua beat him on the judges' cards. The hero sets the promise in grey and the result in white so the contrast does the work, with the two scorecard numbers as the fact row. Slide 2 explains what a majority decision is with the 2-of-3 count, slide 3 gives the why in three plain points (jab, body, clinching), slide 4 puts the win in history as Joshua's third world title reign and the close asks about a rematch. Boxing is new for the page's colour keys, so it runs in the neutral grey key with type and shapes only: no photos of the fighters, no broadcast frames, no promoter, belt or Netflix logos.",
+ "caption": "Fury promised a knockout. Joshua won it on the cards.\n\nAnthony Joshua beat Tyson Fury by majority decision after 12 rounds in Cardiff. Two judges scored it 116-112 for Joshua and the third had it 114-114. He takes the vacant WBA 'super' heavyweight title, his third spell as a world heavyweight champion after 2016 and 2019.\n\nWhy it went his way: a sharp jab from the early rounds, heavy body shots (round 10 was his best) and a Fury who held and clinched instead of letting his hands go.\n\n\"He was just a better man on the night,\" Fury said.\n\nShould there be a Fury vs Joshua 2? Tell us below.\n\nVia Ring Magazine, Yahoo Sports and the Pembrokeshire Herald.\n\n#KrayonSports #FuryJoshua #Boxing #Heavyweight #AnthonyJoshua",
+ "sources": [
+  "https://www.ringmagazine.com/news/1MA96vnYNXcU1RNvGgDdtE",
+  "https://sports.yahoo.com/boxing/articles/anthony-joshua-outboxes-outfoxes-tyson-035922455.html",
+  "https://pembrokeshire-herald.com/158293/joshua-beats-fury-cardiff-three-time-world-champion/",
+  "https://www.espn.com/boxing/story/_/id/50742747/tyson-fury-anthony-joshua-weigh-in",
+  "https://www.flashscore.com/news/fury-fires-off-insults-and-refuses-handshake-at-weigh-in-for-fight-with-joshua/EZCazfDt/"
+ ]
+}

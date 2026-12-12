@@ -487,7 +487,7 @@ class Intro:
     def __init__(self, spec):
         sport = spec.get("sport", "other")
         self.col = hex_rgb(R.COLOURS.get(sport, ACCENT))
-        name = SPORT_NAMES.get(sport, spec.get("tag", "SPORT"))
+        name = spec.get("tag") if sport == "other" and spec.get("tag") else SPORT_NAMES.get(sport, spec.get("tag", "SPORT"))
         size = 150
         while R.measure(name, R.BOLD, size, -4) > 900 and size > 80:
             size -= 6
