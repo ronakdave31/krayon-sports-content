@@ -2412,7 +2412,7 @@
   "sport": "cricket",
   "headline": "India led by 181. In 72 overs, India took two wickets.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-11T17:05:00Z",
   "published": null,
   "media_id": null,
@@ -2427,5 +2427,27 @@
    "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-3-live-score-sa-w-vs-ind-w-scorecard-commentary-latest"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no verified Instagram handles for the players or teams in handles.json and none confirmed this run. YouTube package discontinued per Ronak (2026-12-08). Left out: single-source details (previous record stand figure, which differed between sources: 72 vs 76; Marx injury; second new ball timing; SuperSport's 'India's highest Test total' claim). Fixed: slide 4 title orphan ('Why the wickets dried up' to 'Why India stalled') and slide 2 widow by rewording the body. Previous pending 2026-12-11-pm-sold-before-it-races set to expired."
+ },
+ {
+  "slug": "2026-12-12-am-on-the-cards",
+  "series": 123,
+  "sport": "other",
+  "headline": "Fury promised a knockout. Joshua won it on the cards.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-12T04:05:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1cca35bc9ba00e3246f4ef",
+  "reel_published": "2026-12-12T04:14:46Z",
+  "tags": [],
+  "sources": [
+   "https://www.ringmagazine.com/news/1MA96vnYNXcU1RNvGgDdtE",
+   "https://sports.yahoo.com/boxing/articles/anthony-joshua-outboxes-outfoxes-tyson-035922455.html",
+   "https://pembrokeshire-herald.com/158293/joshua-beats-fury-cardiff-three-time-world-champion/",
+   "https://www.espn.com/boxing/story/_/id/50742747/tyson-fury-anthony-joshua-weigh-in",
+   "https://www.flashscore.com/news/fury-fires-off-insults-and-refuses-handshake-at-weigh-in-for-fight-with-joshua/EZCazfDt/"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Joshua and Fury Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: fight-week weights (sources differ 17 vs 18 lb), records (sources differ), attendance (single source), Fury's insults. render_kinetic.py: reel hook now uses the spec tag (BOXING) for sport 'other' instead of generic 'SPORT'. Previous pending 2026-12-11-pm-two-in-72-overs set to expired."
  }
 ]
