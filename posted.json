@@ -2588,5 +2588,31 @@
    "https://www.fcbarcelona.com/en/news/764112/fc-barcelona-are-the-first-sports-club-to-reach-50-million-followers-on-instagram"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1e8c95ee74fb26b3c1b07a). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handle @fcbarcelona verified on fcbarcelona.com (added to handles.json); @realmadrid from handles.json. YouTube package discontinued per Ronak (2026-12-08). Story choice: India v Sri Lanka 1st ODI still in progress at 5:40 pm IST; La Liga picked over a third India-only story. Left out: '52 games without a draw' record (GOAL says record, SI says approaching a points record: sources disagree), goal minutes after 33' (sources differ), Clasico as the only loss (single source), Atletico gap (single source). Fixed: slide 1 grey line split '16 / wins', slide 2 title orphan and sub crowding the bars, slide 4 body orphan, reel comet touching 'draw.' (white line shortened to 'Not one draw.')."
+ },
+ {
+  "slug": "2026-12-13-pm-seven-for-61",
+  "series": 130,
+  "sport": "cricket",
+  "headline": "Rohit 116. Kohli 136. India 340. Sri Lanka won anyway.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-13T17:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1ed3b157640054288e9b5a",
+  "reel_published": "2026-12-13T17:19:45Z",
+  "tags": [
+   "@indiancricketteam",
+   "@officialslc"
+  ],
+  "sources": [
+   "https://www.tribuneindia.com/news/cricket/kohli-rohit-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets-in-first-odi",
+   "https://ianslive.in/1st-odi-mendis-rathnayake-tons-overpower-virat-rohit-hundreds-as-sl-thump-india-ld--20261213221950",
+   "https://www.thedailystar.net/sports/cricket/news/mendis-rathnayake-tons-power-sri-lanka-impressive-win-over-india-odi-opener-4360086",
+   "https://newsable.asianetnews.com/sports/sri-lanka-chase-down-massive-341-target-to-beat-india-in-vizag-odi-articleshow-6n8gimo",
+   "https://www.nationpress.com/sports/sri-lanka-chase-341-to-stun-india",
+   "https://thenewsmill.com/2026/12/sri-lanka-chase-341-with-centuries-from-mendis-and-rathnayake/"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1ed3abee74fb26b3c1e9ee). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @indiancricketteam (bcci.tv footer) and @officialslc (srilankacricket.lk footer) verified and added to handles.json. YouTube package discontinued per Ronak (2026-12-08). Run rates computed from confirmed scores. Left out: Mendis-Rathnayake partnership (sources say 243 and 219), Shanaka winning six (single source), records claims (oldest centurion, Kohli 61 List A tons) to keep focus. Fixed: slide 3 note cut off at right edge, slide 3 title 'faster than India ever batted' (overclaim) reworded, slide 2 and 4 orphans."
  }
 ]
