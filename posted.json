@@ -2523,7 +2523,7 @@
   "created": "2026-12-13T04:25:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b1e1b88bee0e9daaebb6e3e",
   "tags": [
    "@mancity",
    "@chelseafc"
@@ -2534,6 +2534,7 @@
    "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
    "https://www.espn.com/soccer/report/_/gameId/401878742"
   ],
-  "note": "Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @mancity (mancity.com footer) and @chelseafc (chelseafc.com article) verified; Colwill's handle not verified, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: minutes for the Rogers and Palmer goals (sources differ 74/75 and 75/78), City's financial-rules verdict (legal), Palmer offside debate, single-source form stats."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1e1b7f8181bcd746183c8b). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @mancity (mancity.com footer) and @chelseafc (chelseafc.com article) verified; Colwill's handle not verified, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: minutes for the Rogers and Palmer goals (sources differ 74/75 and 75/78), City's financial-rules verdict (legal), Palmer offside debate, single-source form stats.",
+  "reel_published": "2026-12-13T04:14:01Z"
  }
 ]
