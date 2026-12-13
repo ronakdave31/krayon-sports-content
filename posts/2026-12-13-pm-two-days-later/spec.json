@@ -1,0 +1,97 @@
+{
+ "slug": "2026-12-13-pm-two-days-later",
+ "tag": "BADMINTON",
+ "sport": "indian",
+ "series": "128 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "BWF WORLD TOUR FINALS · SEMI-FINAL",
+   "grey": "Thursday: Lakshya Sen beat Anders Antonsen.",
+   "white": "Saturday: Antonsen won 21-11, 21-12.",
+   "sub": "Same opponent, same hall, two days apart.",
+   "facts": [
+    [
+     "60-55",
+     "Points on Thursday"
+    ],
+    [
+     "23-42",
+     "Points on Saturday"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE NUMBERS",
+   "title": "Points won in each match",
+   "rows": [
+    [
+     "Thursday",
+     "Lakshya Sen",
+     60,
+     "60"
+    ],
+    [
+     "Thursday",
+     "Anders Antonsen",
+     55,
+     "55"
+    ],
+    [
+     "Saturday",
+     "Lakshya Sen",
+     23,
+     "23"
+    ],
+    [
+     "Saturday",
+     "Anders Antonsen",
+     42,
+     "42"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Thursday took three games. Saturday took two."
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT TURNED",
+   "title": "What changed on Saturday",
+   "bullets": [
+    "Game 1: Antonsen led all the way, 21-11",
+    "Reports cite several unforced errors by Lakshya",
+    "Game 2: Lakshya led early, then faded"
+   ],
+   "footnote": "On Thursday Lakshya came from a game down: 18-21, 21-19, 21-15."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE BIGGER PICTURE",
+   "big": "3-0",
+   "body": "Lakshya's Group B record: wins over the world No. 1, No. 3 and the world champion.",
+   "note": "His second World Tour Finals semi-final, after 2021."
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Off day or game plan?",
+   "bullets": [
+    "Unbeaten in the group",
+    "Out in straight games in the semi-final",
+    "Antonsen is in the final"
+   ],
+   "question": "Did Antonsen solve Lakshya, or was it just an off day?"
+  }
+ ],
+ "concept": "Two dates, one rival, opposite results. The hero sets Thursday in grey and Saturday in white, so the flip reads before the swipe. The bars slide stacks the points from both matches: 60-55 to Lakshya on Thursday, 23-42 on Saturday, so the size of the swing is visible in one glance. Slide 3 explains what changed (Antonsen ahead from the first rally, reported unforced errors, a lost early lead), slide 4 keeps the week in perspective with his 3-0 group, and the close asks fans whether it was a tactical fix or an off day. Indian-sport orange, shapes and type only: no player photos, no BWF logos.",
+ "caption": "Thursday: Lakshya Sen beat Anders Antonsen. Saturday: Antonsen won 21-11, 21-12.\n\nSame opponent, same hall in Hangzhou, two days apart. In the BWF World Tour Finals group on Thursday, Lakshya came from a game down to win 18-21, 21-19, 21-15 in 1 hour 21 minutes. In Saturday's semi-final Antonsen led from the start of game 1, with Lakshya making several unforced errors according to reports. Lakshya led early in game 2 before Antonsen pulled away.\n\nAdd up the points: 60-55 to Lakshya on Thursday. 23-42 on Saturday.\n\nThe week still counts. He went 3-0 in Group B with wins over world No. 1 Kunlavut Vitidsarn, Antonsen and world champion Alex Lanier. It was his second World Tour Finals semi-final after 2021.\n\nDid Antonsen solve him, or was it just an off day? Tell us below.\n\nVia Deccan Herald, IANS (NationPress), ThePrint and Onmanorama.\n\n#KrayonSports #Badminton #LakshyaSen #BWFWorldTourFinals #IndianSports",
+ "sources": [
+  "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-anders-antonsen-too-strong-for-lakshya-sen-as-indias-title-hopes-end-4252091",
+  "https://www.nationpress.com/sports/antonsen-ends-lakshyas-world-tour-finals-run",
+  "https://menafn.com/1112105559/World-Tour-Finals-Lakshya-Bows-Out-To-Antonsen-In-Semis-India-Sign-Off-With-Nine-Titles-In-2026",
+  "https://www.mykhel.com/more-sports/december-13-sports-bulletin-mitchell-marsh-set-to-miss-ipl-2027-manika-batra-gets-married-barcelo-461593.html",
+  "https://theprint.in/sport/lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-at-world-tour-finals/3123186/",
+  "https://www.onmanorama.com/sports/other-sports/2026/12/10/lakshya-stuns-world-no-3-antonsen-moves-closer-to-world-tour-finals-semis-sindhu-bows-out.html"
+ ]
+}

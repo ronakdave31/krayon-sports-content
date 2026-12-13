@@ -2519,7 +2519,7 @@
   "sport": "football",
   "headline": "Levi Colwill scored Chelsea's first goal at City. He also scored City's last one.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-13T04:25:00Z",
   "published": null,
   "media_id": null,
@@ -2536,5 +2536,26 @@
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1e1b7f8181bcd746183c8b). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @mancity (mancity.com footer) and @chelseafc (chelseafc.com article) verified; Colwill's handle not verified, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: minutes for the Rogers and Palmer goals (sources differ 74/75 and 75/78), City's financial-rules verdict (legal), Palmer offside debate, single-source form stats.",
   "reel_published": "2026-12-13T04:14:01Z"
+ },
+ {
+  "slug": "2026-12-13-pm-two-days-later",
+  "series": 128,
+  "sport": "indian",
+  "headline": "Thursday: Lakshya Sen beat Anders Antonsen. Saturday: Antonsen won 21-11, 21-12.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-13T08:45:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-anders-antonsen-too-strong-for-lakshya-sen-as-indias-title-hopes-end-4252091",
+   "https://www.nationpress.com/sports/antonsen-ends-lakshyas-world-tour-finals-run",
+   "https://menafn.com/1112105559/World-Tour-Finals-Lakshya-Bows-Out-To-Antonsen-In-Semis-India-Sign-Off-With-Nine-Titles-In-2026",
+   "https://www.mykhel.com/more-sports/december-13-sports-bulletin-mitchell-marsh-set-to-miss-ipl-2027-manika-batra-gets-married-barcelo-461593.html",
+   "https://theprint.in/sport/lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-at-world-tour-finals/3123186/",
+   "https://www.onmanorama.com/sports/other-sports/2026/12/10/lakshya-stuns-world-no-3-antonsen-moves-closer-to-world-tour-finals-semis-sindhu-bows-out.html"
+  ]
  }
 ]
