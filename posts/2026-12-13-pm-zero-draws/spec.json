@@ -1,0 +1,93 @@
+{
+ "slug": "2026-12-13-pm-zero-draws",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "129 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FOOTBALL · LA LIGA",
+   "grey": "17 La Liga games.\n16 wins. One loss.",
+   "white": "Not one draw.",
+   "sub": "Barcelona won 6-0 at Malaga without Lamine Yamal and Pedri. Now they are 11 points clear.",
+   "facts": [
+    [
+     "48",
+     "points for Barcelona"
+    ],
+    [
+     "37",
+     "for Real Madrid in 2nd"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "BARCELONA IN LA LIGA",
+   "title": "Win or lose. No draws.",
+   "rows": [
+    [
+     "Wins",
+     "",
+     16,
+     "16"
+    ],
+    [
+     "Draws",
+     "",
+     0,
+     "0"
+    ],
+    [
+     "Losses",
+     "",
+     1,
+     "1"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "17 games · every one had a winner"
+  },
+  {
+   "type": "text",
+   "kicker": "HOW THE SIX WENT IN",
+   "title": "Six goals without Yamal and Pedri",
+   "bullets": [
+    "15' and 33' Fermín López",
+    "Raphinha penalty before half-time",
+    "Gabriel Jesus twice off the bench",
+    "Karim Adeyemi, in for Yamal, made it 6-0"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT KEEPS HAPPENING",
+   "big": "10",
+   "body": "wins in a row in all competitions.\nThe tenth came with two stars out.",
+   "note": "Malaga are bottom and still without a league win."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Madrid can cut it to 8",
+   "bullets": [
+    "Madrid host Osasuna on Sunday",
+    "Barcelona play Real Sociedad next in La Liga"
+   ],
+   "question": "Is the La Liga title race already over?"
+  }
+ ],
+ "concept": "The zero is the story. Barcelona have played 17 La Liga games and drawn none of them, so the visual device is a win-draw-loss bar chart where the middle bar is almost empty: a long gradient bar of 16 wins, a stub of 0 and a short bar of 1. The hero sets it up in two beats, the grey record line and the white twist 'Not one draw', with the 48 v 37 points gap in the fact row. Slide 3 lists the six goals as a timeline, built around the fact they came without Yamal and Pedri. Slide 4 gives the why in one number, 10 straight wins, and the close turns to Real Madrid's game tonight and asks if the race is done. Football green key, type and shapes only: no player photos, no club crests.",
+ "caption": "17 league games. 16 wins. One loss. Zero draws.\n\nBarcelona (@fcbarcelona) won 6-0 at Malaga on Saturday without Lamine Yamal and Pedri. Fermín López scored twice, Raphinha added a penalty, Gabriel Jesus came off the bench to score two and Karim Adeyemi made it six.\n\nThat is 10 wins in a row in all competitions. Barcelona have 48 points. Real Madrid (@realmadrid) are second on 37, 11 behind.\n\nMadrid host Osasuna on Sunday and can cut the gap to 8.\n\nIs the La Liga title race already over? Tell us below.\n\nVia Al Jazeera, GOAL, Sports Illustrated and Sempre Barça.\n\n#KrayonSports #LaLiga #Barcelona #FCBarcelona #RealMadrid",
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead",
+  "https://www.goal.com/en/news/barcelona-without-yamal-win-6-0-at-malaga-tenth-straight-victory-and-record-52-games-without-a-draw/bltf2ac36018e230e7d",
+  "https://si.com/mx/internacional/sin-lamine-yamal-barcelona-aplasta-6-0-al-malaga-y-se-acerca-a-un-record-historico",
+  "https://semprebarca.com/fermin-lopez-and-gabriel-jesus-score-twice-as-barcelona-thrash-malaga-6-0/",
+  "https://www.nationpress.com/sports/barcelona-hit-malaga-for-six-lead-by-11",
+  "https://web.matrixnews.in/news/fjgs2day6u72k/barcelona-beat-malaga-6-0-to-extend-la-liga-lead-to-11-points",
+  "https://particle.news/story/barcelona-extends-lead-to-11-points-as-real-madrid-prepares-for-bernabu-test",
+  "https://www.mykhel.com/more-sports/december-13-sports-bulletin-mitchell-marsh-set-to-miss-ipl-2027-manika-batra-gets-married-barcelo-461593.html",
+  "https://www.fcbarcelona.com/en/news/764112/fc-barcelona-are-the-first-sports-club-to-reach-50-million-followers-on-instagram"
+ ]
+}
