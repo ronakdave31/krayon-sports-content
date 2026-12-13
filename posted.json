@@ -2559,5 +2559,34 @@
   ],
   "reel_published": "2026-12-13T08:14:37Z",
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1e53e32fc1563b904a5dc4). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Lakshya Sen and Antonsen Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Story choice: India v Sri Lanka 1st ODI (Visakhapatnam) was only starting, no result yet. Points totals computed from game scores confirmed in 2+ sources. Left out: SF duration 47 min (single source), head-to-head record (sources disagree), early game-2 score (sources differ 4-1 vs 6-3), final opponent/result (not yet played or published). Fixed: 'One bad day or a fix?' title changed (could read as match-fixing), slide 2 title wrap, slide 3 / reel bullet orphans."
+ },
+ {
+  "slug": "2026-12-13-pm-zero-draws",
+  "series": 129,
+  "sport": "football",
+  "headline": "17 La Liga games. 16 wins. One loss. Not one draw.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-13T12:00:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b1e8c9dcc218f1d97a227ad",
+  "reel_published": "2026-12-13T12:16:29Z",
+  "tags": [
+   "@fcbarcelona",
+   "@realmadrid"
+  ],
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead",
+   "https://www.goal.com/en/news/barcelona-without-yamal-win-6-0-at-malaga-tenth-straight-victory-and-record-52-games-without-a-draw/bltf2ac36018e230e7d",
+   "https://si.com/mx/internacional/sin-lamine-yamal-barcelona-aplasta-6-0-al-malaga-y-se-acerca-a-un-record-historico",
+   "https://semprebarca.com/fermin-lopez-and-gabriel-jesus-score-twice-as-barcelona-thrash-malaga-6-0/",
+   "https://www.nationpress.com/sports/barcelona-hit-malaga-for-six-lead-by-11",
+   "https://web.matrixnews.in/news/fjgs2day6u72k/barcelona-beat-malaga-6-0-to-extend-la-liga-lead-to-11-points",
+   "https://particle.news/story/barcelona-extends-lead-to-11-points-as-real-madrid-prepares-for-bernabu-test",
+   "https://www.mykhel.com/more-sports/december-13-sports-bulletin-mitchell-marsh-set-to-miss-ipl-2027-manika-batra-gets-married-barcelo-461593.html",
+   "https://www.fcbarcelona.com/en/news/764112/fc-barcelona-are-the-first-sports-club-to-reach-50-million-followers-on-instagram"
+  ],
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1e8c95ee74fb26b3c1b07a). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handle @fcbarcelona verified on fcbarcelona.com (added to handles.json); @realmadrid from handles.json. YouTube package discontinued per Ronak (2026-12-08). Story choice: India v Sri Lanka 1st ODI still in progress at 5:40 pm IST; La Liga picked over a third India-only story. Left out: '52 games without a draw' record (GOAL says record, SI says approaching a points record: sources disagree), goal minutes after 33' (sources differ), Clasico as the only loss (single source), Atletico gap (single source). Fixed: slide 1 grey line split '16 / wins', slide 2 title orphan and sub crowding the bars, slide 4 body orphan, reel comet touching 'draw.' (white line shortened to 'Not one draw.')."
  }
 ]
