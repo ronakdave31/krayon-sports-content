@@ -2498,7 +2498,7 @@
   "sport": "cricket",
   "headline": "India led by 181. SA batted 142 overs. Then: chase 178 in 28 overs.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-12T17:05:00Z",
   "published": null,
   "media_id": null,
@@ -2512,5 +2512,28 @@
    "https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-4-live-score-updates-scorecard-latest-commentary"
   ],
   "note": "Result follow-up to 114/118/122 (new development: Test drawn). Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1d80c476dbfb0a59797463). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: India women and Proteas women Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: single-source details (collapse from 80/2 to 88/6, Harmanpreet and Rana 49-ball stand, SA's first draw-or-better since 2022). SA declared 358/6 in two sources (one body text says 356/6), so the total is not printed. Fixed: slide 1 and reel headline orphans and comet overlapping '178.', slide 3 note cut off, slide 4 bullet orphans, slide 5 bullet corrected (four wickets were left)."
+ },
+ {
+  "slug": "2026-12-13-am-both-ends",
+  "series": 127,
+  "sport": "football",
+  "headline": "Levi Colwill scored Chelsea's first goal at City. He also scored City's last one.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-13T04:25:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [
+   "@mancity",
+   "@chelseafc"
+  ],
+  "sources": [
+   "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+   "https://www.thejournal.ie/man-city-chelsea-match-report-3-2-7256851-Dec2026/",
+   "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+   "https://www.espn.com/soccer/report/_/gameId/401878742"
+  ],
+  "note": "Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @mancity (mancity.com footer) and @chelseafc (chelseafc.com article) verified; Colwill's handle not verified, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: minutes for the Rogers and Palmer goals (sources differ 74/75 and 75/78), City's financial-rules verdict (legal), Palmer offside debate, single-source form stats."
  }
 ]

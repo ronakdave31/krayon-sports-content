@@ -1,0 +1,65 @@
+{
+ "slug": "2026-12-13-am-both-ends",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "127 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FOOTBALL · PREMIER LEAGUE",
+   "grey": "Levi Colwill scored Chelsea's first goal at City.",
+   "white": "He also scored City's last one.",
+   "sub": "Man City 3-3 Chelsea. Six goals, two of them off one defender.",
+   "facts": [
+    [
+     "20'",
+     "Colwill scores for Chelsea"
+    ],
+    [
+     "84'",
+     "his own goal levels it"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT SWUNG",
+   "title": "Chelsea led twice. City led once.",
+   "bullets": [
+    "20' Colwill: 0-1",
+    "52' Haaland: 1-1",
+    "62' Ndiaye, first City goal: 2-1",
+    "Rogers header from a corner: 2-2",
+    "Palmer, after a VAR check: 2-3",
+    "84' Colwill own goal: 3-3"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY CHELSEA SCORED",
+   "big": "2 of 3",
+   "body": "Chelsea goals came from set pieces: a free-kick routine and a corner. Pedro Neto delivered both.",
+   "note": "City had to come from behind twice to save a point."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Arsenal still lead City by 3",
+   "bullets": [
+    "City stay second",
+    "Arsenal have a game in hand",
+    "They play Bournemouth on Sunday"
+   ],
+   "question": "Point gained or two dropped for City?"
+  }
+ ],
+ "concept": "One player, both ends. The hero puts Colwill's opener for Chelsea in muted grey and the twist, that he also scored City's equaliser, in white, with the two minutes (20' and 84') in the fact row as the bookends of the match. Slide 2 is the scoreline as a ladder, six steps from 0-1 to 3-3, so you feel the swings. Slide 3 is the why in one number: 2 of Chelsea's 3 goals came from set pieces, both delivered by Pedro Neto. The close puts the title race in context and asks fans to judge the point. Football green key, type and shapes only: no player photos, no club crests.",
+ "caption": "He scored for Chelsea. Then he scored for Man City.\n\nLevi Colwill opened the scoring at the Etihad on Saturday. With six minutes left, a Josko Gvardiol cross went in off his head to make it Man City (@mancity) 3-3 Chelsea (@chelseafc).\n\nHow it swung: Colwill 0-1. Haaland 1-1. Iliman Ndiaye's first City goal 2-1. A Morgan Rogers header 2-2. Cole Palmer 2-3. Colwill own goal 3-3.\n\nThe why: two of Chelsea's three goals came from set pieces, a free-kick routine and a corner, both delivered by Pedro Neto.\n\nCity stay second, three points behind Arsenal, who have a game in hand.\n\nPoint gained or two points dropped for City? Tell us below.\n\nVia Sky Sports, The Journal and Man City.\n\n#KrayonSports #PremierLeague #MCICHE #ManCity #Chelsea",
+ "sources": [
+  "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+  "https://www.thejournal.ie/man-city-chelsea-match-report-3-2-7256851-Dec2026/",
+  "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+  "https://www.espn.com/soccer/report/_/gameId/401878742",
+  "https://www.chelseafc.com/en/news/article/chelsea-launch-academy-instagram"
+ ]
+}

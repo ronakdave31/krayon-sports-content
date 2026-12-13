@@ -18,5 +18,15 @@
   "handle": "f1",
   "source": "https://www.formula1.com/en/latest",
   "verified": "2026-12-10"
+ },
+ "Manchester City": {
+  "handle": "mancity",
+  "source": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-match-report-12-december-2026-63932691",
+  "verified": "2026-12-13"
+ },
+ "Chelsea FC": {
+  "handle": "chelseafc",
+  "source": "https://www.chelseafc.com/en/news/article/chelsea-launch-academy-instagram",
+  "verified": "2026-12-13"
  }
 }
