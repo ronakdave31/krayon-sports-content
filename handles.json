@@ -33,5 +33,15 @@
   "handle": "fcbarcelona",
   "source": "https://www.fcbarcelona.com/en/news/764112/fc-barcelona-are-the-first-sports-club-to-reach-50-million-followers-on-instagram",
   "verified": "2026-12-13"
+ },
+ "India men's cricket team (BCCI)": {
+  "handle": "indiancricketteam",
+  "source": "https://www.bcci.tv/news",
+  "verified": "2026-12-13"
+ },
+ "Sri Lanka Cricket": {
+  "handle": "officialslc",
+  "source": "https://srilankacricket.lk/about-slc/",
+  "verified": "2026-12-13"
  }
 }

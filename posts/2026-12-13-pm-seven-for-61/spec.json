@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-13-pm-seven-for-61",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "130 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CRICKET · 1ST ODI, VIZAG",
+   "grey": "Rohit 116. Kohli 136.\nIndia 340.",
+   "white": "Sri Lanka won anyway.",
+   "sub": "Sri Lanka chased 341 with 47 balls to spare and lead the three-match series 1-0.",
+   "facts": [
+    [
+     "340",
+     "India, all out"
+    ],
+    [
+     "345/4",
+     "Sri Lanka in 42.1 overs"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHERE INDIA LOST IT",
+   "big": "61",
+   "body": "runs in the last 9.5 overs.\nIndia were 279/3 after 40 overs.\nThen seven wickets fell.",
+   "note": "Asitha Fernando finished with 4-72."
+  },
+  {
+   "type": "bars",
+   "kicker": "RUNS PER OVER",
+   "title": "Sri Lanka's chase outpaced India's innings",
+   "rows": [
+    [
+     "Sri Lanka",
+     "whole chase, 42.1 overs",
+     8.18,
+     "8.18"
+    ],
+    [
+     "India",
+     "overs 1 to 40",
+     6.98,
+     "6.98"
+    ],
+    [
+     "India",
+     "last 9.5 overs",
+     6.2,
+     "6.20"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "From the scores: 345 in 42.1, 279 in 40, 61 in 9.5"
+  },
+  {
+   "type": "text",
+   "kicker": "THE CHASE",
+   "title": "Two hundreds back",
+   "bullets": [
+    "Kusal Mendis: 123 off 95 balls",
+    "Pavan Rathnayake: 119 off 87 balls",
+    "Sri Lanka lead the series 1-0"
+   ],
+   "question": "What cost India more: the last 10 overs or the bowling?"
+  }
+ ],
+ "concept": "Two halves of one scoreboard. The hero sets up the shock in two beats: the grey line stacks India's big numbers (Rohit 116, Kohli 136, 340) and the white line knocks them over, with 340 v 345/4 in the fact row. Slide 2 is the hinge of the match in one number, 61: what India added from 279/3 after 40 overs while losing seven wickets. Slide 3 is the why chart, a runs-per-over bar race where Sri Lanka's whole chase (8.18) beats India's first 40 overs (6.98) and the death overs (6.20) sit last. Slide 4 credits the two Sri Lankan hundreds and asks fans what really lost it. Cricket blue key, type and shapes only: no player photos, no board logos.",
+ "caption": "Rohit 116. Kohli 136. India 340. Sri Lanka won anyway.\n\nIndia (@indiancricketteam) were 279/3 after 40 overs in Vizag. They added just 61 more and lost seven wickets. Asitha Fernando took 4-72.\n\nThen Sri Lanka (@officialslc) chased 341 at 8.18 runs an over. Kusal Mendis made 123 off 95 balls and Pavan Rathnayake 119 off 87. They got there with 47 balls to spare and lead the three-match series 1-0.\n\nWhat cost India more: the last 10 overs or the bowling? Tell us below.\n\nVia The Tribune, IANS, The Daily Star and Asianet Newsable.\n\n#KrayonSports #INDvSL #TeamIndia #ViratKohli #RohitSharma",
+ "sources": [
+  "https://www.tribuneindia.com/news/cricket/kohli-rohit-tons-go-in-vain-as-sri-lanka-thrash-india-by-six-wickets-in-first-odi",
+  "https://ianslive.in/1st-odi-mendis-rathnayake-tons-overpower-virat-rohit-hundreds-as-sl-thump-india-ld--20261213221950",
+  "https://www.thedailystar.net/sports/cricket/news/mendis-rathnayake-tons-power-sri-lanka-impressive-win-over-india-odi-opener-4360086",
+  "https://newsable.asianetnews.com/sports/sri-lanka-chase-down-massive-341-target-to-beat-india-in-vizag-odi-articleshow-6n8gimo",
+  "https://www.nationpress.com/sports/sri-lanka-chase-341-to-stun-india",
+  "https://thenewsmill.com/2026/12/sri-lanka-chase-341-with-centuries-from-mendis-and-rathnayake/"
+ ]
+}
