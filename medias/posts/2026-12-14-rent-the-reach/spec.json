@@ -1,0 +1,103 @@
+{
+ "slug": "2026-12-14-rent-the-reach",
+ "pillar": "service",
+ "service": "digital strategy consulting",
+ "sector": "lifestyle & retail",
+ "theme": "light",
+ "topic": "Meta outage, 14 Dec 2026 (Ronak's request)",
+ "slides": [
+  {
+   "eyebrow": "THIS MORNING",
+   "line1": "Instagram went quiet.",
+   "line2": "Did your sales?",
+   "accent": "coral",
+   "art": "phone",
+   "body": "From around 9:45 am IST, Instagram, WhatsApp and Facebook went patchy across India.",
+   "visual": {
+    "type": "stat",
+    "big": "10,000+",
+    "label": "WhatsApp problem reports in India (Downdetector)"
+   }
+  },
+  {
+   "eyebrow": "CLIENT SAYS",
+   "line1": "Insta hi toh",
+   "line2": "humari dukaan hai.",
+   "accent": "blue",
+   "art": "cart",
+   "body": "A message many retail founders could have sent today.",
+   "visual": {
+    "type": "chat",
+    "items": [
+     [
+      "Saare orders DM pe aate hai.",
+      "9:50 AM"
+     ],
+     [
+      "Aaj DMs load hi nahi ho rahe.",
+      "10:05 AM"
+     ],
+     [
+      "Customers ko batayein kaise?",
+      "10:20 AM"
+     ]
+    ]
+   }
+  },
+  {
+   "eyebrow": "FIRST PRINCIPLE",
+   "line1": "Rent the reach.",
+   "line2": "Own the relationship.",
+   "accent": "violet",
+   "art": "house",
+   "theme": "dark",
+   "body": "Social is where people find you. It shouldn't be the only way they can reach you.",
+   "visual": {
+    "type": "compare",
+    "items": [
+     [
+      "Rented",
+      "Followers, DMs and the algorithm's mood."
+     ],
+     [
+      "Owned",
+      "Your website, your list, your phone number."
+     ]
+    ]
+   }
+  },
+  {
+   "eyebrow": "THE FIX",
+   "line1": "Build your",
+   "line2": "plan B today.",
+   "accent": "coral",
+   "art": "laptop",
+   "body": "Owned channels that no outage can switch off.",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "A website that takes orders",
+     "A list you can message",
+     "Your number on Google Maps"
+    ]
+   }
+  },
+  {
+   "eyebrow": "YOUR TURN",
+   "line1": "If Instagram vanished,",
+   "line2": "who could still find you?",
+   "accent": "blue",
+   "art": "megaphone",
+   "body": "Krayon Medias builds digital strategies where social brings customers in and owned channels keep them."
+  }
+ ],
+ "concept": "A service spotlight for digital strategy consulting, built on today's news. This morning Instagram, WhatsApp and Facebook went patchy across India, and for many retail brands the DM inbox is the shop counter. The cover asks the question every founder felt: 'Instagram went quiet. Did your sales?' with the Downdetector count as a big number. Slide 2 is the retail founder's POV in light Hinglish ('Insta hi toh humari dukaan hai.') as a chat that goes from 'all orders come on DM' to 'how do we tell customers we're open?'. Slide 3, on a dark panel, is the first principle: Rent the reach. Own the relationship. Slide 4 gives the fix as four owned channels to build before the next outage, and the last slide asks the founder who could still find them if Instagram vanished. No Meta logos or screenshots: the brand names appear only as plain text because they are the news.",
+ "caption": "This morning, Instagram went quiet. Did your sales go quiet too? 📵\n\nFrom around 9:45 am IST, Instagram, WhatsApp and Facebook went patchy for users across India. Downdetector logged 10,000+ WhatsApp problem reports in India alone (via Business Standard and Inc42).\n\nFor a lot of retail brands, the DM inbox is the shop counter. When it stops loading, so does the shop.\n\nRent the reach. Own the relationship. Use social to get found, then give customers a way to reach you that no app outage can switch off: a website that takes orders, a list you can message, your number on Maps.\n\nIf Instagram vanished tomorrow, how would your customers find you? 👇\n\nKrayon Medias builds digital strategies that don't hang on one app. Link in bio, or DM us. hello@krayonmedias.com\n\n#KrayonMedias #DigitalStrategy #RetailMarketing #SmallBusinessIndia #MetaOutage",
+ "linkedin": "This morning, a lot of Indian businesses found out how much of their shop runs on someone else's servers.\n\nFrom around 9:45 am IST, Instagram, WhatsApp and Facebook went patchy across India. Downdetector logged 10,000+ WhatsApp problem reports in India alone (via Business Standard and Inc42).\n\nFor many retail brands, DMs are the order book and WhatsApp is the customer service desk. When those stall, so does revenue.\n\nThe lesson isn't to leave social. It's to stop treating it as the only door.\nRent the reach: use the platforms to be found.\nOwn the relationship: a website that takes orders, an email or SMS list, a number customers can find on Maps.\n\nIf every Meta app went dark for a day, which channel would still bring you orders?\n\nThat's the question we start with in digital strategy at Krayon Medias: https://krayonmedias.com/digital-strategy or hello@krayonmedias.com\n\n#DigitalStrategy #Retail #KrayonMedias",
+ "sources": [
+  "https://www.business-standard.com/amp/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html",
+  "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
+  "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+  "https://news.sulat.com/2026/12/14/meta-apps-outage/"
+ ]
+}
