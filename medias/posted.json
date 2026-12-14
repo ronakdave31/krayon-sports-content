@@ -147,16 +147,17 @@
   "theme": "dark",
   "headline": "Your feed is the new lobby.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-13T13:51:05+00:00",
-  "published": null,
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "published": "2026-12-14T03:45:53Z",
+  "buffer_post_id": "6b1f6647bee0e9daae1d82fb",
+  "buffer_reel_id": "6b1f66525764005428b9606d",
+  "buffer_linkedin_id": "6b1f665d5f81751efe47b8b0",
   "commit": "22d18490cf437d2be35ddc85701b9b93fffadb58",
   "sources": [
    "https://krayonmedias.com/social-media",
    "https://krayonmedias.com/industries"
-  ]
+  ],
+  "published_note": "Approved by Ronak after the 8:30 pm IST 13 Dec peak, so published right away on 14 Dec 9:15 am IST"
  }
 ]
