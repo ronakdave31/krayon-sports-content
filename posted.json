@@ -2595,7 +2595,7 @@
   "sport": "cricket",
   "headline": "Rohit 116. Kohli 136. India 340. Sri Lanka won anyway.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-13T17:10:00Z",
   "published": null,
   "media_id": null,
@@ -2614,5 +2614,27 @@
    "https://thenewsmill.com/2026/12/sri-lanka-chase-341-with-centuries-from-mendis-and-rathnayake/"
   ],
   "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1ed3abee74fb26b3c1e9ee). Carousel HELD (pending): recent Buffer carousels were flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handles @indiancricketteam (bcci.tv footer) and @officialslc (srilankacricket.lk footer) verified and added to handles.json. YouTube package discontinued per Ronak (2026-12-08). Run rates computed from confirmed scores. Left out: Mendis-Rathnayake partnership (sources say 243 and 219), Shanaka winning six (single source), records claims (oldest centurion, Kohli 61 List A tons) to keep focus. Fixed: slide 3 note cut off at right edge, slide 3 title 'faster than India ever batted' (overclaim) reworded, slide 2 and 4 orphans."
+ },
+ {
+  "slug": "2026-12-14-am-eleven-weeks",
+  "series": 131,
+  "sport": "business",
+  "headline": "IPL: 11 weeks. PSL: 5 weeks. Mitchell Marsh chose the PSL.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T04:15:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "reel_buffer_post_errored": "6b1f6e695f81751efe49e944",
+  "tags": [],
+  "sources": [
+   "https://www.etvbharat.com/en/sports/mitchell-marsh-retires-from-indian-premier-league-prefers-psl-over-ipl-enn26121302331",
+   "https://khelnow.com/cricket/mitchell-marsh-retires-ipl-join-psl-202612",
+   "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-announces-retirement-from-the-ipl-after-10-seasons-cites-packed-schedule-as-major-reason-2026-12-13-1061729",
+   "https://newsable.asianetnews.com/sports/mitchell-marsh-exits-ipl-2027-to-join-psl-over-family-commitments-articleshow-9fc72bg",
+   "https://www.nationalheraldindia.com/sports/ipl-2027-auction-lsg-biggest-purse-ben-stokes-registers"
+  ],
+  "note": "Reel NOT confirmed live: Buffer shareNow post 6b1f6e695f81751efe49e944 returned status error ('issue with this social network, retry later'), sentAt null; still error after 60 s. Not retried, because an earlier errored Buffer post appeared on Instagram anyway, so a retry could double-post. Video uploaded as Buffer asset 6b1f6e6127e599f27e6875e1 (reusable), thumbnailOffset 8800. Carousel HELD: recent Buffer carousels flagged by Instagram as 'potential spam'. No tags: LSG and Marsh Instagram handles not confirmed on an official page (LSG site blocked). YouTube package discontinued per Ronak (2026-12-08). Left out: Marsh's PSL team/fee (not reported), IPL career totals (single source), whether his Rs 3.4 cr returns to LSG's purse (unclear). Fixed: slide 1 over the content limit and repeated 11/5 fact row (replaced with 10 seasons / Rs 3.4 cr), slide 2 note cut off at right edge, slide 4 title and question orphans, reel ticker showed '?' for line breaks (render_kinetic.py fixed)."
  }
 ]
