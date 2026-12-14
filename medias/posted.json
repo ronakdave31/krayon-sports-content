@@ -159,5 +159,29 @@
    "https://krayonmedias.com/industries"
   ],
   "published_note": "Approved by Ronak after the 8:30 pm IST 13 Dec peak, so published right away on 14 Dec 9:15 am IST"
+ },
+ {
+  "slug": "2026-12-14-rent-the-reach",
+  "pillar": "service",
+  "service": "digital strategy consulting",
+  "sector": "lifestyle & retail",
+  "theme": "light",
+  "headline": "Instagram went quiet. Did your sales?",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T12:30:00+05:30",
+  "published": null,
+  "asset_sha": "00348f7fe8a790ff453b3599c0520d038d43e383",
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "topic": "Meta outage, 14 Dec 2026 (Ronak's request)",
+  "reel_audio": "agency_music.py bed",
+  "sources": [
+   "https://www.business-standard.com/amp/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html",
+   "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
+   "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+   "https://news.sulat.com/2026/12/14/meta-apps-outage/"
+  ]
  }
 ]
