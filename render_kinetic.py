@@ -542,7 +542,7 @@ def make_ticker(spec):
     for s in spec["slides"]:
         for k in ("white", "title"):
             if s.get(k):
-                heads.append(s[k])
+                heads.append(" ".join(str(s[k]).split()))
                 break
     txt = "   •   ".join(heads) + "   •   "
     img, by, w = text_sprite(txt, R.BOLD, 30, "#f2f0ea", 1)

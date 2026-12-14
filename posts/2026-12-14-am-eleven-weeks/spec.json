@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-14-am-eleven-weeks",
+ "tag": "IPL",
+ "sport": "business",
+ "series": "131 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SPORTS BUSINESS · IPL 2027",
+   "grey": "IPL: 11 weeks.\nPSL: 5 weeks.",
+   "white": "Mitchell Marsh\nchose the PSL.",
+   "sub": "LSG's opener has quit the IPL after 10 seasons, three days before the IPL 2027 auction.",
+   "facts": [
+    [
+     "10",
+     "IPL seasons"
+    ],
+    [
+     "Rs 3.4 cr",
+     "LSG retained him at"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHY HE LEFT",
+   "title": "How long each league runs, in weeks",
+   "rows": [
+    [
+     "IPL",
+     "the league he left",
+     11,
+     "11"
+    ],
+    [
+     "PSL",
+     "the league he joins",
+     5,
+     "5"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Marsh: 11 weeks \"has become too much\""
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT LSG LOSE",
+   "big": "1,190",
+   "body": "runs in two seasons for LSG.\n627 in 2025. 563 in 2026.",
+   "note": "LSG bought him for Rs 3.4 crore before IPL 2025."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "Back to the auction",
+   "bullets": [
+    "IPL 2027 auction: Goa, 16 December",
+    "LSG have the biggest purse: Rs 47.45 crore",
+    "Marco Jansen opted out before Marsh"
+   ],
+   "question": "Is the IPL too long for overseas stars?"
+  }
+ ],
+ "concept": "Two calendars side by side. The hero puts the whole decision in two numbers, 11 weeks against 5, and lets the white line deliver the verdict: Mitchell Marsh chose the PSL. Slide 2 turns his reason into a two-bar chart of how long each league runs so the gap is something you see, not just read. Slide 3 shows what that choice costs Lucknow in one number, 1,190 runs over two seasons. Slide 4 moves to what comes next: the Goa auction on 16 December, LSG's league-high purse and the pattern Marco Jansen started. Sports business gold key, type and shapes only: no player photos, no team or league logos.",
+ "caption": "IPL: 11 weeks. PSL: 5 weeks. Mitchell Marsh chose the PSL.\n\nThe Lucknow Super Giants opener has retired from the IPL after 10 seasons. His reason: \"The 11 weeks of the IPL has become too much for me to commit to at this stage of my career.\" He wants more time at home with his wife and young daughters and will play the five-week PSL instead.\n\nLSG lose an opener who made 627 runs in 2025 and 563 in 2026. They had retained him at Rs 3.4 crore. The IPL 2027 auction is in Goa on 16 December and LSG go in with the biggest purse, Rs 47.45 crore. Marco Jansen opted out before him.\n\nIs the IPL too long for overseas stars? Tell us below.\n\nVia ETV Bharat, Khel Now, India TV, Asianet Newsable and National Herald.\n\n#KrayonSports #IPL2027 #IPLAuction #MitchellMarsh #LSG",
+ "sources": [
+  "https://www.etvbharat.com/en/sports/mitchell-marsh-retires-from-indian-premier-league-prefers-psl-over-ipl-enn26121302331",
+  "https://khelnow.com/cricket/mitchell-marsh-retires-ipl-join-psl-202612",
+  "https://www.indiatvnews.com/sports/cricket/mitchell-marsh-announces-retirement-from-the-ipl-after-10-seasons-cites-packed-schedule-as-major-reason-2026-12-13-1061729",
+  "https://newsable.asianetnews.com/sports/mitchell-marsh-exits-ipl-2027-to-join-psl-over-family-commitments-articleshow-9fc72bg",
+  "https://www.nationalheraldindia.com/sports/ipl-2027-auction-lsg-biggest-purse-ben-stokes-registers"
+ ]
+}
