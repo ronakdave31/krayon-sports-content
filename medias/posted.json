@@ -168,13 +168,13 @@
   "theme": "light",
   "headline": "Instagram went quiet. Did your sales?",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-14T12:30:00+05:30",
-  "published": null,
+  "published": "2026-12-14T12:14:15+05:30",
   "asset_sha": "5bebc654a308db24e9d0ee0bb57f52028108e137",
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_post_id": "6b1f901ecc218f1d97f03c2d",
+  "buffer_reel_id": "6b1f90295764005428c41a31",
+  "buffer_linkedin_id": "6b1f9034bee0e9daae28888f",
   "topic": "Meta outage, 14 Dec 2026 (Ronak's request)",
   "reel_audio": "agency_music.py bed",
   "sources": [
@@ -182,6 +182,12 @@
    "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
    "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
    "https://news.sulat.com/2026/12/14/meta-apps-outage/"
-  ]
+  ],
+  "links": {
+   "instagram_post": "https://www.instagram.com/p/Dg61pX3ltvm/",
+   "instagram_reel": "https://www.instagram.com/reel/Dg61owDgEz7/",
+   "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538131769917595648"
+  },
+  "published_note": "Ronak said 'post now' at about 12:13 pm IST, so published before the 7 pm peak while the outage was news"
  }
 ]
