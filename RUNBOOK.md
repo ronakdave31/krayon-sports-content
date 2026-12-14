@@ -152,9 +152,9 @@ Include the reel in the preview (send reel.mp4 and reel-cover.jpg too) and ask:
 Publishing the reel (same caption as the post): Buffer `create_post`, channelId `6b15780f5ead0a865d33062a`,
 `schedulingType: "automatic"`, `mode: "shareNow"`, `text`: <caption>,
 `assets: [{"video": {"url": <commit-SHA raw URL of reel.mp4>, "metadata": {"thumbnailOffset": <number in reel-cover-offset.txt>}}}]`,
-`metadata: {"instagram": {"type": "reel", "shouldShareToFeed": false}}`
-(Ronak decided on 2026-11-16 that reels go to the Reels tab only: shouldShareToFeed false, so each story shows once
-on the profile grid. If only the reel is approved, still use false.)
+`metadata: {"instagram": {"type": "reel", "shouldShareToFeed": true}}`
+(Ronak decided on 2026-12-14 that every reel is also shared to the feed, so its cover shows as a thumbnail on the
+profile grid. This replaces the 2026-11-16 rule of Reels tab only. Use true for every reel, including reel-only approvals.)
 If the raw.githubusercontent.com video link is rejected, retry once with the jsDelivr link
 `https://cdn.jsdelivr.net/gh/ronakdave31/krayon-sports-content@<commit-sha>/posts/<slug>/reel.mp4`.
 Log the Buffer post id in posted.json as `reel_media_id`.
