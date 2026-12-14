@@ -12,11 +12,24 @@
    "line2": "Did your sales?",
    "accent": "coral",
    "art": "phone",
-   "body": "From around 9:45 am IST, Instagram, WhatsApp and Facebook went patchy across India.",
+   "body": "From around 9:45 am IST, Downdetector logged 10,000+ WhatsApp problem reports in India.",
    "visual": {
-    "type": "stat",
-    "big": "10,000+",
-    "label": "WhatsApp problem reports in India (Downdetector)"
+    "type": "apps",
+    "items": [
+     [
+      "camera",
+      "Instagram"
+     ],
+     [
+      "chat",
+      "WhatsApp"
+     ],
+     [
+      "friends",
+      "Facebook"
+     ]
+    ],
+    "status": "NOT LOADING"
    }
   },
   {

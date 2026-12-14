@@ -24,6 +24,9 @@ Visual types:
   {"type":"swatches","items":[["#2E5BFF","Main 60%"],["#F2F0EA","Second 30%"],["#FF5436","Accent 10%"]]}
   {"type":"receipt","title":"CLIENT REQUIREMENTS","rows":[["Logo","₹2,00,000"],...],"total":["TOTAL","₹5,000"]}
   {"type":"steps","items":["Open the tool","Pick a size","Download"]}
+  {"type":"apps","items":[["camera","Instagram"],["chat","WhatsApp"],["friends","Facebook"]],"status":"NOT LOADING"}
+      generic app tiles drawn in code (never a real logo), greyed out with a spinner + red alert badge.
+      glyphs: camera | chat | friends | cart | mail | play | globe
 """
 import json, os, re, subprocess, sys, io
 from PIL import Image
@@ -135,6 +138,13 @@ def _visual(parts, v, c, acc, y):
         for ln in R.wrap(v.get("label", ""), BOLD, 36, 820):
             y += 44; parts.append(T(ln, BOLD, 36, X0, y, c["fg"]))
         return y + 20
+    if t == "apps":
+        items = v["items"][:3]; n = len(items); size = 220
+        gap = (XR - X0 - n * size) / max(1, n - 1) if n > 1 else 0
+        y -= 30
+        for k, (g, lab) in enumerate(items):
+            parts.append(app_tile(k, g, lab, v.get("status", ""), c, X0 + k * (size + gap), y, size, spin=0.12))
+        return y + size + 100
     if t == "swatches":
         n = len(v["items"]); w = (XR - X0 - 24 * (n - 1)) / n
         for i, (hexc, lab) in enumerate(v["items"]):
@@ -156,6 +166,56 @@ def _visual(parts, v, c, acc, y):
         parts.append("</g>")
         return y + hgt + 20
     return y
+
+
+APP_COLS = ["#ff5436", "#7c3aed", "#3d63ff", "#f5b301"]
+
+
+def app_glyph(name):
+    """Generic white glyph centred on 0,0 (about 130 px). Deliberately not any company's logo."""
+    st = 'fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"'
+    if name == "camera":
+        return (f'<path d="M -62 -24 Q -62 -38 -48 -38 L -26 -38 L -16 -54 L 16 -54 L 26 -38 L 48 -38 Q 62 -38 62 -24 '
+                f'L 62 34 Q 62 48 48 48 L -48 48 Q -62 48 -62 34 Z" {st}/><circle cx="0" cy="5" r="24" {st}/>')
+    if name == "chat":
+        return (f'<path d="M -58 -40 Q -58 -56 -42 -56 L 42 -56 Q 58 -56 58 -40 L 58 18 Q 58 34 42 34 L -6 34 L -34 58 L -30 34 '
+                f'L -42 34 Q -58 34 -58 18 Z" {st}/>'
+                + "".join(f'<circle cx="{x}" cy="-11" r="8" fill="#ffffff"/>' for x in (-26, 0, 26)))
+    if name == "friends":
+        return (f'<circle cx="-22" cy="-22" r="20" {st}/><path d="M -62 44 Q -62 6 -22 6 Q 18 6 18 44" {st}/>'
+                f'<circle cx="30" cy="-28" r="16" {st}/><path d="M 30 0 Q 62 0 62 34" {st}/>')
+    if name == "cart":
+        return (f'<path d="M -62 -46 L -42 -46 L -26 26 L 44 26 L 58 -24 L -36 -24" {st}/>'
+                f'<circle cx="-18" cy="48" r="9" fill="#ffffff"/><circle cx="38" cy="48" r="9" fill="#ffffff"/>')
+    if name == "mail":
+        return f'<rect x="-60" y="-40" width="120" height="84" rx="12" {st}/><path d="M -58 -36 L 0 10 L 58 -36" {st}/>'
+    if name == "play":
+        return f'<rect x="-60" y="-44" width="120" height="88" rx="22" {st}/><path d="M -14 -20 L 22 0 L -14 20 Z" fill="#ffffff"/>'
+    return (f'<circle r="54" {st}/><path d="M -54 0 L 54 0 M 0 -54 Q -34 0 0 54 M 0 -54 Q 34 0 0 54" {st}/>')
+
+
+def app_tile(k, glyph, label, status, c, x, y, size=220, pop=1.0, down=1.0, spin=0.0):
+    """One app tile, top-left at x,y. pop scales it in, down (0-1) greys it out and shows the spinner + badge."""
+    cx, cy = x + size / 2, y + size / 2
+    sc = size / 220
+    o = [f'<g transform="translate({cx:.1f} {cy:.1f}) scale({sc * pop:.3f})">',
+         f'<rect x="-110" y="-110" width="220" height="220" rx="52" fill="{APP_COLS[k % 4]}"/>',
+         app_glyph(glyph)]
+    if down > 0:
+        o.append(f'<rect x="-110" y="-110" width="220" height="220" rx="52" fill="{c["bg"]}" opacity="{0.62 * down:.2f}"/>')
+        a0 = spin * 360
+        o.append(f'<g transform="rotate({a0:.1f})" opacity="{down:.2f}"><circle r="34" fill="none" stroke="{c["fg"]}" stroke-opacity=".18" stroke-width="9"/>'
+                 f'<path d="M 0 -34 A 34 34 0 0 1 34 0" fill="none" stroke="{c["fg"]}" stroke-width="9" stroke-linecap="round"/></g>')
+        b = down
+        o.append(f'<g transform="translate(96 -96) scale({b:.3f})"><circle r="30" fill="#e5352b" stroke="{c["bg"]}" stroke-width="6"/>'
+                 f'<rect x="-4.5" y="-17" width="9" height="20" rx="4.5" fill="#ffffff"/><circle cy="11" r="5" fill="#ffffff"/></g>')
+    o.append("</g>")
+    if pop >= 0.999 or pop > 0:
+        o.append(f'<g opacity="{min(1, pop):.2f}">' + T(label, BOLD, 32, cx, y + size + 52, c["fg"], 0, "middle"))
+        if status:
+            o.append(T(status, MONO, 18, cx, y + size + 86, "#e5352b", 2, "middle"))
+        o.append("</g>")
+    return "".join(o)
 
 
 def logo(dark, x, y, width):

@@ -16,6 +16,7 @@ no other brands' assets):
       steps    -> a timeline draws down with numbered nodes
       stat     -> the number counts up over a growing bar
       swatches -> colour discs pop in;  receipt -> a receipt prints out line by line
+      apps     -> generic app tiles pop in, then go down one by one (grey, spinner, red alert badge)
       (none)   -> a CTA: a cursor taps a krayonmedias.com button
   - optional "art" per slide: an animated flat illustration sticker
       plate | phone | camera | chart | bulb | megaphone | house | cart | laptop | box
@@ -388,10 +389,26 @@ def v_cta(v, c, acc, t, y0):
     return "".join(o)
 
 
+def v_apps(v, c, acc, t, y0):
+    """App tiles pop in alive, then each one goes down: greys out, spinner turns, red alert badge pops."""
+    items = v["items"][:3]; n = len(items); size = 260
+    gap = (MAXW - n * size) / max(1, n - 1) if n > 1 else 0
+    o = []
+    for k, (g, lab) in enumerate(items):
+        pop = back(P(t, 0.1 + 0.22 * k, .5))
+        if pop <= 0:
+            continue
+        down = eo(P(t, 1.2 + 0.3 * k, .45))
+        o.append(A.app_tile(k, g, lab, v.get("status", "") if down > 0.5 else "", c, X0 + k * (size + gap), y0 + 40,
+                            size, pop=pop, down=down, spin=t * 1.1))
+    return "".join(o)
+
+
 VIS = {"compare": (v_compare, lambda v: 2.4), "bullets": (v_bullets, lambda v: 0.9 + 0.38 * len(v["items"])),
        "chat": (v_chat, lambda v: 0.9 + 1.05 * len(v["items"])), "steps": (v_steps, lambda v: 0.8 + 0.4 * len(v["items"])),
        "stat": (v_stat, lambda v: 1.8), "swatches": (v_swatches, lambda v: 1.0 + 0.3 * len(v["items"])),
-       "receipt": (v_receipt, lambda v: 1.0 + 0.25 * len(v.get("rows", []))), "cta": (v_cta, lambda v: 2.4)}
+       "receipt": (v_receipt, lambda v: 1.0 + 0.25 * len(v.get("rows", []))), "cta": (v_cta, lambda v: 2.4),
+       "apps": (v_apps, lambda v: 2.6)}
 
 
 # ---------- decor ----------
