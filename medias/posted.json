@@ -189,5 +189,28 @@
    "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538131769917595648"
   },
   "published_note": "Ronak said 'post now' at about 12:13 pm IST, so published before the 7 pm peak while the outage was news"
+ },
+ {
+  "slug": "2026-12-14-trust-is-the-sale",
+  "pillar": "service",
+  "service": "influencer marketing",
+  "sector": "fashion & jewellery",
+  "theme": "dark",
+  "headline": "Get us a million followers.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T17:55:00+05:30",
+  "published": null,
+  "asset_sha": "cba87a3711fc4b5f50b9156cf483f44c2dd3464f",
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "topic": "Followers are reach, trust is the sale (influencer marketing for jewellery, wedding season); ASCI upfront disclosure",
+  "reel_audio": "agency_music.py bed",
+  "sources": [
+   "https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf",
+   "https://www.ascionline.in/social/faqs/",
+   "https://business-standard.com/article/companies/if-it-s-an-ad-disclose-it-upfront-asci-guidelines-for-digital-influencers-121022100884_1.html"
+  ]
  }
 ]
