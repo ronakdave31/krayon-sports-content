@@ -2643,7 +2643,7 @@
   "sport": "football",
   "headline": "15 games. 11 points. Man United are 19th.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-14T08:40:00Z",
   "published": null,
   "media_id": null,
@@ -2662,6 +2662,30 @@
    "https://blazetrends.com/man-utd-lose-2-1-at-crystal-palace-as-conceding-run-hits-18-games/"
   ],
   "reel_published": "2026-12-14T08:19:57Z",
-  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1fa6a675ca88f1d01d470a). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: manutd.com footer links instagram.com/manutd (club's usual handle is @manchesterunited, so left out as unsure); no Instagram link found on cpfc.co.uk pages opened. YouTube package discontinued per Ronak (2026-12-08). Left out: shot count (CBS and Dongqiudi say 25, BlazeTrends 24: sources disagree), xG (single source), 'two points from safety' (single source), Ayden Heaven head knock (sensitive). 8 defeats from NBC Sports, consistent with AP's 2 wins and 11 points. Fixed: slide 1 grey line broke as '15 games. 11 / points.' (split into two lines). Previous pending 2026-12-14-am-eleven-weeks set to expired; its errored reel (Buffer 6b1f6e695f81751efe49e944) still shows error."
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1fa6a675ca88f1d01d470a). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: manutd.com footer links instagram.com/manutd (club's usual handle is @manchesterunited, so left out as unsure); no Instagram link found on cpfc.co.uk pages opened. YouTube package discontinued per Ronak (2026-12-08). Left out: shot count (CBS and Dongqiudi say 25, BlazeTrends 24: sources disagree), xG (single source), 'two points from safety' (single source), Ayden Heaven head knock (sensitive). 8 defeats from NBC Sports, consistent with AP's 2 wins and 11 points. Fixed: slide 1 grey line broke as '15 games. 11 / points.' (split into two lines). Previous pending 2026-12-14-am-eleven-weeks set to expired; its errored reel (Buffer 6b1f6e695f81751efe49e944) still shows error. Carousel expired by the 2026-12-14 5:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-14-pm-both-finals",
+  "series": 133,
+  "sport": "indian",
+  "headline": "A new World Cup. Two finals. India won both.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T12:40:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/golden-double-for-india-at-fih-youth-hockey5s-world-cup",
+   "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/one-month-to-go-fih-youth-hockey5s-world-cup-and-olympic-values-join-together-in-cairo",
+   "https://www.thehansindia.com/sports/youth-hockey5s-world-cup-indian-mens-and-womens-teams-crowned-winners-in-cairo-1150948",
+   "https://southasianherald.com/india-sweeps-both-titles-at-inaugural-youth-hockey5s-world-cup-in-cairo/",
+   "https://www.freepressjournal.in/sports/fih-youth-hockey5s-world-cup-2026-india-script-historic-double-as-mens-womens-teams-clinch-titles-in-cairo",
+   "https://daijiworld.com/news/newsDisplay?newsID=1337851",
+   "https://indiasportshub.com/articles/shahrukh-ali-s-hat-trick-powers-india-into-fih-youth-hockey5s-world-cup-final",
+   "https://english.hindusthansamachar.in/Encyc/2026/12/11/Sports-Hockey-India-bt-China-F.php",
+   "https://www.thehansindia.com/sports/fih-launches-first-ever-youth-hockey5s-world-cup-to-be-held-in-egypt-1117531"
+  ]
  }
 ]

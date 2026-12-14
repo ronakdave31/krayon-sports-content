@@ -1,0 +1,107 @@
+{
+ "slug": "2026-12-14-pm-both-finals",
+ "tag": "HOCKEY",
+ "sport": "indian",
+ "series": "133 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "HOCKEY · FIH YOUTH HOCKEY5s WORLD CUP",
+   "grey": "A new World Cup.\nTwo finals.",
+   "white": "India won both.",
+   "sub": "Men beat South Africa 8-5. Women beat Ukraine 3-2 from 1-0 down. Neither team lost a game.",
+   "facts": [
+    [
+     "8-5",
+     "men v South Africa"
+    ],
+    [
+     "3-2",
+     "women v Ukraine"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE MEN: GOALS IN EVERY GAME",
+   "title": "37 goals in 5 games",
+   "rows": [
+    [
+     "Bangladesh",
+     "Pool",
+     8,
+     "8-4"
+    ],
+    [
+     "Switzerland",
+     "Pool",
+     5,
+     "5-1"
+    ],
+    [
+     "Chile",
+     "Pool",
+     10,
+     "10-1"
+    ],
+    [
+     "Austria",
+     "Semi-final",
+     6,
+     "6-2"
+    ],
+    [
+     "South Africa",
+     "Final",
+     8,
+     "8-5"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Never fewer than 5. Shahrukh Ali was top scorer."
+  },
+  {
+   "type": "text",
+   "kicker": "THE WOMEN: BEHIND, THEN AHEAD",
+   "title": "Ukraine led. India replied three times.",
+   "bullets": [
+    "2' Ukraine lead 1-0",
+    "8' Kiran Ekka 1-1",
+    "9' Geethasri Nammi 2-1",
+    "14' Nousheen Naz 3-1",
+    "Semi v China: 4-4, then 3-1 in the shootout"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT MATTERS",
+   "big": "1st",
+   "body": "world championship for youth players in Hockey5s.\nIndia hold both trophies.",
+   "note": "12 men's and 12 women's teams. The women's coach: Rani Rampal."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Five a side. Fast. India's.",
+   "bullets": [
+    "Hockey5s is the five-a-side format",
+    "It first appeared at the 2014 Youth Olympics",
+    "India's under-18s now own both world titles"
+   ],
+   "question": "Which of these teenagers makes the senior team first?"
+  }
+ ],
+ "concept": "The story is a clean double, so the cover says it in three beats: grey 'A brand-new World Cup. Two finals.' and the white payoff 'India won both.', with the two final scores side by side in the fact row like a split scoreboard. Slide 2 is the men's run as a bar chart in match order, every bar a scoreline, so the eye sees that no bar is short: 37 goals in 5 games and never fewer than 5. Slide 3 is the women's final as a minute-by-minute timeline, starting from 1-0 down, with the shootout semi as the last line. Slide 4 gives the 'why it matters' in one huge '1st': the first youth world championship in Hockey5s. The close explains the format and asks which teenager reaches the senior team first. Indian-sports orange key, type and shapes only: no player photos, no federation logos.",
+ "caption": "A new World Cup. Two finals. India won both.\n\nAt the first FIH Youth Hockey5s World Cup in Cairo on Saturday, India's men beat South Africa 8-5 and India's women beat Ukraine 3-2. Neither team lost a game in Cairo.\n\nThe men scored 37 goals in 5 games and never fewer than 5 in any of them. Captain Ketan Kushwaha and Shahrukh Ali both scored hat-tricks in the final. Shahrukh finished as the tournament's top scorer.\n\nThe women went 1-0 down in the 2nd minute. Kiran Ekka, Geethasri Nammi and Nousheen Naz then scored inside six minutes. In the semi-final they drew 4-4 with China and won the shootout 3-1. Their coach is Rani Rampal.\n\nHockey5s is the five-a-side format that first appeared at the 2014 Youth Olympics. This was its first youth world championship, with 12 men's and 12 women's teams.\n\nWhich of these teenagers makes the senior India team first? Tell us below.\n\nVia FIH, The Hans India, South Asian Herald, Free Press Journal, Daijiworld and India Sports Hub.\n\n#KrayonSports #Hockey #IndianHockey #Hockey5s #TeamIndia",
+ "sources": [
+  "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/golden-double-for-india-at-fih-youth-hockey5s-world-cup",
+  "https://www.fih.hockey/events/fih-youth-hockey-5s-world-cup-egypt-2026/news/one-month-to-go-fih-youth-hockey5s-world-cup-and-olympic-values-join-together-in-cairo",
+  "https://www.thehansindia.com/sports/youth-hockey5s-world-cup-indian-mens-and-womens-teams-crowned-winners-in-cairo-1150948",
+  "https://southasianherald.com/india-sweeps-both-titles-at-inaugural-youth-hockey5s-world-cup-in-cairo/",
+  "https://www.freepressjournal.in/sports/fih-youth-hockey5s-world-cup-2026-india-script-historic-double-as-mens-womens-teams-clinch-titles-in-cairo",
+  "https://daijiworld.com/news/newsDisplay?newsID=1337851",
+  "https://indiasportshub.com/articles/shahrukh-ali-s-hat-trick-powers-india-into-fih-youth-hockey5s-world-cup-final",
+  "https://english.hindusthansamachar.in/Encyc/2026/12/11/Sports-Hockey-India-bt-China-F.php",
+  "https://www.thehansindia.com/sports/fih-launches-first-ever-youth-hockey5s-world-cup-to-be-held-in-egypt-1117531"
+ ]
+}
