@@ -2689,5 +2689,29 @@
   ],
   "reel_published": "2026-12-14T12:20:41Z",
   "note": "Reel published via Buffer shareNow (shared to feed per 2026-12-14 rule, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1fdf0ad65b80b8803439a5). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Hockey India handle not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: Shahrukh Ali's exact goal total in the final (FIH says four, some reports list three), full SA scorers, YOG Dakar 2026 non-medal claim (single source). Fixed: slide 1 grey line orphan 'Cup.' (twice, also in reel), slide 3 title orphan, slide 5 'made for speed' opinion, caption repeated 'in Cairo'. Previous pending 2026-12-14-pm-nineteenth set to expired."
+ },
+ {
+  "slug": "2026-12-14-pm-money-back",
+  "series": 134,
+  "sport": "business",
+  "headline": "Two retained players pulled out. Their teams got the money back.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T17:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b20257ad18d0397250ac785",
+  "reel_published": "2026-12-14T17:20:58Z",
+  "tags": [],
+  "sources": [
+   "https://www.thehawk.in/news/sports/cricket/pbks-get-rs-7-cr-back-after-jansens-retirement-lsg-purse-to-swell-post-marshs-pull-out",
+   "https://www.nationpress.com/sports/pbks-lsg-purses-swell-after-jansen-marsh-exits",
+   "https://www.mykhel.com/cricket/ipl-2027-auction-pbks-lsg-bcci-restores-jansen-marsh-fees-after-withdrawal-ipl-news-461693.html",
+   "https://www.freepressjournal.in/sports/ipl-auction-2027-date-time-venue-and-how-to-watch-live",
+   "https://www.deccanherald.com/sports/cricket/ipl-auction-2027-how-the-10-teams-purse-stack-4246297",
+   "https://udayavani.com/sports/ipl-2027-auction-282-players-shortlisted-66-slots-available-check-team-wise-purse-and-top-players-006067?lang=en",
+   "https://sports.yahoo.com/articles/ipl-2027-mini-auction-remaining-133155438.html"
+  ],
+  "note": "New development on 131 (Marsh): IPL chairman confirms Jansen's Rs 7 cr and Marsh's Rs 3.4 cr return to PBKS/LSG; auction preview. Reel published via Buffer shareNow (shared to feed, thumbnailOffset 8800; status sending at last check; video asset 6b20256f65b54461cb619cd8). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: LSG and PBKS Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: MI purse (FPJ 30.25 vs DH/Yahoo 32.60) and RR purse (27.05 vs 27.04), whether the 66-slot total changes after the withdrawals, LSG/PBKS overseas slots after refunds (unconfirmed), 282-player shortlist (single source opened). Fixed: slide 2 cramped subtitles, a value label past the margin, a note running off the slide and a title orphan. Previous pending 2026-12-14-pm-both-finals set to expired."
  }
 ]
