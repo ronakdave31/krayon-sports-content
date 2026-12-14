@@ -2647,7 +2647,7 @@
   "created": "2026-12-14T08:40:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b1fa6ad5f81751efe5a3d5f",
   "tags": [],
   "sources": [
    "https://abcnews.com/Sports/wireStory/man-united-beaten-crystal-palace-arsenal-extends-lead-138887419",
@@ -2660,6 +2660,8 @@
    "https://www.cbssports.com/soccer/news/mauricio-pochettinos-manchester-united-look-frozen-in-the-face-of-relegation-after-crystal-palace-defeat/",
    "https://m.dongqiudi.com/en/news/420784",
    "https://blazetrends.com/man-utd-lose-2-1-at-crystal-palace-as-conceding-run-hits-18-games/"
-  ]
+  ],
+  "reel_published": "2026-12-14T08:19:57Z",
+  "note": "Reel published via Buffer shareNow (Reels tab only, thumbnailOffset 8800; status sending at last check; video uploaded as Buffer asset 6b1fa6a675ca88f1d01d470a). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: manutd.com footer links instagram.com/manutd (club's usual handle is @manchesterunited, so left out as unsure); no Instagram link found on cpfc.co.uk pages opened. YouTube package discontinued per Ronak (2026-12-08). Left out: shot count (CBS and Dongqiudi say 25, BlazeTrends 24: sources disagree), xG (single source), 'two points from safety' (single source), Ayden Heaven head knock (sensitive). 8 defeats from NBC Sports, consistent with AP's 2 wins and 11 points. Fixed: slide 1 grey line broke as '15 games. 11 / points.' (split into two lines). Previous pending 2026-12-14-am-eleven-weeks set to expired; its errored reel (Buffer 6b1f6e695f81751efe49e944) still shows error."
  }
 ]
