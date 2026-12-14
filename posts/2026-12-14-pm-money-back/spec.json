@@ -1,0 +1,111 @@
+{
+ "slug": "2026-12-14-pm-money-back",
+ "tag": "IPL",
+ "sport": "business",
+ "series": "134 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SPORTS BUSINESS · IPL 2027 AUCTION",
+   "grey": "Two retained players\npulled out.",
+   "white": "Their teams got\nthe money back.",
+   "sub": "Two days before the Goa auction, Punjab Kings and Lucknow Super Giants have bigger purses.",
+   "facts": [
+    [
+     "+Rs 7 cr",
+     "PBKS, Marco Jansen"
+    ],
+    [
+     "+Rs 3.4 cr",
+     "LSG, Mitchell Marsh"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "PURSE LEFT, RS CRORE",
+   "title": "The biggest purses",
+   "rows": [
+    [
+     "LSG",
+     "",
+     50.85,
+     "50.85"
+    ],
+    [
+     "KKR",
+     "",
+     41.65,
+     "41.65"
+    ],
+    [
+     "SRH",
+     "",
+     40.15,
+     "40.15"
+    ],
+    [
+     "DC",
+     "",
+     39.5,
+     "39.50"
+    ],
+    [
+     "CSK",
+     "",
+     28.05,
+     "28.05"
+    ],
+    [
+     "PBKS",
+     "",
+     25.6,
+     "25.60"
+    ],
+    [
+     "RCB",
+     "",
+     14.15,
+     "14.15"
+    ],
+    [
+     "GT",
+     "",
+     8.75,
+     "8.75"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Refunds: LSG +3.40, PBKS +7.00. MI, RR not shown."
+  },
+  {
+   "type": "stat",
+   "kicker": "THE GAP",
+   "big": "5.8x",
+   "body": "LSG's purse is almost six times\nGujarat Titans' Rs 8.75 crore.",
+   "note": "LSG: Rs 50.85 crore. GT: Rs 8.75 crore."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "Goa, this week",
+   "bullets": [
+    "Why the refund: the players won't be coming, says IPL chairman Arun Dhumal",
+    "Tuesday: all 10 franchises meet, a deterrent for late withdrawals on the table",
+    "Wednesday, 11 am IST: bidding starts"
+   ],
+   "question": "Should late withdrawals be punished?"
+  }
+ ],
+ "concept": "Money walking back in the door. The hero says the twist in two lines, two retained players pulled out and their teams got the money back, and the fact row shows the two refunds as plus signs. Slide 2 is the table that matters this week: eight of the ten purses as bars, LSG on top, with the two refunds noted underneath. Slide 3 boils the auction down to one gap, 5.8x between the biggest and the smallest purse. Slide 4 is the week ahead in Goa and ends on the debate franchises will have on Tuesday. Sports business gold key, type and shapes only: no player photos, no team or league logos.",
+ "caption": "Two retained players pulled out. Their teams got the money back.\n\nMarco Jansen's Rs 7 crore goes back to Punjab Kings and Mitchell Marsh's Rs 3.4 crore goes back to Lucknow Super Giants. IPL chairman Arun Dhumal says the fee returns because the players won't be coming.\n\nSo PBKS go from Rs 18.6 crore to Rs 25.6 crore. LSG go from Rs 47.45 crore to Rs 50.85 crore, the biggest purse in the room and almost six times Gujarat Titans' Rs 8.75 crore.\n\nOn Tuesday all 10 franchises meet in Goa, where a deterrent for late withdrawals is on the table. Bidding starts Wednesday at 11 am IST.\n\nShould players who pull out after being retained be punished? Tell us below.\n\nVia IANS (The Hawk), Nation Press, myKhel, Free Press Journal and Deccan Herald.\n\n#KrayonSports #IPL2027 #IPLAuction #LSG #PBKS",
+ "sources": [
+  "https://www.thehawk.in/news/sports/cricket/pbks-get-rs-7-cr-back-after-jansens-retirement-lsg-purse-to-swell-post-marshs-pull-out",
+  "https://www.nationpress.com/sports/pbks-lsg-purses-swell-after-jansen-marsh-exits",
+  "https://www.mykhel.com/cricket/ipl-2027-auction-pbks-lsg-bcci-restores-jansen-marsh-fees-after-withdrawal-ipl-news-461693.html",
+  "https://www.freepressjournal.in/sports/ipl-auction-2027-date-time-venue-and-how-to-watch-live",
+  "https://www.deccanherald.com/sports/cricket/ipl-auction-2027-how-the-10-teams-purse-stack-4246297",
+  "https://udayavani.com/sports/ipl-2027-auction-282-players-shortlisted-66-slots-available-check-team-wise-purse-and-top-players-006067?lang=en",
+  "https://sports.yahoo.com/articles/ipl-2027-mini-auction-remaining-133155438.html"
+ ]
+}
