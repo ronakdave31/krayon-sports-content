@@ -2621,7 +2621,7 @@
   "sport": "business",
   "headline": "IPL: 11 weeks. PSL: 5 weeks. Mitchell Marsh chose the PSL.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-14T04:15:00Z",
   "published": null,
   "media_id": null,
@@ -2636,5 +2636,30 @@
    "https://www.nationalheraldindia.com/sports/ipl-2027-auction-lsg-biggest-purse-ben-stokes-registers"
   ],
   "note": "Reel NOT confirmed live: Buffer shareNow post 6b1f6e695f81751efe49e944 returned status error ('issue with this social network, retry later'), sentAt null; still error after 60 s. Not retried, because an earlier errored Buffer post appeared on Instagram anyway, so a retry could double-post. Video uploaded as Buffer asset 6b1f6e6127e599f27e6875e1 (reusable), thumbnailOffset 8800. Carousel HELD: recent Buffer carousels flagged by Instagram as 'potential spam'. No tags: LSG and Marsh Instagram handles not confirmed on an official page (LSG site blocked). YouTube package discontinued per Ronak (2026-12-08). Left out: Marsh's PSL team/fee (not reported), IPL career totals (single source), whether his Rs 3.4 cr returns to LSG's purse (unclear). Fixed: slide 1 over the content limit and repeated 11/5 fact row (replaced with 10 seasons / Rs 3.4 cr), slide 2 note cut off at right edge, slide 4 title and question orphans, reel ticker showed '?' for line breaks (render_kinetic.py fixed)."
+ },
+ {
+  "slug": "2026-12-14-pm-nineteenth",
+  "series": 132,
+  "sport": "football",
+  "headline": "15 games. 11 points. Man United are 19th.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-14T08:40:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://abcnews.com/Sports/wireStory/man-united-beaten-crystal-palace-arsenal-extends-lead-138887419",
+   "https://www.aol.co.uk/articles/mateta-double-deepens-pochettino-woe-210606000.html",
+   "https://www.lbc.co.uk/article/manchester-united-relegation-battle-crystal-palace-premier-league-5HjdpMs_2/",
+   "https://sports.yahoo.com/soccer/articles/mateta-strikes-twice-crystal-palace-211825144.html",
+   "https://www.goal.com/en-ae/news/jean-philippe-mateta-crystal-palace-manchester-united-henderson/bltd1a340c4db51f5e6",
+   "https://karlobag.eu/en/sports/crystal-palace-beat-manchester-united-2-1-as-mateta-s-brace-gives-thomas-frank-h-5yv9q/",
+   "https://www.nbcsports.com/soccer/news/mauricio-pochettino-reaction-what-did-manchester-united-boss-say-after-losing-to-last-place-crystal-palace",
+   "https://www.cbssports.com/soccer/news/mauricio-pochettinos-manchester-united-look-frozen-in-the-face-of-relegation-after-crystal-palace-defeat/",
+   "https://m.dongqiudi.com/en/news/420784",
+   "https://blazetrends.com/man-utd-lose-2-1-at-crystal-palace-as-conceding-run-hits-18-games/"
+  ]
  }
 ]

@@ -1,0 +1,67 @@
+{
+ "slug": "2026-12-14-pm-nineteenth",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "132 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FOOTBALL · PREMIER LEAGUE",
+   "grey": "15 games.\n11 points.",
+   "white": "Man United are 19th.",
+   "sub": "They lost 2-1 at bottom side Crystal Palace. Only goal difference keeps United off the bottom.",
+   "facts": [["11", "points for United"], ["11", "points for Palace"]]
+  },
+  {
+   "type": "bars",
+   "kicker": "UNITED IN THE LEAGUE",
+   "title": "2 wins in 15 games",
+   "rows": [["Defeats", "", 8, "8"], ["Draws", "", 5, "5"], ["Wins", "", 2, "2"]],
+   "highlight_first": true,
+   "note": "2 wins + 5 draws = 11 points"
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT AT SELHURST PARK",
+   "title": "United had the ball. Palace had Mateta.",
+   "bullets": [
+    "35' Jean-Philippe Mateta 1-0",
+    "59' Mateta again 2-0",
+    "81' Bryan Mbeumo 2-1",
+    "United had 64% of the ball"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE REAL PROBLEM",
+   "big": "0",
+   "body": "clean sheets in 15 league games.\nUnited have conceded in every one.",
+   "note": "Their last clean sheet came on 10 September."
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Arsenal away is next",
+   "bullets": [
+    "Pochettino has lost 4 of his first 5 league games",
+    "United go to leaders Arsenal on 20 December",
+    "Lose there and they could drop to the bottom"
+   ],
+   "question": "Can Pochettino keep United up?"
+  }
+ ],
+ "concept": "The table position is the shock, so the post leads with it in two beats: the grey count '15 games. 11 points.' and the white verdict 'Man United are 19th.', with an 11 v 11 fact row that shows how thin the gap to Palace is. The visual device is a record bar chart turned upside down: defeats sit on top as the longest, highlighted bar, draws in the middle and a stub of 2 wins at the bottom, so the shape of the season reads before any number does. Slide 3 is the match as a goal timeline with the possession figure as the twist (more of the ball, fewer goals). Slide 4 gives the why in one huge zero: no league clean sheet all season. The close turns to Arsenal away and asks the relegation question. Football green key, type and shapes only: no player photos, no club crests.",
+ "caption": "15 games. 11 points. Manchester United are 19th.\n\nUnited lost 2-1 at Crystal Palace on Sunday. Palace were bottom before kick-off and still are, but only on goal difference: both clubs have 11 points.\n\nJean-Philippe Mateta scored at 35' and 59'. Bryan Mbeumo pulled one back at 81'. United had 64% of the ball and still lost.\n\nThe why: United have not kept a clean sheet in 15 league games. Their record is 2 wins, 5 draws and 8 defeats. Mauricio Pochettino has lost 4 of his first 5 league games in charge.\n\nNext up: leaders Arsenal away on 20 December.\n\nCan Pochettino keep United up? Tell us below.\n\nVia AP, PA Media, LBC, GOAL, NBC Sports and CBS Sports.\n\n#KrayonSports #PremierLeague #ManUtd #ManchesterUnited #CrystalPalace",
+ "sources": [
+  "https://abcnews.com/Sports/wireStory/man-united-beaten-crystal-palace-arsenal-extends-lead-138887419",
+  "https://www.aol.co.uk/articles/mateta-double-deepens-pochettino-woe-210606000.html",
+  "https://www.lbc.co.uk/article/manchester-united-relegation-battle-crystal-palace-premier-league-5HjdpMs_2/",
+  "https://sports.yahoo.com/soccer/articles/mateta-strikes-twice-crystal-palace-211825144.html",
+  "https://www.goal.com/en-ae/news/jean-philippe-mateta-crystal-palace-manchester-united-henderson/bltd1a340c4db51f5e6",
+  "https://karlobag.eu/en/sports/crystal-palace-beat-manchester-united-2-1-as-mateta-s-brace-gives-thomas-frank-h-5yv9q/",
+  "https://www.nbcsports.com/soccer/news/mauricio-pochettino-reaction-what-did-manchester-united-boss-say-after-losing-to-last-place-crystal-palace",
+  "https://www.cbssports.com/soccer/news/mauricio-pochettinos-manchester-united-look-frozen-in-the-face-of-relegation-after-crystal-palace-defeat/",
+  "https://m.dongqiudi.com/en/news/420784",
+  "https://blazetrends.com/man-utd-lose-2-1-at-crystal-palace-as-conceding-run-hits-18-games/"
+ ]
+}
