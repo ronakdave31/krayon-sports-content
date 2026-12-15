@@ -1,0 +1,120 @@
+{
+ "slug": "2026-12-15-pm-four-seasons-no-title",
+ "tag": "F1",
+ "sport": "f1",
+ "series": "137 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FORMULA 1 · FERRARI",
+   "grey": "Four seasons.\nEight wins. No title.",
+   "white": "Fred Vasseur has left Ferrari.",
+   "sub": "He resigned on Monday for personal reasons.",
+   "facts": [
+    [
+     "8 of 93",
+     "races won"
+    ],
+    [
+     "2008",
+     "Ferrari's last title"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THREE BOSSES, FOUR SEASONS EACH",
+   "title": "Race wins. Zero titles.",
+   "rows": [
+    [
+     "Vasseur",
+     "2023 to 2026",
+     8,
+     "8"
+    ],
+    [
+     "Binotto",
+     "2019 to 2022",
+     7,
+     "7"
+    ],
+    [
+     "Arrivabene",
+     "2015 to 2018",
+     14,
+     "14"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "No title for any of the three"
+  },
+  {
+   "type": "bars",
+   "kicker": "FERRARI UNDER VASSEUR",
+   "title": "Wins by season",
+   "rows": [
+    [
+     "2023",
+     "3rd in the championship",
+     1,
+     "1"
+    ],
+    [
+     "2024",
+     "2nd",
+     5,
+     "5"
+    ],
+    [
+     "2025",
+     "4th",
+     0,
+     "0"
+    ],
+    [
+     "2026",
+     "2nd",
+     2,
+     "2"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Teams' championship positions"
+  },
+  {
+   "type": "text",
+   "kicker": "THE 2026 SEASON",
+   "title": "Second, but a long way back",
+   "bullets": [
+    "Almost 200 points behind champions Mercedes",
+    "Sky Sports: the engine was short of power",
+    "Hamilton and Leclerc collided at three races"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "The search begins",
+   "bullets": [
+    "CEO Benedetto Vigna runs the team for now",
+    "Ferrari will look inside and outside the company",
+    "The plan: a new boss before the 2027 season"
+   ],
+   "question": "Who should run Ferrari next?"
+  }
+ ],
+ "concept": "A pattern instead of a farewell. The hero counts Vasseur's time in three short beats, four seasons, eight wins, no title, then lands the news. Slide 2 shows why it matters: the last three Ferrari bosses each got exactly four seasons and each left with zero titles, so three bars sit side by side with three zeros underneath. Slide 3 opens up his own four years, with 2024 as the peak and an empty bar for 2025. Slide 4 covers the 2026 season and slide 5 the search, ending on the question every fan is asking. F1 red key, type and shapes only: no photos, no team logos.",
+ "caption": "Four seasons. Eight wins. No title. Fred Vasseur has left Ferrari.\n\nThe team boss resigned on Monday with immediate effect, citing personal reasons. It came about a week after the final race of the season.\n\nThe pattern is bigger than one man. Maurizio Arrivabene got four seasons and 14 wins. Mattia Binotto got four seasons and 7 wins. Vasseur got four seasons and 8 wins. None of them won a title. Ferrari's last one came in 2008.\n\nIn 2026 Ferrari finished second, almost 200 points behind Mercedes. Sky Sports says their engine lacked power against their rivals. Lewis Hamilton and Charles Leclerc won one race each and also collided at Monza, Mexico and Las Vegas.\n\nCEO Benedetto Vigna is in charge for now. Ferrari want a new boss in place before the 2027 season.\n\nWho should run Ferrari next? Tell us below.\n\nVia Sky Sports, Al Jazeera, RaceFans, Motorsport.com, PlanetF1 and Crash.net.\n\n#KrayonSports #F1 #Ferrari #Vasseur #LewisHamilton",
+ "sources": [
+  "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
+  "https://skysports.com/f1/news/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+  "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal",
+  "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
+  "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
+  "https://sports.yahoo.com/f1/articles/did-fred-vasseur-really-ferrari-105259436.html",
+  "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
+  "https://blog.f1livepulse.com/ferrari-team-principal-churn-vasseur-exit-history",
+  "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+  "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-weakened-vasseurs-grip-but-ferrari-put-the-nail-in-his-coffin-on-september-29/"
+ ]
+}

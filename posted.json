@@ -2745,7 +2745,7 @@
   "sport": "cricket",
   "headline": "13 wins. 13 losses. Axar steps down. KL Rahul is Delhi's captain.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-15T09:07:03Z",
   "published": null,
   "media_id": null,
@@ -2762,7 +2762,32 @@
    "https://sundayguardianlive.com/sports/cricket-kl-rahul-officially-appointed-delhi-capitals-captain-ipl-2027-replaces-axar-patel-dc-ipl-captaincy-end-title-wait-kl-rahul-ipl-records-rishabh-pant-latest-cricket-news-updates-336113/",
    "https://www.outlookindia.com/sports/cricket/ipl-2027-delhi-capitals-kl-rahul-captaincy-change"
   ],
-  "note": "Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; status sent 2026-12-15T09:10:27Z; video asset 6b210342c42f8f1ed26f94b6). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handle @delhicapitals verified on delhicapitals.in; Rahul and Axar handles not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: Rahul's overall captaincy W-L (sources say 32-32 or 31-31 with 2 ties), his hundreds for DC (PTI says one, Cricket Addictor two), 2024 refusal of the captaincy (single source). Win rates computed: 20/37 = 54%, 13/27 = 48%. Fixed: slide 4 orphan, slide 3 kicker and season labels, caption on LSG playoffs.",
+  "note": "Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; status sent 2026-12-15T09:10:27Z; video asset 6b210342c42f8f1ed26f94b6). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Handle @delhicapitals verified on delhicapitals.in; Rahul and Axar handles not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: Rahul's overall captaincy W-L (sources say 32-32 or 31-31 with 2 ties), his hundreds for DC (PTI says one, Cricket Addictor two), 2024 refusal of the captaincy (single source). Win rates computed: 20/37 = 54%, 13/27 = 48%. Fixed: slide 4 orphan, slide 3 kicker and season labels, caption on LSG playoffs. Carousel expired by the 2026-12-15 5:40 pm IST run (never sent; reel was live).",
   "reel_published": "2026-12-15T09:07:24Z"
+ },
+ {
+  "slug": "2026-12-15-pm-four-seasons-no-title",
+  "series": 137,
+  "sport": "f1",
+  "headline": "Four seasons. Eight wins. No title. Fred Vasseur has left Ferrari.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-15T12:20:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
+   "https://skysports.com/f1/news/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+   "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal",
+   "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
+   "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/",
+   "https://sports.yahoo.com/f1/articles/did-fred-vasseur-really-ferrari-105259436.html",
+   "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
+   "https://blog.f1livepulse.com/ferrari-team-principal-churn-vasseur-exit-history",
+   "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+   "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-weakened-vasseurs-grip-but-ferrari-put-the-nail-in-his-coffin-on-september-29/"
+  ]
  }
 ]
