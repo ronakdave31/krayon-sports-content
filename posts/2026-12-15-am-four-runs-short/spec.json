@@ -1,0 +1,116 @@
+{
+ "slug": "2026-12-15-am-four-runs-short",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "135 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CRICKET · VIJAY HAZARE TROPHY",
+   "grey": "102 off 42 balls.\nAge 15. Captain.",
+   "white": "Bihar still lost\nby 4 runs.",
+   "sub": "Vaibhav Sooryavanshi led Bihar's chase of 423 against Tamil Nadu in Rajkot on Monday. It went to the last over.",
+   "facts": [
+    [
+     "422/6",
+     "Tamil Nadu"
+    ],
+    [
+     "418/8",
+     "Bihar"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "SOORYAVANSHI'S INNINGS",
+   "big": "90",
+   "body": "of his 102 runs were boundaries.\n13 sixes. 3 fours.",
+   "note": "At 15 years and 262 days he is the youngest captain in men's List A cricket."
+  },
+  {
+   "type": "bars",
+   "kicker": "WHERE THE CHASE SLOWED",
+   "title": "Runs per over, before and after he got out",
+   "rows": [
+    [
+     "Until he fell",
+     "152 runs in 15.4 overs",
+     9.7,
+     "9.70"
+    ],
+    [
+     "Next 13 ov",
+     "76 runs, 3 more wickets",
+     5.85,
+     "5.85"
+    ],
+    [
+     "The rest",
+     "190 runs in 21.2 overs",
+     8.91,
+     "8.91"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Worked out from the BCCI scorecard"
+  },
+  {
+   "type": "bars",
+   "kicker": "ONE MATCH, 840 RUNS",
+   "title": "Four hundreds in a day",
+   "rows": [
+    [
+     "Sudharsan",
+     "Tamil Nadu, 153 balls",
+     231,
+     "231"
+    ],
+    [
+     "Piyush Singh",
+     "Bihar, 92 balls, not out",
+     123,
+     "123*"
+    ],
+    [
+     "Jagadeesan",
+     "Tamil Nadu, 116 balls",
+     114,
+     "114"
+    ],
+    [
+     "Vaibhav S",
+     "Bihar, 42 balls",
+     102,
+     "102"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Sudharsan and Jagadeesan opened with 350"
+  },
+  {
+   "type": "text",
+   "kicker": "THE FINISH",
+   "title": "19 needed off 12",
+   "bullets": [
+    "49th over: Gurjapneet Singh gave away only 4",
+    "Last over: 15 needed, 10 scored",
+    "Varun Chakaravarthy finished with 3/62"
+   ],
+   "question": "Would Bihar have won if Sooryavanshi had batted five more overs?"
+  }
+ ],
+ "concept": "The scoreboard contradiction is the idea. The hero stacks three facts about one teenager in grey (102 off 42, age 15, captain) and lets the white line take the win away, with 422/6 v 418/8 underneath to show how thin the gap was. Slide 2 turns his innings into one number, 90, the runs that came in boundaries. Slide 3 is the why: a runs-per-over chart cut at the ball he got out, so the dip in the middle bar (5.85) shows where a 9.70 chase lost its pace. Slide 4 lines up the four hundreds with Sudharsan's 231 as the long bar. Slide 5 plays the last 12 balls as a countdown and asks the what-if. Cricket blue key, type and shapes only: no player photos, no team logos.",
+ "caption": "102 off 42 balls. Age 15. Captain. Bihar still lost by 4 runs.\n\nTamil Nadu made 422/6 in Rajkot on Monday. Sai Sudharsan hit 231 off 153 balls and opened with Narayan Jagadeesan (114) in a stand of 350.\n\nVaibhav Sooryavanshi answered with 13 sixes and 3 fours in his first List A game as captain. At 15 years and 262 days he is the youngest captain in men's List A cricket.\n\nThe why: Bihar were going at 9.70 an over until he fell at 152 in the 16th over. The next 13 overs brought 76 runs and three more wickets. Varun Chakaravarthy finished with 3/62.\n\nPiyush Singh's 123 not out took it to the last over. Bihar needed 15 and got 10. Final score 418/8.\n\nWould Bihar have won if Sooryavanshi had batted five more overs? Tell us below.\n\nVia BCCI scorecard, The Tribune, myKhel, Nation Press and Sports Now.\n\n#KrayonSports #VijayHazareTrophy #VaibhavSooryavanshi #SaiSudharsan #IndianCricket",
+ "sources": [
+  "https://www.bcci.tv/matches/240318/tamil-nadu-vs-bihar/scorecard",
+  "https://www.tribuneindia.com/news/abhishek-sharma/vijay-hazare-trophy-19-centuries-scored-in-opening-round-sooryavanshi-sudharsan-jaiswal-bhuvneshwar-rathod-shine",
+  "https://www.mykhel.com/cricket/sai-sudharsan-231-vaibhav-sooryavanshi-102-tamil-nadu-bihar-vijay-hazare-trophy-461779.html",
+  "https://www.nationpress.com/sports/sooryavanshis-42-ball-ton-in-vain-vs-tamil-nadu",
+  "https://www.sports-now.com/cricket/sai-sudharsan-double-century-tamil-nadu-beats-bihar-vijay-hazare-trophy-article-156673571",
+  "https://vijayhazaretrophy.net.in/score-details/tn-vs-bir-group-a/99078/",
+  "https://sportslightmedia.com/vijay-hazare-trophy-2026-27-sai-sudharsan-vaibhav-sooryavanshi-show-set-stage-in-thrilling-423-runs-chase/",
+  "https://kalingatv.com/sports/vaibhav-sooryavanshi-century/",
+  "https://www.reputetoday.com/sports/vaibhav-sooryavanshi-makes-history-as-bihar-and-tamil-nadu-produce-a-run-fest-in-vijay-hazare-trophy/13043/"
+ ]
+}

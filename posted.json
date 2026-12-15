@@ -2696,7 +2696,7 @@
   "sport": "business",
   "headline": "Two retained players pulled out. Their teams got the money back.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-14T17:10:00Z",
   "published": null,
   "media_id": null,
@@ -2712,6 +2712,31 @@
    "https://udayavani.com/sports/ipl-2027-auction-282-players-shortlisted-66-slots-available-check-team-wise-purse-and-top-players-006067?lang=en",
    "https://sports.yahoo.com/articles/ipl-2027-mini-auction-remaining-133155438.html"
   ],
-  "note": "New development on 131 (Marsh): IPL chairman confirms Jansen's Rs 7 cr and Marsh's Rs 3.4 cr return to PBKS/LSG; auction preview. Reel published via Buffer shareNow (shared to feed, thumbnailOffset 8800; status sending at last check; video asset 6b20256f65b54461cb619cd8). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: LSG and PBKS Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: MI purse (FPJ 30.25 vs DH/Yahoo 32.60) and RR purse (27.05 vs 27.04), whether the 66-slot total changes after the withdrawals, LSG/PBKS overseas slots after refunds (unconfirmed), 282-player shortlist (single source opened). Fixed: slide 2 cramped subtitles, a value label past the margin, a note running off the slide and a title orphan. Previous pending 2026-12-14-pm-both-finals set to expired."
+  "note": "New development on 131 (Marsh): IPL chairman confirms Jansen's Rs 7 cr and Marsh's Rs 3.4 cr return to PBKS/LSG; auction preview. Reel published via Buffer shareNow (shared to feed, thumbnailOffset 8800; status sending at last check; video asset 6b20256f65b54461cb619cd8). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: LSG and PBKS Instagram handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Left out: MI purse (FPJ 30.25 vs DH/Yahoo 32.60) and RR purse (27.05 vs 27.04), whether the 66-slot total changes after the withdrawals, LSG/PBKS overseas slots after refunds (unconfirmed), 282-player shortlist (single source opened). Fixed: slide 2 cramped subtitles, a value label past the margin, a note running off the slide and a title orphan. Previous pending 2026-12-14-pm-both-finals set to expired. Carousel expired by the 2026-12-15 9:40 am IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-15-am-four-runs-short",
+  "series": 135,
+  "sport": "cricket",
+  "headline": "102 off 42 balls. Age 15. Captain. Bihar still lost by 4 runs.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-15T04:20:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.bcci.tv/matches/240318/tamil-nadu-vs-bihar/scorecard",
+   "https://www.tribuneindia.com/news/abhishek-sharma/vijay-hazare-trophy-19-centuries-scored-in-opening-round-sooryavanshi-sudharsan-jaiswal-bhuvneshwar-rathod-shine",
+   "https://www.mykhel.com/cricket/sai-sudharsan-231-vaibhav-sooryavanshi-102-tamil-nadu-bihar-vijay-hazare-trophy-461779.html",
+   "https://www.nationpress.com/sports/sooryavanshis-42-ball-ton-in-vain-vs-tamil-nadu",
+   "https://www.sports-now.com/cricket/sai-sudharsan-double-century-tamil-nadu-beats-bihar-vijay-hazare-trophy-article-156673571",
+   "https://vijayhazaretrophy.net.in/score-details/tn-vs-bir-group-a/99078/",
+   "https://sportslightmedia.com/vijay-hazare-trophy-2026-27-sai-sudharsan-vaibhav-sooryavanshi-show-set-stage-in-thrilling-423-runs-chase/",
+   "https://kalingatv.com/sports/vaibhav-sooryavanshi-century/",
+   "https://www.reputetoday.com/sports/vaibhav-sooryavanshi-makes-history-as-bihar-and-tamil-nadu-produce-a-run-fest-in-vijay-hazare-trophy/13043/"
+  ],
+  "note": ""
  }
 ]
