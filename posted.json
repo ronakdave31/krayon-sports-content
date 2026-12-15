@@ -2788,6 +2788,7 @@
    "https://blog.f1livepulse.com/ferrari-team-principal-churn-vasseur-exit-history",
    "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
    "https://www.motorsportmagazine.com/articles/single-seaters/f1/hamilton-weakened-vasseurs-grip-but-ferrari-put-the-nail-in-his-coffin-on-september-29/"
-  ]
+  ],
+  "note": "Nothing published. The Buffer create_post call for the reel was blocked by the session's auto mode permission check (not retried). Video uploaded as Buffer asset 6b212f25f81f1a41aeb16563 (reusable), thumbnailOffset 8800. Carousel HELD: recent Buffer carousels flagged by Instagram as 'potential spam'. Waiting for Ronak's yes. No tags: Ferrari's Instagram handle not confirmed on an official page (ferrari.com would not load). YouTube package discontinued per Ronak (2026-12-08). Left out: Mercedes' exact points (734 vs 736 in different sources), Vasseur's age (58 vs 59), successor names (speculation). Engine claim attributed to Sky Sports. Fixed: reel orphans on scenes 1, 4 and 5; slide 3 put in year order."
  }
 ]
