@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-15-pm-eighteen-from-eighteen",
+ "tag": "SQUASH",
+ "sport": "indian",
+ "series": "138 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SQUASH · WORLD TEAM CHAMPIONSHIPS",
+   "grey": "18 games played.\n18 games won.",
+   "white": "India's men are perfect so far.",
+   "sub": "Top of their pool and into the last 16 in South Korea.",
+   "facts": [
+    [
+     "3-0",
+     "beat Kuwait, Monday"
+    ],
+    [
+     "3-0",
+     "beat Spain, Tuesday"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "INDIA IN THE POOL STAGE",
+   "title": "Games won, tie by tie",
+   "rows": [
+    [
+     "Men",
+     "v Kuwait",
+     100,
+     "9 of 9"
+    ],
+    [
+     "Men",
+     "v Spain",
+     100,
+     "9 of 9"
+    ],
+    [
+     "Women",
+     "v China",
+     100,
+     "9 of 9"
+    ],
+    [
+     "Women",
+     "v Belgium",
+     50,
+     "6 of 12"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Bars show share of games won"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE UPSET",
+   "big": "3-0",
+   "body": "Anahat Singh beat world No. 9\nTinne Gilis 12-10, 11-8, 11-6.",
+   "note": "Belgium still won the tie 2-1"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY DEPTH WINS",
+   "title": "One star is\nnot enough",
+   "bullets": [
+    "A tie is three matches. You need to win two.",
+    "Women: Anahat won. Belgium took the other two.",
+    "Men: four players used, all four unbeaten."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "Now the knockouts",
+   "bullets": [
+    "The last 16 is on Wednesday",
+    "Men: seeded fifth, finished fifth in 2024",
+    "The finals are on 19 December"
+   ],
+   "question": "Can India's men go higher?"
+  }
+ ],
+ "concept": "Two matching lines, 18 played and 18 won, so the perfect record reads in one glance before the headline explains whose it is. Slide 2 lines up all four India ties: three full bars, then one that stops halfway, and that short bar sets up the real story. Slide 3 gives Anahat Singh her moment with one giant scoreline, then the note underneath turns it: India still lost the tie. Slide 4 answers why, which is depth: a tie needs two wins from three. Orange Indian sports key, type and shapes only, no photos and no logos.",
+ "caption": "18 games played. 18 games won. India's squash men have not dropped one at the World Team Championships.\n\nThey beat Kuwait 3-0 on Monday and Spain 3-0 on Tuesday in Cheongju, South Korea. That puts them top of Pool E and into the last 16.\n\nThe women are through too, in second place. Anahat Singh beat world No. 9 Tinne Gilis in straight games, 12-10, 11-8, 11-6. India still lost that tie 2-1 to Belgium.\n\nThat is the whole story of team squash. A tie is three matches and you need two. One star win is not enough. The men have used four players so far: Veer Chotrani, Ramit Tandon, Velavan Senthilkumar and Abhay Singh. All four are unbeaten.\n\nThe last 16 is on Wednesday and the finals are on 19 December. India's men finished fifth in 2024 and are seeded fifth this time.\n\nCan they go higher? Tell us below.\n\nVia IANS (The Hawk, Nation Press), The Tribune, RevSportz, India Sports Hub and UNI.\n\n#KrayonSports #Squash #AnahatSingh #IndianSports #TeamIndia",
+ "sources": [
+  "https://revsportz.in/india-men-register-another-3-0-win-sweep-spain-at-world-squash-team-championships-2026/",
+  "https://www.thehawk.in/news/sports/indian-men-top-pool-e-to-qualify-for-world-squash-team-cships-knockouts",
+  "https://www.indiasportshub.com/articles/india-sweep-spain-3-0-to-top-group-e-and-enter-round-of-16-at-world-squash-team-championships-2026",
+  "https://www.tribuneindia.com/news/sports/india-begin-world-squash-team-championships-campaign-with-double-3-0-wins",
+  "https://www.indiasportshub.com/articles/anahat-singh-stuns-world-no-9-tinne-gilis-as-india-reach-knockout-stage-at-world-squash-team-championships",
+  "https://revsportz.in/world-squash-team-championships-belgium-edge-india-women-2-1-despite-anahat-singhs-winning-start/",
+  "https://www.nationpress.com/sports/anahat-stuns-gilis-as-india-women-make-last-16",
+  "https://www.uniindia.com/sports/sports-squash-india/278487"
+ ]
+}
