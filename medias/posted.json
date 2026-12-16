@@ -198,19 +198,43 @@
   "theme": "dark",
   "headline": "Get us a million followers.",
   "format": "carousel",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-14T17:55:00+05:30",
-  "published": null,
+  "published": "2026-12-15T04:39:40Z",
   "asset_sha": "cba87a3711fc4b5f50b9156cf483f44c2dd3464f",
-  "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_post_id": "6b20c449116c75075ce1a6ba",
+  "buffer_reel_id": "6b20c45456bbeac778075521",
+  "buffer_linkedin_id": "6b20c45f54d6a426ba9c1817",
   "topic": "Followers are reach, trust is the sale (influencer marketing for jewellery, wedding season); ASCI upfront disclosure",
   "reel_audio": "agency_music.py bed",
   "sources": [
    "https://www.ascionline.in/wp-content/uploads/2023/08/GUIDELINES-FOR-INFLUENCER-ADVERTISING-IN-DIGITAL-MEDIA.pdf",
    "https://www.ascionline.in/social/faqs/",
    "https://business-standard.com/article/companies/if-it-s-an-ad-disclose-it-upfront-asci-guidelines-for-digital-influencers-121022100884_1.html"
+  ],
+  "published_note": "Log corrected 2026-12-16 from Buffer: all three were sent on 15 Dec, about 10:09 am IST"
+ },
+ {
+  "slug": "2026-12-16-visitor-isnt-human",
+  "pillar": "moment",
+  "service": "website design and development",
+  "sector": "travel & tourism",
+  "theme": "light",
+  "headline": "Your next visitor isn't human.",
+  "format": "reel",
+  "look": "custom: colour-field story reel, an AI cursor shops two mock travel websites",
+  "moment": "Meta launched its Muse AI agent in India on 16 Dec 2026",
+  "status": "pending",
+  "created": "2026-12-16T17:00:00+05:30",
+  "published": null,
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "reel_audio": "agency_music.py bed",
+  "sources": [
+   "https://www.business-standard.com/technology/tech-news/meta-launches-muse-ai-agent-in-india-what-it-can-do-subscription-plans-126121600360_1.html",
+   "https://www.yahoo.com/news/articles/meta-launches-muse-ai-agent-053501151.html",
+   "https://thefederal.com/category/business/meta-muse-arrives-india-ai-agent-assistant-everyday-task-266370"
   ]
  }
 ]
