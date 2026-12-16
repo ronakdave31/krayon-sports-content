@@ -2822,7 +2822,7 @@
   "sport": "football",
   "headline": "3 assists. 1 goal. The pass before the red card. Cherki ran the whole night.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-16T04:15:14Z",
   "published": null,
   "media_id": null,
@@ -2837,7 +2837,32 @@
    "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
    "https://www.si.com/soccer/carabao-cup-quarterfinals-predictions-2026-27"
   ],
-  "note": "Reel live https://www.instagram.com/reel/Dg_uWQuhWEH/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22105c9bcbd76a046b5d6e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Fifth goal described only as deflected: Man City and 101 Great Goals give a Gillesphey own goal, Sky gives Semenyo. Fixed: orphans on slides 4 and 5, 'his own goal' label on slide 2.",
+  "note": "Reel live https://www.instagram.com/reel/Dg_uWQuhWEH/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22105c9bcbd76a046b5d6e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Fifth goal described only as deflected: Man City and 101 Great Goals give a Gillesphey own goal, Sky gives Semenyo. Fixed: orphans on slides 4 and 5, 'his own goal' label on slide 2. Carousel expired by the 2026-12-16 1:40 pm IST run (never sent; reel was live).",
   "reel_published": "2026-12-16T04:18:31Z"
+ },
+ {
+  "slug": "2026-12-16-pm-eighteen-of-28",
+  "series": 140,
+  "sport": "business",
+  "headline": "Sold for Rs 28 crore. Pathirana will get Rs 18 crore of it.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-16T08:20:47Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [
+   "@mumbaiindians"
+  ],
+  "sources": [
+   "https://africa.espn.com/cricket/story/_/id/50796221/ipl-auction-2027-kkr-buy-ben-stokes-inr-14-crore",
+   "https://kiosknews.app/article/204bcc20e2c00d92",
+   "https://www.newsbytesapp.com/news/sports/matheesha-pathirana-s-ipl-2027-earnings-explained/story",
+   "https://www.cricketnews.com/en/cricket/news/mi-matheesha-pathirana-wont-receive-full-auction-amount-who-gets-remaining/26b8fa2dc555cbaf8b42d62c",
+   "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-sold-unsold-players-list-big-buys-live-streaming-126121600285_1.html",
+   "https://www.nationpress.com/sports/mi-buy-pathirana-for-record-indian-rupee28-crore",
+   "https://sundayguardianlive.com/sports/ipl-2027-auction-updates-matheesha-pathirana-sets-ipl-world-record-mumbai-indians-28-crore-deal-breaks-rishabh-pants-mark-full-list-of-top10-costliest-players-latest-cricket-news-ipl-auction-live-336861/"
+  ],
+  "note": ""
  }
 ]

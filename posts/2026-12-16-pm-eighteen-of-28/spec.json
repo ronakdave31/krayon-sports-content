@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-16-pm-eighteen-of-28",
+ "tag": "SPORTS BUSINESS",
+ "sport": "business",
+ "series": "140 / THE BREAKDOWN",
+ "slides": [
+  {"type": "hero", "kicker": "IPL 2027 AUCTION · GOA", "grey": "Sold for\nRs 28 crore.", "white": "Pathirana will get\nRs 18 crore of it.",
+   "sub": "Mumbai Indians just made him the most expensive player in IPL auction history.",
+   "facts": [["Rs 28 cr", "what MI bid"], ["Rs 18 cr", "the most he can be paid"]]},
+  {"type": "stat", "kicker": "THE GAP", "big": "Rs 10 cr", "body": "Mumbai spend it.\nPathirana never gets it.", "note": "It goes to the BCCI's player welfare fund. All Rs 28 crore still comes out of MI's purse."},
+  {"type": "bars", "kicker": "RS CRORE, AT AUCTION", "title": "Top five IPL buys",
+   "rows": [["Pathirana", "MI, 2027", 28, "28.00"], ["Pant", "LSG, 2025", 27, "27.00"], ["S Iyer", "PBKS, 2025", 26.75, "26.75"], ["Green", "KKR, 2026", 25.2, "25.20"], ["Starc", "KKR, 2024", 24.75, "24.75"]],
+   "highlight_first": true, "note": "Green's pay was capped at 18 too"},
+  {"type": "text", "kicker": "WHY THE CAP EXISTS", "title": "The overseas\npay cap",
+   "bullets": ["At a mini-auction, an overseas player's pay stops at the top retention price or the top mega-auction bid, whichever is lower.", "Right now that is Rs 18 crore.", "The aim: stop stars skipping the mega auction to cash in at a smaller one."]},
+  {"type": "text", "kicker": "THE GAMBLE", "title": "Eight balls\nlast season",
+   "bullets": ["KKR paid Rs 18 crore for him in IPL 2026. He played one match.", "Hamstring surgery in June. No match since.", "Punjab and Delhi both bid past Rs 20 crore."],
+   "question": "Is he worth Rs 28 crore?"}
+ ],
+ "concept": "Everyone will post the Rs 28 crore. This post is about the number behind it. The hero sets the price in grey and the pay in white, so the eye lands on the Rs 18 crore. Slide 2 turns the missing Rs 10 crore into one giant figure. Slide 3 puts the bid on a ladder with the four buys it passed. Slide 4 is the why: the overseas pay cap in plain words. Slide 5 shows the risk Mumbai took, with eight balls bowled last season. Business gold key, type and shapes only, no photos and no logos.",
+ "caption": "Sold for Rs 28 crore. Matheesha Pathirana will get Rs 18 crore of it.\n\nMumbai Indians (@mumbaiindians) made the Sri Lankan fast bowler the most expensive player in IPL auction history in Goa today, going past Rishabh Pant's Rs 27 crore.\n\nSo where does the other Rs 10 crore go? To the BCCI's player welfare fund. At a mini-auction, an overseas player's pay stops at the top retention price or the top mega-auction bid, whichever is lower. Right now that is Rs 18 crore. The idea is to stop stars skipping the mega auction to cash in at a smaller one.\n\nMumbai get no discount. The full Rs 28 crore comes out of their purse. Cameron Green's Rs 25.20 crore deal with KKR last year worked the same way.\n\nIt is also a gamble. Pathirana bowled eight balls in IPL 2026, had hamstring surgery in June and has not played since.\n\nIs he worth Rs 28 crore? Tell us below.\n\nVia ESPN, Times of India, NewsBytes, Business Standard, Nation Press and The Sunday Guardian. Prices as of Wednesday afternoon, with the auction still on.\n\n#KrayonSports #IPLAuction #IPL2027 #Pathirana #MumbaiIndians",
+ "sources": [
+  "https://africa.espn.com/cricket/story/_/id/50796221/ipl-auction-2027-kkr-buy-ben-stokes-inr-14-crore",
+  "https://kiosknews.app/article/204bcc20e2c00d92",
+  "https://www.newsbytesapp.com/news/sports/matheesha-pathirana-s-ipl-2027-earnings-explained/story",
+  "https://www.cricketnews.com/en/cricket/news/mi-matheesha-pathirana-wont-receive-full-auction-amount-who-gets-remaining/26b8fa2dc555cbaf8b42d62c",
+  "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-sold-unsold-players-list-big-buys-live-streaming-126121600285_1.html",
+  "https://www.nationpress.com/sports/mi-buy-pathirana-for-record-indian-rupee28-crore",
+  "https://sundayguardianlive.com/sports/ipl-2027-auction-updates-matheesha-pathirana-sets-ipl-world-record-mumbai-indians-28-crore-deal-breaks-rishabh-pants-mark-full-list-of-top10-costliest-players-latest-cricket-news-ipl-auction-live-336861/"
+ ]
+}
