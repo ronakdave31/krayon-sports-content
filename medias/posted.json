@@ -224,17 +224,19 @@
   "format": "reel",
   "look": "custom: colour-field story reel, an AI cursor shops two mock travel websites",
   "moment": "Meta launched its Muse AI agent in India on 16 Dec 2026",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-16T17:00:00+05:30",
-  "published": null,
+  "published": "2026-12-16T18:00:55+05:30",
   "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_reel_id": "6b22845772d72990ef2f6a37",
+  "buffer_linkedin_id": "6b22846a72d72990ef2f8c54",
   "reel_audio": "agency_music.py bed",
   "sources": [
    "https://www.business-standard.com/technology/tech-news/meta-launches-muse-ai-agent-in-india-what-it-can-do-subscription-plans-126121600360_1.html",
    "https://www.yahoo.com/news/articles/meta-launches-muse-ai-agent-053501151.html",
    "https://thefederal.com/category/business/meta-muse-arrives-india-ai-agent-assistant-everyday-task-266370"
-  ]
+  ],
+  "asset_sha": "77df2975cb32fddfb850725477b13c36e66f304e",
+  "approved": "yes (Ronak, 2026-12-16)"
  }
 ]
