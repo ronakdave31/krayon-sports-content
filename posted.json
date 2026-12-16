@@ -2846,7 +2846,7 @@
   "sport": "business",
   "headline": "Sold for Rs 28 crore. Pathirana will get Rs 18 crore of it.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-16T08:20:47Z",
   "published": null,
   "media_id": null,
@@ -2863,7 +2863,31 @@
    "https://www.nationpress.com/sports/mi-buy-pathirana-for-record-indian-rupee28-crore",
    "https://sundayguardianlive.com/sports/ipl-2027-auction-updates-matheesha-pathirana-sets-ipl-world-record-mumbai-indians-28-crore-deal-breaks-rishabh-pants-mark-full-list-of-top10-costliest-players-latest-cricket-news-ipl-auction-live-336861/"
   ],
-  "note": "Reel live https://www.instagram.com/reel/DhAKZe7h0lu/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b2249ef77bda9e315607c05). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. @mumbaiindians verified on mumbaiindians.com; Pathirana's handle not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: MI's remaining purse (Rs 2.25 vs 5.25 crore in different sources), the bids at which CSK and PBKS dropped out (sources differ). Surplus Rs 10 crore: ESPN says it goes to the IPL, four other pages say the BCCI's player welfare fund (used). Auction was still running at posting. Fixed: title orphans on slides 3 and 4 and in the reel, bullet orphans on slide 5.",
+  "note": "Reel live https://www.instagram.com/reel/DhAKZe7h0lu/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b2249ef77bda9e315607c05). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. @mumbaiindians verified on mumbaiindians.com; Pathirana's handle not confirmed, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: MI's remaining purse (Rs 2.25 vs 5.25 crore in different sources), the bids at which CSK and PBKS dropped out (sources differ). Surplus Rs 10 crore: ESPN says it goes to the IPL, four other pages say the BCCI's player welfare fund (used). Auction was still running at posting. Fixed: title orphans on slides 3 and 4 and in the reel, bullet orphans on slide 5. Carousel expired by the 2026-12-16 5:40 pm IST run (never sent; reel was live).",
   "reel_published": "2026-12-16T08:22:17Z"
+ },
+ {
+  "slug": "2026-12-16-pm-same-player-30-lakh",
+  "series": 141,
+  "sport": "cricket",
+  "headline": "Last year CSK paid Rs 14.2 crore for him. Today he cost Rs 30 lakh.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-16T12:20:57Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.crictracker.com/cricket-news/ipl-2027-auction-csk-buy-prashant-veer-back-for-just-30-lakh-following-1420-crore-release-9747/",
+   "https://www.mykhel.com/cricket/ipl-2027-auction-prashant-veer-takes-97-89-pay-cut-to-rejoin-csk-462015.html",
+   "https://khanlist.com/story/prashant-veer-returns-to-csk-after-98-per-cent-pay-cut-rs-6be14090",
+   "https://icecric.news/prashant-veer-ipl-auction-2027/",
+   "https://www.business-standard.com/cricket/ipl/ipl-2027-siddharth-joon-most-expensive-uncapped-player-lsg-rs-19-75-crore-126121600748_1.html",
+   "https://www.thehawk.in/news/sports/cricket/ipl-2027-auction-joon-yeswanth-hit-jackpot-as-lsg-srh-splurge-hugely-on-uncapped-talent",
+   "https://khelnow.com/cricket/who-is-siddharth-joon-ipl-2027-auction-202612",
+   "https://www.crictracker.com/cricket-news/who-is-siddharth-joon-all-you-need-to-know-about-lsgs-1975-crore-ipl-2027-auction-buy-0845/"
+  ],
+  "note": ""
  }
 ]
