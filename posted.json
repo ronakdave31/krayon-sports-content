@@ -2797,7 +2797,7 @@
   "sport": "indian",
   "headline": "18 games played. 18 games won. India's squash men are perfect so far.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-15T17:19:20Z",
   "published": null,
   "media_id": null,
@@ -2813,7 +2813,30 @@
    "https://www.nationpress.com/sports/anahat-stuns-gilis-as-india-women-make-last-16",
    "https://www.uniindia.com/sports/sports-squash-india/278487"
   ],
-  "note": "Reel live https://www.instagram.com/reel/Dg-jalXOlOS/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b2176b2e759330798168739). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Anahat Singh's handle not confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Game counts computed from match scores (men 18-0; women 15 of 21). Left out: men's last-16 opponent (UNI says South Africa, RevSportz says Germany), Abhay and Anahat rankings (single source). Fixed: title orphans on slides 4 and 5, name split on slide 3, slide 2 chart now shows share of games won.",
+  "note": "Reel live https://www.instagram.com/reel/Dg-jalXOlOS/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b2176b2e759330798168739). Carousel HELD (pending): recent Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Anahat Singh's handle not confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Game counts computed from match scores (men 18-0; women 15 of 21). Left out: men's last-16 opponent (UNI says South Africa, RevSportz says Germany), Abhay and Anahat rankings (single source). Fixed: title orphans on slides 4 and 5, name split on slide 3, slide 2 chart now shows share of games won. Carousel expired by the 2026-12-16 9:40 am IST run (never sent; reel was live).",
   "reel_published": "2026-12-15T17:22:10Z"
+ },
+ {
+  "slug": "2026-12-16-am-cherki-ran-it",
+  "series": 139,
+  "sport": "football",
+  "headline": "3 assists. 1 goal. The pass before the red card. Cherki ran the whole night.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-16T04:15:14Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [
+   "@mancity"
+  ],
+  "sources": [
+   "https://www.mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953",
+   "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals",
+   "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals/",
+   "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
+   "https://www.si.com/soccer/carabao-cup-quarterfinals-predictions-2026-27"
+  ],
+  "note": "Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Fifth goal described only as deflected: Man City and 101 Great Goals give a Gillesphey own goal, Sky gives Semenyo. Fixed: orphans on slides 4 and 5, 'his own goal' label on slide 2."
  }
 ]

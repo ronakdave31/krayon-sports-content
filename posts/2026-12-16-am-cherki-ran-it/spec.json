@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-16-am-cherki-ran-it",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "139 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CARABAO CUP · QUARTER-FINAL",
+   "grey": "3 assists. 1 goal.\nThe pass before\nthe red card.",
+   "white": "Cherki ran the\nwhole night.",
+   "sub": "Man City beat Bradford 5-0 and are in the semi-finals.",
+   "facts": [
+    [
+     "5-0",
+     "Man City v Bradford"
+    ],
+    [
+     "7'",
+     "Bradford down to 10"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "MAN CITY 5-0 BRADFORD",
+   "title": "When the goals came",
+   "rows": [
+    [
+     "O'Reilly",
+     "Cherki corner",
+     3,
+     "3'"
+    ],
+    [
+     "Lewis",
+     "Cherki assist",
+     33,
+     "33'"
+    ],
+    [
+     "Ait-Nouri",
+     "Cherki assist",
+     47,
+     "47'"
+    ],
+    [
+     "Cherki",
+     "curled finish",
+     51,
+     "51'"
+    ],
+    [
+     "Fifth goal",
+     "deflected shot",
+     53,
+     "53'"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Bars show the minute of each goal"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE BURST",
+   "big": "6 min",
+   "body": "Three goals between the 47th\nand the 53rd minute.",
+   "note": "It was 2-0 at half-time"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT WAS OVER EARLY",
+   "title": "Seven minutes\ndecided it",
+   "bullets": [
+    "3': Cherki's corner, O'Reilly scores. 1-0.",
+    "7': Cherki plays Semenyo through. Pennington brings him down. Red card.",
+    "League One Bradford played on with 10 men."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "Three places left",
+   "bullets": [
+    "Wednesday: Liverpool v Bournemouth",
+    "Wednesday: Crystal Palace v Sunderland",
+    "Thursday: Fleetwood v Everton, then the draw"
+   ],
+   "question": "Who can stop the holders?"
+  }
+ ],
+ "concept": "The scoreline says 5-0 but the story is one player, so the hero stacks Rayan Cherki's night like a receipt: three assists, one goal and the pass that led to the red card. Slide 2 turns the five goals into a minute-by-minute ladder, with his part in each one written next to the name. Slide 3 isolates the burst after half-time in one giant number. Slide 4 is the why: a corner and a through ball inside seven minutes settled the tie. Slide 5 looks ahead to the three places still open. Football green key, type and shapes only, no photos and no logos.",
+ "caption": "3 assists. 1 goal. And the pass that led to the red card. Rayan Cherki ran the whole night.\n\nMan City (@mancity) beat Bradford City 5-0 on Tuesday to reach the Carabao Cup semi-finals.\n\nWhy was it over so early? Cherki's corner brought Nico O'Reilly's goal in the 3rd minute. In the 7th he put Antoine Semenyo through and Matthew Pennington brought him down. Red card. Bradford, a League One side, played the rest with 10 men.\n\nRico Lewis made it 2-0 before the break. Then came three goals in six minutes: Rayan Ait-Nouri on 47, Cherki himself on 51 and a deflected fifth on 53.\n\nCity are the holders. Liverpool v Bournemouth and Crystal Palace v Sunderland are on Wednesday. Fleetwood v Everton is on Thursday, followed by the semi-final draw.\n\nWho can stop City? Tell us below.\n\nVia Man City, Sky Sports, 101 Great Goals and Sports Illustrated.\n\n#KrayonSports #CarabaoCup #ManCity #Cherki #Football",
+ "sources": [
+  "https://www.mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953",
+  "https://www.skysports.com/football/news/13624192/man-city-5-0-bradford-enzo-marescas-side-ease-into-carabao-cup-semi-finals",
+  "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals/",
+  "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
+  "https://www.si.com/soccer/carabao-cup-quarterfinals-predictions-2026-27"
+ ]
+}
