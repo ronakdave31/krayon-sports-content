@@ -1,4 +1,4 @@
-# Krayon Medias: daily post runbook
+# Krayon Medias: post runbook (3 posts a week + moment watch)
 
 Instructions for each scheduled run. Every run is a fresh session: read this file fully first.
 This kit lives in the `medias/` folder of the repo `ronakdave31/krayon-sports-content`
@@ -13,11 +13,44 @@ Image host: this repo. Public URL of a file:
 `https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/<commit-sha>/medias/posts/<slug>/<file>`
 (always the commit SHA from `git rev-parse HEAD` after pushing, never `main`).
 
-## Look: the @krayon_medias house style (never the Krayon Sports theme)
+## Variety first: it must NOT look like a template (Ronak, 2026-12-16)
 
-Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` (posts) and
-`render_agency_motion.py` (reel, the motion-graphics format). Never use the old text-animation
-`render_agency_reel.py`, and never the Krayon Sports renderers, news ticker, progress bar or music.
+Ronak: "don't keep same format for posts, carousel and reels. Create variety of content and creatives. It shouldn't
+look like a template, not compulsory every time to use single or carousel like we are doing now."
+Until 2026-12-14 every post was the same 6-slide carousel + motion reel. That stops now. For every post decide
+two things fresh, and make both different from the last 2 posts in `posted.json` (`format` and `look` keys):
+
+**1. The format (what gets published)**, pick the one that suits the idea best:
+| `format` | Instagram | LinkedIn | Good for |
+|---|---|---|---|
+| `single` | one image post | the same image | a first principle, a festival greeting, a bold poster, a meme-style joke |
+| `carousel` | 3-8 slides | carousel.pdf | a playbook, checklist, before/after, myth vs truth, a breakdown |
+| `reel` | reel only (shared to feed) | the video | a story with motion: a transformation, a POV skit in text, a countdown, a process |
+| `single+reel` / `carousel+reel` | both | the image or PDF | only when the idea genuinely works in both; not by default |
+Reels are not compulsory with every post any more, and carousels are not the default. Across any 3 posts aim to
+use at least 2 different formats, and no more than 2 carousels in a row.
+
+**2. The look (how it's designed)**, design for the idea, don't fill a template:
+- `template`: `render_agency.py` (+ `render_agency_motion.py` for a reel). Fine sometimes, at most 1 post in 3.
+- `custom`: design the creative from scratch as HTML/CSS/SVG and render it with `render_html.py` (stills or
+  video, see its docstring). Ideas: a giant-type poster on a full coral/blue/violet field; an editorial magazine
+  page; a mock UI drawn in code (phone screen, Google results, a website hero, an Instagram grid, a WhatsApp
+  chat, a checkout); a product or packaging mock drawn in SVG; a receipt, ticket, boarding pass, menu, notepad,
+  sticky notes, a calendar, a map; a "spot the difference"; a quiz/poll card; a flowchart; a big single statistic;
+  a word-search or crossword; a swipe-to-reveal carousel where one picture runs across slides; kinetic typography
+  or a scene animation for reels.
+- Keep it recognisably Krayon without repeating the same layout: brand colours (ink #0E0E0E, paper #F2F0EA,
+  coral #FF5436, blue #3D63FF, violet #7C3AED), Bricolage + DM Mono fonts, the `krayon.` logo small somewhere and
+  krayonmedias.com. Concentric arcs, the eyebrow label and the two-colour headline are optional, not required.
+- Store `"format"` and `"look"` (plus a few words, e.g. "custom: boarding-pass carousel") in posted.json.
+Before sending the preview, compare your slides side by side with the last two posts: if it looks like the same
+template with new words, redesign it.
+
+## The template look (render_agency.py), when you use it
+
+Use `render_agency.py` (posts) and `render_agency_motion.py` (reel, the motion-graphics format) for template-look
+posts. Never use the old text-animation `render_agency_reel.py`, and never the Krayon Sports renderers, news ticker,
+progress bar or music.
 
 - Background near-black `#0E0E0E` or paper `#F2F0EA`. Alternate dark and light between posts so the grid
   reads as a pattern; inside a carousel, mixing both is fine.
@@ -28,7 +61,8 @@ Match the live grid at instagram.com/krayon_medias. Use ONLY `render_agency.py` 
 - One short body line, then ONE visual idea: bullets, steps, chat (client POV), compare, stat, swatches, receipt.
 - `krayon.` logo bottom-left, krayonmedias.com bottom-right. No emoji inside slides (the fonts can't draw them);
   emoji are fine in captions.
-- Reels: **motion graphics, not just text animation** (Ronak, 2026-12-11: "keep this format for all schedules").
+- Template reels: **motion graphics, not just text animation** (Ronak, 2026-12-11). Custom reels made with
+  `render_html.py video` are equally welcome (Ronak, 2026-12-16: vary the formats).
   `render_agency_motion.py` turns each slide into a visual scene drawn in code: chat -> a phone with typing dots
   and messages popping in; compare -> two cards sliding in (before/myth pairs get crossed out and ticked);
   bullets -> checklist cards that tick; steps -> a timeline; stat -> a count-up; the last slide (no visual) ->
@@ -51,20 +85,45 @@ Every post must have an idea, not just information. Ronak wants the concept with
 - **Festivals**: a warm greeting with a clever design idea (like "Our kind of rangoli." or "The flute is hollow.")
 Write the post as Krayon talking to founders and marketing heads: confident, warm, a little witty.
 
-## Peak posting time (changes every day)
+## Schedule: NOT every day (Ronak, 2026-12-16: "don't post everyday")
 
-Each weekday has its own scheduled run, about 75 minutes before that day's peak time, so Ronak can approve before it.
+**Regular post days: Monday, Wednesday and Friday** (3 posts a week). On these days the run always prepares a post.
+**Moment-watch days: Tuesday, Thursday and Saturday.** These runs post ONLY if there is a real moment (see
+"Moment marketing" below). If there is none, they end quietly: no post, no message, no push notification.
+Sunday has no run. Each run starts about 75 minutes before that day's peak time, so Ronak can approve before it.
 Publish at the peak time below (IST), not when the run starts:
 
-| Day | Peak time (IST) | Why |
-|---|---|---|
-| Mon | 7:00 pm | Indian audiences peak in the evening; Monday's strongest hour is around 7 pm |
-| Tue | 12:30 pm | Midweek lunch scroll, also a good LinkedIn slot |
-| Wed | 6:00 pm | Wednesday is the strongest day; 6 pm is one of its top slots |
-| Thu | 9:00 am | Thursday morning is a top Instagram slot and LinkedIn's work-morning peak |
-| Fri | 11:00 am | Friday afternoons drop off, so go late morning |
-| Sat | 7:30 pm | Weekend audiences scroll in the evening |
-| Sun | 8:30 pm | Sunday 8-10 pm catches people preparing for the week |
+| Day | Run type | Peak time (IST) | Why |
+|---|---|---|---|
+| Mon | regular post | 7:00 pm | Indian audiences peak in the evening; Monday's strongest hour is around 7 pm |
+| Tue | moment watch | 12:30 pm | Midweek lunch scroll, also a good LinkedIn slot |
+| Wed | regular post | 6:00 pm | Wednesday is the strongest day; 6 pm is one of its top slots |
+| Thu | moment watch | 9:00 am | Thursday morning is a top Instagram slot and LinkedIn's work-morning peak |
+| Fri | regular post | 11:00 am | Friday afternoons drop off, so go late morning |
+| Sat | moment watch | 7:30 pm | Weekend audiences scroll in the evening |
+
+Never publish more than one Krayon Medias post bundle on the same day, and at most 5 a week in total
+(3 regular + at most 2 moments). If a moment falls on a Sunday, the Saturday run covers it (greet a day early, or
+schedule nothing and mention it to Ronak in Monday's preview).
+
+## Moment marketing and festivals (Ronak, 2026-12-16: "keep an eye on moment marketing and festives")
+
+Every run (regular and watch) first scans for moments for today and the next 2 days:
+- **Festivals and observances** across India (Diwali, Holi, Eid, Christmas, Pongal/Sankranti/Lohri, Onam, Navratri,
+  Ganesh Chaturthi, Raksha Bandhan, Independence Day, Republic Day, New Year and so on), checked on 2 sources (e.g.
+  https://krayonmedias.com/indian-festival-calendar-2027 plus a calendar site).
+- **Marketing days** that fit our services or sectors: World Photography Day, World Social Media Day, Women's Day,
+  Valentine's Day, Black Friday, Teachers' Day, World Health Day, Mother's/Father's Day, Pantone Colour of the Year
+  and similar.
+- **Live moments** from the last 48 hours that brands everywhere are talking about: a big cricket win, a viral ad
+  or brand campaign, a platform change (an Instagram or LinkedIn feature launch, an outage), a big product launch, an
+  awards show. Search news ("trending marketing India", "viral ad campaign", "Instagram new feature" etc.) and open
+  at least 2 pages that confirm it.
+Is it worth a post? Only if Krayon has a genuine, useful angle tied to a service or sector (what brands can learn,
+how a restaurant/D2C/real-estate brand could use it, a clever design idea) and it is not sensitive (no tragedies,
+deaths, politics, religious disputes, disasters, legal cases). A big festival or national day is always worth a warm,
+clever greeting. On a regular day a moment replaces the planned topic; on a watch day it is the only reason to post.
+Use `pillar: "moment"` (or `"festival"`) and still store the matching `service` and `sector`.
 
 If Ronak approves before the peak time, wait (sleep in short steps) and publish at the peak time.
 If he approves after it, publish right away. If Instagram Insights later show a better time for @krayon_medias,
@@ -72,10 +131,12 @@ Ronak can change this table and the run times.
 
 ## Hard rules
 
-- **Reels use the motion-graphics format** (Ronak, 2026-12-11): always `render_agency_motion.py`, never the old
-  `render_agency_reel.py`, even if an older scheduled task prompt names it: this decision is newer.
-- **Reels HAVE music** (Ronak, 2026-12-08: "also add music sound in reels"). Always render the reel WITH the original
-  `agency_music.py` bed (`render_agency_motion.py` without `--silent`), even if the scheduled task prompt says reels are
+- **Vary the format and the look** (Ronak, 2026-12-16), see "Variety first" above. This replaces the 2026-12-11 note
+  "keep this format for all schedules": a reel is no longer required with every post. When a template reel is made,
+  it uses `render_agency_motion.py`, never the old `render_agency_reel.py`.
+- **Not every day** (Ronak, 2026-12-16): regular posts Mon/Wed/Fri; Tue/Thu/Sat only for real moments.
+- **Reels HAVE music** (Ronak, 2026-12-08: "also add music sound in reels"). Whenever a reel is made, render it WITH the
+  original `agency_music.py` bed (`render_agency_motion.py` or `render_html.py video`, both without `--silent`), even if the scheduled task prompt says reels are
   silent or "never add music": this decision is newer. Still never licensed or trending tracks.
 - **No YouTube package** (Ronak, 2026-12-08): no yt-thumbnail.jpg, no youtube.md, no "For YouTube" section, even if
   the scheduled task prompt asks for one.
@@ -128,24 +189,22 @@ fashion & jewellery (/branding-for-jewellery) · lifestyle & retail (/branding-f
 (/branding-for-travel-tourism) · fitness & sports (/branding-for-fitness-sports) · D2C & e-commerce
 (/branding-for-d2c-ecommerce) · renewable energy & clean tech (/branding-for-renewable-energy)
 
-Pillar by weekday (IST), unless the festival override applies:
+Pillar by day (IST), unless a moment or festival takes over (see "Moment marketing"):
 
 | Day | Pillar (`pillar` key) | What it is |
 |---|---|---|
 | Mon | `service` | Service spotlight: one service, the problem it solves, what good looks like |
-| Tue | `sector` | Sector playbook: what one sector gets wrong or right in branding/marketing, and the fix |
 | Wed | `combo` | Service x sector: e.g. packaging for FMCG, reels for restaurants, websites for real estate |
-| Thu | `service` | A different service: client POV, myth vs truth or before/after thinking |
-| Fri | `sector` | A different sector playbook |
-| Sat | `festival` if one is within 3 days, else `combo` | Festival idea tied to a sector or service |
-| Sun | `service` | First principle about one service ("Your logo is not your brand.") |
+| Fri | `sector` | Sector playbook: what one sector gets wrong or right in branding/marketing, and the fix |
+| Tue/Thu/Sat | `moment` or `festival` only | Nothing to post unless a real moment is today or within 2 days |
 
 Rotation: read `posted.json` and pick the service and the sector used least recently (store `service` and
 `sector` on every entry). Never repeat the same service two posts in a row or a sector within 2 weeks.
 
-**Festival override (any day):** if a major Indian festival or big marketing day is today or tomorrow, make a
+**Festival override (any run):** if a major Indian festival or big marketing day is today or tomorrow, make a
 `festival` post, and tie it to a sector or service (e.g. Diwali packaging for FMCG, Christmas menus for restaurants).
 Check the date on 2 sources (e.g. https://krayonmedias.com/indian-festival-calendar-2027 plus a calendar site).
+Don't greet the same festival twice.
 
 Topic rules:
 - Speak to founders and marketing heads in that sector, in their language, about their real problems.
@@ -159,11 +218,14 @@ Topic rules:
 
 ## 3. Shape the post
 
-- 3-6 slides is the default (cover, 1-4 idea slides, last slide asks a question or gives the takeaway).
-  A single slide is fine for a first-principle post or a festival greeting.
-- Spec format is documented at the top of `render_agency.py`. Set `"pillar"` (service|sector|combo|festival) plus `"service"` and `"sector"` keys and
-  `"theme"` (dark|light, opposite of the last post in posted.json). Add an `"art"` key to every slide for the reel
-  (see the look section; the slides ignore it).
+- First choose the format and the look (see "Variety first"). Write one line on why that format fits the idea.
+- Carousels: 3-8 slides. Single: one strong image, no filler. Reel only: 8-40 s, a clear first 2 seconds.
+- Template look: the spec format is documented at the top of `render_agency.py`. Set `"pillar"`
+  (service|sector|combo|festival|moment) plus `"service"` and `"sector"` keys and `"theme"` (dark|light, opposite of
+  the last post). For a template reel add an `"art"` key to every slide (see the template look section).
+- Custom look: write `posts/<slug>/design.html` (stills) and/or `posts/<slug>/motion.html` (reel) and render with
+  `render_html.py`. Still write a `spec.json` holding the metadata (`slug`, `pillar`, `service`, `sector`, `format`,
+  `look`, `concept`, `caption`, `linkedin`, `sources`), just without `slides`.
 - Slug: `YYYY-MM-DD-short-topic`. Folder: `posts/<slug>/`. Put `concept`, `caption`, `linkedin` and `sources` in the spec.
 - **Instagram caption**: hook (first 5 words matter) · 2-4 short lines · one question · 4-6 hashtags, always
   `#KrayonMedias`. Under 2,000 characters.
@@ -171,13 +233,16 @@ Topic rules:
   a question, 3 hashtags incl. `#KrayonMedias`. Under 1,300 characters. Also save it as `posts/<slug>/linkedin.md`.
 
 ```bash
-python3 render_agency.py posts/<slug>/spec.json
+python3 render_agency.py posts/<slug>/spec.json                       # template look
+python3 render_html.py stills posts/<slug>/design.html                # custom look (slide-1.jpg ...)
 ```
-Open `preview.jpg` and every slide with the Read tool. Fix any WARNING, or anything cramped, overlapping, cut off
+Open every slide (and `preview.jpg` for the template) with the Read tool. Fix any WARNING, or anything cramped, overlapping, cut off
 or too empty, by editing text and re-rendering.
 
-## 4. Reel and LinkedIn PDF (YouTube package DISCONTINUED)
+## 4. Reel (only if the format includes one) and LinkedIn PDF (only for carousels). YouTube package DISCONTINUED
 
+Custom reel: `python3 render_html.py video posts/<slug>/motion.html --seconds <8-40> --seed <any number>`.
+Template reel:
 ```bash
 python3 render_agency_motion.py posts/<slug>/spec.json --frames 3,9,15     # quick stills: reel-frame-<t>.jpg (delete after checking)
 python3 render_agency_motion.py posts/<slug>/spec.json    # reel.mp4 + reel-cover.jpg (1080x1920, motion graphics, original music, ~1 min)
@@ -200,12 +265,14 @@ curl -sI https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/$SH
 Add the entry to `medias/posted.json` with `"status": "pending"`, commit and push.
 
 Send Ronak (SendUserMessage + SendUserFile, then a short push notification):
-- the slides, reel.mp4, reel-cover.jpg
+- the slides and/or reel.mp4 + reel-cover.jpg (whatever the format has)
+- the format and look you chose, in one line (e.g. "Single poster, custom look: a fake boarding pass")
+- for a moment post: what the moment is and why it's worth posting
 - the concept
 - the Instagram caption and the LinkedIn text, exactly as they will be posted
 - the sources (if any)
-- "Reply **yes** to publish to Instagram and LinkedIn, or **instagram only**, **linkedin only**, **post only**,
-  **reel only**, or tell me what to change."
+- "Reply **yes** to publish to Instagram and LinkedIn, or **instagram only**, **linkedin only**, or tell me what to
+  change." (add **post only** / **reel only** only when the bundle has both)
 Say in the message what time it will go live (today's peak time). Then wait for his reply in this run. If he asks for changes: edit, re-render, re-push, show again.
 
 ## 6. Publish (only after Ronak's reply, at today's peak time) with the Buffer connector
@@ -223,9 +290,11 @@ peak time). Asset URLs must be the commit-SHA raw.githubusercontent.com links (p
   `metadata.instagram = {"type": "post", "shouldShareToFeed": true}`, `text` = Instagram caption.
 - Instagram single slide: the same with one image.
 - Instagram reel: `assets` = `[{"video": {"url": <reel.mp4>, "metadata": {"thumbnailOffset": 1500}}}]`,
-  `metadata.instagram = {"type": "reel", "shouldShareToFeed": false}`, same caption.
+  `metadata.instagram = {"type": "reel", "shouldShareToFeed": false}` when it goes with a post; `"shouldShareToFeed": true`
+  when the format is `reel` alone. Same caption.
 - LinkedIn carousel: `assets` = `[{"document": {"url": <carousel.pdf>, "title": <short title>, "thumbnailUrl": <slide-1.jpg>}}]`,
-  `text` = LinkedIn text. Single slide: one image asset instead.
+  `text` = LinkedIn text. Single: one image asset. Reel only: the video asset `[{"video": {"url": <reel.mp4>}}]`.
+- If `upload_asset` says the connector needs more permissions, ignore it: the asset `url` field still works.
 After each call, check the returned post status with `get_post` (sent or sending is fine; error = tell Ronak the
 exact message and do not retry blindly). Never call create_post twice for the same item: if unsure, `list_posts`
 for that channel first.
@@ -237,7 +306,8 @@ Then set `status` to `published`, store the Buffer post ids and times, commit an
 ## posted.json entry
 
 ```json
-{"slug": "...", "pillar": "service|sector|combo|festival", "service": "...", "sector": "...", "theme": "dark|light", "headline": "...", "format": "single|carousel",
+{"slug": "...", "pillar": "service|sector|combo|festival|moment", "service": "...", "sector": "...", "theme": "dark|light", "headline": "...", "format": "single|carousel|reel|single+reel|carousel+reel",
+ "look": "template | custom: <few words>", "moment": "what the moment was, or null",
  "status": "pending|published|expired|rejected", "created": "ISO time", "published": "ISO time or null",
  "buffer_post_id": null, "buffer_reel_id": null, "buffer_linkedin_id": null, "sources": ["..."]}
 ```
