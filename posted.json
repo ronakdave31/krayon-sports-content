@@ -2889,5 +2889,33 @@
    "https://www.crictracker.com/cricket-news/who-is-siddharth-joon-all-you-need-to-know-about-lsgs-1975-crore-ipl-2027-auction-buy-0845/"
   ],
   "note": "Nothing published. The Buffer create_post call for the reel was blocked by the session's auto mode permission check (no Buffer post was created, not retried). Video uploaded as Buffer asset 6b228234b85cad24c95e8352 (reusable), thumbnailOffset 8800. Carousel HELD: earlier Buffer carousels flagged by Instagram as 'potential spam'. Waiting for Ronak's yes. New angle on the auction after 140 (different players). No tags: CSK and LSG Instagram handles not confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Left out: Joon's strike rate (Business Standard 244.11, others 204.38), LSG's purse (47.45 vs 50.85 crore), DC's last bid (19 vs 19.5 crore), whether rivals bid for Veer (sources differ). Auction was still running at last check. Fixed: ball mark overlapping text on slides 1 and 2, orphans on slide 4 and in the reel. Expired by the 2026-12-16 10:40 pm IST run (never sent)."
+ },
+ {
+  "slug": "2026-12-16-pm-rohit-179",
+  "series": 142,
+  "sport": "cricket",
+  "headline": "Sunday: Rohit 116. India lost. Today: Rohit 179. India won.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-16T17:24:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b22c99cf904783f66776195",
+  "reel_published": "2026-12-16T17:27:32Z",
+  "tags": [
+   "@indiancricketteam",
+   "@officialslc"
+  ],
+  "sources": [
+   "https://newsable.asianetnews.com/sports/rohit-sharma-hits-179-as-india-defeats-sri-lanka-by-96-runs-today-articleshow-pdmss6y",
+   "https://english.publictv.in/ind-vs-sl-1st-odi-rohits-179-siraj-bumrahs-heroics-help-india-level-series-beat-sri-lanka-by-96-runs/",
+   "https://www.nationpress.com/sports/rohits-179-helps-india-level-odi-series",
+   "https://crickettimes.com/2026/12/ind-vs-sl-fans-react-as-india-survive-dunith-wellalage-scare-after-rohit-sharmas-century-in-2nd-odi/",
+   "https://www.crictracker.com/cricket-news/rohit-sharma-scores-150-against-sri-lanka-to-extend-his-own-odi-record-in-bengaluru-2119/",
+   "https://english.dainikjagranmpcg.com/sports/rohit-sharma-scores-179-creates-odi-record-against-sri-lanka/article-51807",
+   "https://www.ap7am.com/en/141571/2nd-odi-record-breaking-rohit-slams-179-as-india-post-3978-against-sri-lanka",
+   "https://www.uniindia.com/sports/sports-second-odi-wellalage-hasaranga-record/279731"
+  ],
+  "note": "Result follow-up to 130 (new match, 2nd ODI). Reel live https://www.instagram.com/reel/DhBIxgspnTM/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22c99020db06fdcddefd83). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Rohit's handle only seen on third-party trackers, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: India's 100th ODI win over Sri Lanka (pages word it unclearly), oldest batter to 150 (single source), top-five seventh-wicket stand claim (single source). Nation Press queries the 142 stand against its own 166/6; Asianet, Public TV and UNI all give 142 and 140/6 to 282 fits. Fixed: line breaks on slides 1 and 2, reel bullet and question orphans."
  }
 ]
