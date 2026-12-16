@@ -2826,7 +2826,7 @@
   "created": "2026-12-16T04:15:14Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b22106539263067903ef3e2",
   "tags": [
    "@mancity"
   ],
@@ -2837,6 +2837,7 @@
    "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215958575.html",
    "https://www.si.com/soccer/carabao-cup-quarterfinals-predictions-2026-27"
   ],
-  "note": "Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Fifth goal described only as deflected: Man City and 101 Great Goals give a Gillesphey own goal, Sky gives Semenyo. Fixed: orphans on slides 4 and 5, 'his own goal' label on slide 2."
+  "note": "Reel live https://www.instagram.com/reel/Dg_uWQuhWEH/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22105c9bcbd76a046b5d6e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Fifth goal described only as deflected: Man City and 101 Great Goals give a Gillesphey own goal, Sky gives Semenyo. Fixed: orphans on slides 4 and 5, 'his own goal' label on slide 2.",
+  "reel_published": "2026-12-16T04:18:31Z"
  }
 ]
