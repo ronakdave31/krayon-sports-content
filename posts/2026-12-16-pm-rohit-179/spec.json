@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-16-pm-rohit-179",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "142 / THE BREAKDOWN",
+ "slides": [
+  {"type": "hero", "kicker": "CRICKET · 2ND ODI, BENGALURU",
+   "grey": "Sunday: Rohit 116.\nIndia lost.",
+   "white": "Today: Rohit 179.\nIndia won.",
+   "sub": "India beat Sri Lanka by 96 runs.\nThe series is 1-1 with one match left.",
+   "facts": [["397/8", "India in 50 overs"], ["301", "Sri Lanka, all out"]]},
+  {"type": "stat", "kicker": "ROHIT'S 150s", "big": "9",
+   "body": "ODI scores of 150 or more.\nNo batter has made as many.",
+   "note": "David Warner is next with 7.\nToday: 179 off 122 balls with 11 sixes."},
+  {"type": "stat", "kicker": "WHAT CHANGED SINCE SUNDAY", "big": "140/6",
+   "body": "Sri Lanka after 22.3 overs.\nOn Sunday they lost only four wickets in the whole chase.",
+   "note": "Siraj took 3/83 and Bumrah 2/37."},
+  {"type": "bars", "kicker": "TOP SCORES TODAY", "title": "Rohit made 179.\nNext best was 94.",
+   "rows": [["Rohit", "India, 122 balls", 179, "179"],
+            ["Wellalage", "Sri Lanka, 65 balls", 94, "94"],
+            ["Kishan", "India, 46 balls", 64, "64"],
+            ["Hasaranga", "Sri Lanka, 39 balls", 58, "58"]],
+   "highlight_first": true, "note": "Runs scored, 2nd ODI, 16 December"},
+  {"type": "text", "kicker": "INDIA STILL HAD A SCARE", "title": "142 for the\nseventh wicket",
+   "bullets": ["Hasaranga helped take it from 140/6 to 282.",
+               "Wellalage's fifty came in 26 balls. He made 94.",
+               "The series is 1-1. The decider is in Ahmedabad."],
+   "question": "Who wins the decider on Saturday?"}
+ ],
+ "concept": "Same man, two matches, opposite endings. The hero is a before and after: Sunday in grey (Rohit 116, India lost) and today in white (Rohit 179, India won), with the two totals underneath. Slide 2 gives the record one giant number, 9. Slide 3 answers the why: 140/6, because on Sunday Sri Lanka lost only four wickets in the whole chase. Slide 4 is a bar race where Rohit's 179 runs away from everyone else in the match. Slide 5 credits the 142-run stand that scared India and sets up Saturday's decider. Cricket blue key, type and shapes only: no player photos, no board logos.",
+ "caption": "Rohit 116 on Sunday. India lost. Rohit 179 today. India won.\n\nIndia (@indiancricketteam) made 397/8 in Bengaluru and beat Sri Lanka (@officialslc) by 96 runs. Rohit's 179 came off 122 balls. It is his ninth ODI score of 150 or more. Nobody has made as many.\n\nWhat changed? Wickets. On Sunday Sri Lanka lost only four in the whole chase. Today they were 140/6 after 22.3 overs.\n\nIt was not easy though. Dunith Wellalage (94) and Wanindu Hasaranga (58) added 142 for the seventh wicket before Sri Lanka were all out for 301.\n\nThe series is 1-1. The decider is on Saturday in Ahmedabad. Who takes it? Tell us below.\n\nVia Asianet Newsable, Public TV, CricTracker, Cricket Times and Nation Press.\n\n#KrayonSports #INDvSL #RohitSharma #TeamIndia #ODICricket",
+ "sources": [
+  "https://newsable.asianetnews.com/sports/rohit-sharma-hits-179-as-india-defeats-sri-lanka-by-96-runs-today-articleshow-pdmss6y",
+  "https://english.publictv.in/ind-vs-sl-1st-odi-rohits-179-siraj-bumrahs-heroics-help-india-level-series-beat-sri-lanka-by-96-runs/",
+  "https://www.nationpress.com/sports/rohits-179-helps-india-level-odi-series",
+  "https://crickettimes.com/2026/12/ind-vs-sl-fans-react-as-india-survive-dunith-wellalage-scare-after-rohit-sharmas-century-in-2nd-odi/",
+  "https://www.crictracker.com/cricket-news/rohit-sharma-scores-150-against-sri-lanka-to-extend-his-own-odi-record-in-bengaluru-2119/",
+  "https://english.dainikjagranmpcg.com/sports/rohit-sharma-scores-179-creates-odi-record-against-sri-lanka/article-51807",
+  "https://www.ap7am.com/en/141571/2nd-odi-record-breaking-rohit-slams-179-as-india-post-3978-against-sri-lanka",
+  "https://www.uniindia.com/sports/sports-second-odi-wellalage-hasaranga-record/279731"
+ ]
+}
