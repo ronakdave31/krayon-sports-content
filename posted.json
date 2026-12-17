@@ -2950,7 +2950,7 @@
   "sport": "football",
   "headline": "991 goals. Or is it 990? One header splits Ronaldo's count.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-17T08:21:06Z",
   "published": null,
   "media_id": null,
@@ -2967,6 +2967,31 @@
    "https://macro.markets/blog/cristiano-ronaldo-goals",
    "https://bolavip.com/en/soccer/cristiano-ronaldos-remaining-2026-schedule-as-he-chases-1000-goals"
   ],
-  "note": "Nothing published. The Buffer create_post call for the reel was blocked by the session's auto mode permission check (not retried). Video uploaded as Buffer asset 6b239b7fa1932889a0356b99 (reusable), thumbnailOffset 8800. Carousel HELD: earlier Buffer carousels flagged by Instagram as 'potential spam'. Waiting for Ronak's yes. 991 (Saudi league, ESPN) v 990 (Opta) is the story itself, both printed. No tags: Ronaldo and Al Nassr handles not confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Left out: headed-goals record (sources differ on equalled v broken), SAFF ruling detail (single reporter)."
+  "note": "Nothing published. The Buffer create_post call for the reel was blocked by the session's auto mode permission check (not retried). Video uploaded as Buffer asset 6b239b7fa1932889a0356b99 (reusable), thumbnailOffset 8800. Carousel HELD: earlier Buffer carousels flagged by Instagram as 'potential spam'. Waiting for Ronak's yes. 991 (Saudi league, ESPN) v 990 (Opta) is the story itself, both printed. No tags: Ronaldo and Al Nassr handles not confirmed on an official page. YouTube package discontinued per Ronak (2026-12-08). Left out: headed-goals record (sources differ on equalled v broken), SAFF ruling detail (single reporter). Expired by the 2026-12-17 5:40 pm IST run (never sent)."
+ },
+ {
+  "slug": "2026-12-17-pm-one-voice-75-wins",
+  "series": 145,
+  "sport": "f1",
+  "headline": "75 wins. Four titles. One voice on the radio. On July 1, he joins McLaren.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-17T12:21:01Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+   "https://www.skysports.com/f1/news/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
+   "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/",
+   "https://gpfans.com/en/f1-news/1094339/f1-gianpiero-lambiase-max-verstappen-radio-squabble-red-bull",
+   "https://racingnews365.com/max-verstappen-achieved-a-special-first-with-his-75th-f1-win-last-weekend",
+   "https://www.formula1.com/en/latest/article/who-is-tom-hart-meet-the-man-set-to-replace-gp-as-max-verstappens-race-engineer-at-red-bull.4U1Zq3JUB2gujP5OoTMW1Z",
+   "https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/",
+   "https://www.autosport.com/f1/news/lambiases-move-to-mclaren-makes-sense-but-red-bull-faces-another-big-hole-to-fill/10811749/",
+   "https://www.formula1.com/en/latest/article/mclaren-announce-signing-of-will-courtenay-from-red-bull-as-new-sporting.1ax9nGwvPrLnlJlupxTNSp"
+  ],
+  "note": ""
  }
 ]
