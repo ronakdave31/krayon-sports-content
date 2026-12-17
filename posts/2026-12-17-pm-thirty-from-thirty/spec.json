@@ -1,0 +1,90 @@
+{
+ "slug": "2026-12-17-pm-thirty-from-thirty",
+ "tag": "SQUASH",
+ "sport": "indian",
+ "series": "146 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SQUASH · WORLD TEAM CHAMPIONSHIPS",
+   "grey": "30 games played.\n30 games won.",
+   "white": "A first semi-final for India's men.",
+   "sub": "A first medal at the event is now guaranteed.",
+   "facts": [
+    [
+     "2-0",
+     "beat Switzerland, Thursday"
+    ],
+    [
+     "France",
+     "next, in Friday's semi-final"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "INDIA'S MEN, TIE BY TIE",
+   "title": "Games won.\nNone lost.",
+   "rows": [
+    [
+     "Kuwait",
+     "pool stage",
+     9,
+     "9-0"
+    ],
+    [
+     "Spain",
+     "pool stage",
+     9,
+     "9-0"
+    ],
+    [
+     "Germany",
+     "last 16",
+     6,
+     "6-0"
+    ],
+    [
+     "Switzerland",
+     "quarter-final",
+     6,
+     "6-0"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Knockout ties stopped once India had two wins"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT STAYED PERFECT",
+   "big": "4 of 4",
+   "body": "Abhay Singh won all four knockout games that went past 10-10.",
+   "note": "15-13, 12-10, 12-10 and 12-10"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT HAPPENS NEXT",
+   "title": "France stopped\nIndia last time",
+   "bullets": [
+    "2024 quarter-final: France won 2-0",
+    "Victor Crouin beat Abhay Singh in straight games",
+    "Crouin is in the France squad again"
+   ],
+   "question": "Can India get past France this time?"
+  }
+ ],
+ "concept": "This picks up our 18 from 18 post and lets the same device grow: two matching lines, 30 played and 30 won, before the headline turns the number into history. Slide 2 stacks the four ties as bars, every one with a zero beside it. Slide 3 breaks the illusion that it was easy, with one giant 4 of 4 for the games Abhay Singh won past 10-10. Slide 4 gives the story its opponent: France, the team that knocked India out in 2024. Orange Indian sports key, type and shapes only, no photos and no logos.",
+ "caption": "30 games played. 30 games won. India's squash men are in their first World Team Championships semi-final.\n\nThey beat Switzerland 2-0 in Cheongju, South Korea, on Thursday. Ramit Tandon beat Nicolas Mueller 11-7, 11-5, 11-8. Abhay Singh beat Dimitri Steinmann 12-10, 12-10, 11-4. That guarantees India a first medal at this event. Their best before this was fifth in 2024.\n\nThe perfect record looks easy. It wasn't. In the two knockout ties Abhay had four games go past 10-10 and won every one: 15-13, 12-10, 12-10 and 12-10. Lose a couple of those and this is a different story.\n\nNext is France on Friday. In the 2024 quarter-final France beat India 2-0 and Victor Crouin beat Abhay in straight games. Crouin is in the France squad again.\n\nCan India get past them this time? Tell us below.\n\nVia The Times of India, RevSportz, The Bridge, The Tribune, Nation Press, IANS, Olympics.com and the European Squash Federation.\n\n#KrayonSports #Squash #AbhaySingh #RamitTandon #IndianSports #TeamIndia",
+ "sources": [
+  "https://kiosknews.app/article/7fd492a4ac3c9412",
+  "https://revsportz.in/indian-men-create-history-reach-maiden-world-squash-team-championships-semi-finals/",
+  "https://thebridge.in/squash/india-maiden-semifinals-world-team-championships-58719",
+  "https://www.nationpress.com/sports/india-men-reach-first-world-squash-semis",
+  "https://www.tribuneindia.com/news/sports/india-men-storm-into-world-squash-team-championships-quarter-finals-women-bow-out/amp/?utm=relatedarticles",
+  "https://revsportz.in/india-men-register-another-3-0-win-sweep-spain-at-world-squash-team-championships-2026/",
+  "https://www.thehawk.in/news/sports/indian-men-top-pool-e-to-qualify-for-world-squash-team-cships-knockouts",
+  "https://olympics.com/en/news/world-squash-team-championships-2024-india-campaign-ends",
+  "https://worldteamsquash.com/2024-day-four/",
+  "https://europeansquash.com/world-squash-team-championships-2026-europe-preview/"
+ ]
+}

@@ -2975,7 +2975,7 @@
   "sport": "f1",
   "headline": "75 wins. Four titles. One voice on the radio. On July 1, he joins McLaren.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-17T12:21:01Z",
   "published": null,
   "media_id": null,
@@ -2992,6 +2992,32 @@
    "https://www.autosport.com/f1/news/lambiases-move-to-mclaren-makes-sense-but-red-bull-faces-another-big-hole-to-fill/10811749/",
    "https://www.formula1.com/en/latest/article/mclaren-announce-signing-of-will-courtenay-from-red-bull-as-new-sporting.1ax9nGwvPrLnlJlupxTNSp"
   ],
-  "note": "Reel live https://www.instagram.com/reel/DhDKpWVioTu/ (Buffer shareNow, shared to feed, sent 2026-12-17T12:22:21Z, thumbnailOffset 8800; video asset 6b23d3b5657abedc1adaa8fe). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: McLaren, Red Bull and Verstappen handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Wins together: 75 of 76 (GPFans; RacingNews365 and F1.com confirm win 75, Las Vegas 2026, was with Tom Hart; RaceFans confirms 76 career wins). PaddockNews24 and evo India print 76 together, which counts Las Vegas by mistake. Left out: Hamilton-Bonnington record (83 vs 84), Qatar 2026 result with Hart (sources differ), claims he will become team principal (denied). Fixed: comet touching the headline on the reel cover, slide 3 title wording, reel bullet orphan on scene 5."
+  "note": "Reel live https://www.instagram.com/reel/DhDKpWVioTu/ (Buffer shareNow, shared to feed, sent 2026-12-17T12:22:21Z, thumbnailOffset 8800; video asset 6b23d3b5657abedc1adaa8fe). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: McLaren, Red Bull and Verstappen handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Wins together: 75 of 76 (GPFans; RacingNews365 and F1.com confirm win 75, Las Vegas 2026, was with Tom Hart; RaceFans confirms 76 career wins). PaddockNews24 and evo India print 76 together, which counts Las Vegas by mistake. Left out: Hamilton-Bonnington record (83 vs 84), Qatar 2026 result with Hart (sources differ), claims he will become team principal (denied). Fixed: comet touching the headline on the reel cover, slide 3 title wording, reel bullet orphan on scene 5. Carousel expired by the next run (2026-12-17 10:40 pm IST): stale pending posts are never published."
+ },
+ {
+  "slug": "2026-12-17-pm-thirty-from-thirty",
+  "series": 146,
+  "sport": "indian",
+  "headline": "30 games played. 30 games won. A first semi-final for India's men.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-17T17:24:40Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://kiosknews.app/article/7fd492a4ac3c9412",
+   "https://revsportz.in/indian-men-create-history-reach-maiden-world-squash-team-championships-semi-finals/",
+   "https://thebridge.in/squash/india-maiden-semifinals-world-team-championships-58719",
+   "https://www.nationpress.com/sports/india-men-reach-first-world-squash-semis",
+   "https://www.tribuneindia.com/news/sports/india-men-storm-into-world-squash-team-championships-quarter-finals-women-bow-out/amp/?utm=relatedarticles",
+   "https://revsportz.in/india-men-register-another-3-0-win-sweep-spain-at-world-squash-team-championships-2026/",
+   "https://www.thehawk.in/news/sports/indian-men-top-pool-e-to-qualify-for-world-squash-team-cships-knockouts",
+   "https://olympics.com/en/news/world-squash-team-championships-2024-india-campaign-ends",
+   "https://worldteamsquash.com/2024-day-four/",
+   "https://europeansquash.com/world-squash-team-championships-2026-europe-preview/"
+  ],
+  "note": ""
  }
 ]
