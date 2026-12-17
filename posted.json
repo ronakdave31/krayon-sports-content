@@ -2896,7 +2896,7 @@
   "sport": "cricket",
   "headline": "Sunday: Rohit 116. India lost. Today: Rohit 179. India won.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-16T17:24:00Z",
   "published": null,
   "media_id": null,
@@ -2916,6 +2916,6 @@
    "https://www.ap7am.com/en/141571/2nd-odi-record-breaking-rohit-slams-179-as-india-post-3978-against-sri-lanka",
    "https://www.uniindia.com/sports/sports-second-odi-wellalage-hasaranga-record/279731"
   ],
-  "note": "Result follow-up to 130 (new match, 2nd ODI). Reel live https://www.instagram.com/reel/DhBIxgspnTM/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22c99020db06fdcddefd83). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Rohit's handle only seen on third-party trackers, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: India's 100th ODI win over Sri Lanka (pages word it unclearly), oldest batter to 150 (single source), top-five seventh-wicket stand claim (single source). Nation Press queries the 142 stand against its own 166/6; Asianet, Public TV and UNI all give 142 and 140/6 to 282 fits. Fixed: line breaks on slides 1 and 2, reel bullet and question orphans."
+  "note": "Result follow-up to 130 (new match, 2nd ODI). Reel live https://www.instagram.com/reel/DhBIxgspnTM/ (Buffer shareNow, shared to feed, thumbnailOffset 8800; video asset 6b22c99020db06fdcddefd83). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Rohit's handle only seen on third-party trackers, left out. YouTube package discontinued per Ronak (2026-12-08). Left out: India's 100th ODI win over Sri Lanka (pages word it unclearly), oldest batter to 150 (single source), top-five seventh-wicket stand claim (single source). Nation Press queries the 142 stand against its own 166/6; Asianet, Public TV and UNI all give 142 and 140/6 to 282 fits. Fixed: line breaks on slides 1 and 2, reel bullet and question orphans. Carousel expired by the 2026-12-17 9:40 am IST run (never sent; reel was live)."
  }
 ]
