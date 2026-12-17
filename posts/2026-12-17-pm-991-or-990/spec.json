@@ -1,0 +1,106 @@
+{
+ "slug": "2026-12-17-pm-991-or-990",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "144 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CRISTIANO RONALDO · THE ROAD TO 1,000",
+   "grey": "991 goals.\nOr is it 990?",
+   "white": "One header splits\nRonaldo's count.",
+   "sub": "He scored twice on Wednesday.\nAl Nassr beat Al Fayha 4-2.",
+   "facts": [
+    [
+     "9",
+     "to go, says the Saudi league"
+    ],
+    [
+     "10",
+     "to go, says Opta"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE DISPUTED GOAL",
+   "title": "One free-kick.\nTwo verdicts.",
+   "bullets": [
+    "23 October: Joao Felix swings it in v Al Faisaly.",
+    "Ronaldo goes up for the header. The ball goes in.",
+    "Saudi league: Ronaldo's goal.",
+    "Opta: an own goal by Andrei Girotto."
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHERE THE 991 CAME FROM",
+   "title": "Nearly half came\nfor Real Madrid",
+   "rows": [
+    [
+     "Real Madrid",
+     "2009-2018",
+     450,
+     "450"
+    ],
+    [
+     "Portugal",
+     "2003-2026",
+     146,
+     "146"
+    ],
+    [
+     "Man United",
+     "two spells",
+     145,
+     "145"
+    ],
+    [
+     "Al Nassr",
+     "since 2023",
+     144,
+     "144"
+    ],
+    [
+     "Juventus",
+     "2018-2021",
+     101,
+     "101"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Plus 5 for Sporting. Includes the disputed goal."
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY IT FEELS CLOSE",
+   "big": "9 in 7",
+   "body": "League goals in his last seven league games, at the age of 41.",
+   "note": "He has 13 in the league this season.\nIvan Toney leads with 20."
+  },
+  {
+   "type": "text",
+   "kicker": "SO WHEN DOES IT HAPPEN?",
+   "title": "Most likely\nin 2027",
+   "bullets": [
+    "Al Nassr have three games left this year at most.",
+    "Sunday: Al Kholood in the Super Cup semi-final.",
+    "Sky Sports' estimate: about 12 more games."
+   ],
+   "question": "Is it 991 or 990 for you?"
+  }
+ ],
+ "concept": "The whole post hangs on one goal. The hero puts both totals side by side in grey, 991 or 990, then gives the reason in white: one header. The two facts underneath turn the argument into a countdown, 9 to go or 10 to go, depending on who is counting. Slide 2 shows the free-kick as two verdicts. Slide 3 is a bar race of where the goals came from, with Real Madrid far ahead. Slide 4 is the form line, 9 in 7. Slide 5 answers the question fans ask: when. Football green key, type and shapes only: no player photos, no club logos.",
+ "caption": "991 goals or 990? It depends on who is counting.\n\nCristiano Ronaldo scored twice on Wednesday as Al Nassr beat Al Fayha 4-2. The Saudi Pro League's count puts him on 991 career goals. Opta's has him on 990.\n\nThe gap is one header. On 23 October, Joao Felix swung in a free-kick against Al Faisaly. Ronaldo went up for it and the ball went in. The league gave him the goal. Opta called it an own goal by defender Andrei Girotto.\n\nSo he needs nine more for 1,000. Or ten.\n\nWhy does it feel close? He has nine league goals in his last seven league games. But Al Nassr have three games left this year at most, so 2027 looks far more likely. Sky Sports works it out at about 12 more games.\n\nWas it his goal? Tell us below.\n\nVia Sky Sports, ESPN, World Soccer Talk, Goal, Asianet Newsable and Bolavip.\n\n#KrayonSports #CristianoRonaldo #CR7 #AlNassr #Football",
+ "sources": [
+  "https://www.skysports.com/football/news/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
+  "https://www.espn.in/football/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league",
+  "https://worldsoccertalk.com/news/cristiano-ronaldos-1000-goal-chase-takes-major-twist-as-saudi-pro-league-officials-rule-on-al-faisaly-strike/",
+  "https://worldsoccertalk.com/news/video-cristiano-ronaldo-scores-a-brace-for-al-nassr-vs-al-fayha-to-reach-991-career-goals/",
+  "https://newsable.asianetnews.com/sports/ronaldo-nears-1000-goals-after-scoring-brace-in-al-nassr-victory-articleshow-1hzgd35",
+  "https://goal.com/en-sa/news/ange-postecoglou-hails-cristiano-ronaldo-al-nassr-al-fayha/blt3e1a59b871611f17",
+  "https://thesportscast.net/2026/12/16/how-many-goals-does-ronaldo-have/",
+  "https://macro.markets/blog/cristiano-ronaldo-goals",
+  "https://bolavip.com/en/soccer/cristiano-ronaldos-remaining-2026-schedule-as-he-chases-1000-goals"
+ ]
+}
