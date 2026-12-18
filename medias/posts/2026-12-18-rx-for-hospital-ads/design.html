@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+.slide{background:var(--blue)}
+.pad{position:absolute;left:96px;top:112px;width:888px;height:1120px;background:#FBFAF6;transform:rotate(-2.2deg);
+  box-shadow:0 30px 60px rgba(0,0,0,.28),0 4px 0 #e4e1d8;border-radius:6px;overflow:hidden}
+.pad:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(#FBFAF6 0 57px,#dfe6f7 57px 59px);top:470px;opacity:.9}
+.clip{position:absolute;left:50%;top:84px;transform:translateX(-50%) rotate(-2.2deg);width:260px;height:70px;background:var(--ink);border-radius:14px;z-index:3}
+.clip:after{content:"";position:absolute;left:95px;top:-26px;width:70px;height:40px;border:10px solid var(--ink);border-bottom:none;border-radius:30px 30px 0 0}
+.head{position:relative;padding:76px 64px 24px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:flex-end}
+.head .t{font-weight:700;font-size:40px;letter-spacing:-.5px;color:var(--ink)}
+.head .t small{display:block;font-family:'DM Mono';font-weight:400;font-size:18px;letter-spacing:2px;color:var(--muted);margin-top:6px}
+.head .cross{width:62px;height:62px;position:relative}
+.head .cross:before,.head .cross:after{content:"";position:absolute;background:var(--coral);border-radius:4px}
+.head .cross:before{left:21px;top:0;width:20px;height:62px}.head .cross:after{top:21px;left:0;height:20px;width:62px}
+.fields{position:relative;padding:22px 64px 0;font-family:'DM Mono';font-size:20px;color:var(--muted);letter-spacing:1px}
+.f{display:flex;gap:14px;align-items:baseline;border-bottom:2px dashed #cfcbc0;padding:14px 0}
+.f b{font-family:'Bricolage';font-weight:700;color:var(--blue);font-size:30px;letter-spacing:0}
+.dx b{color:var(--coral)}
+.rx{position:relative;padding:30px 64px 0;display:flex;align-items:flex-start}
+.rx .sym{font-family:'Bricolage';font-weight:700;font-size:96px;color:var(--ink);line-height:1;margin-right:28px;flex:none}
+.rx h1{font-weight:700;font-size:60px;line-height:1.0;letter-spacing:-1.5px;color:var(--ink);margin:6px 0 0}
+.rx h1 span{color:var(--coral)}
+ol{position:relative;clear:both;margin:30px 0 0;padding:0 64px 0 64px;list-style:none;counter-reset:n}
+li{counter-increment:n;font-size:31px;line-height:59px;color:#1d2a6b;font-weight:400;padding-left:56px;position:relative}
+li:before{content:counter(n);position:absolute;left:0;top:12px;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-family:'DM Mono';font-size:20px;line-height:38px;text-align:center}
+li.stop{counter-increment:none}
+li.stop:before{content:"\00D7";background:var(--coral);font-size:28px}
+li i{font-style:normal;color:var(--coral);text-decoration:line-through;text-decoration-thickness:3px}
+.sig{position:absolute;right:64px;bottom:92px;text-align:right;font-family:'DM Mono';font-size:18px;color:var(--muted);letter-spacing:1px}
+.sig svg{display:block;margin-left:auto}
+.foot{position:absolute;left:64px;bottom:40px;font-family:'DM Mono';font-size:18px;color:var(--muted);letter-spacing:1.5px}
+.brand{position:absolute;left:96px;right:96px;bottom:26px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-family:'DM Mono';font-size:22px;letter-spacing:1px}
+.brand img{height:40px}
+</style></head><body>
+<section class="slide">
+  <div class="clip"></div>
+  <div class="pad">
+    <div class="head">
+      <div class="t">Prescription for hospital ads<small>KRAYON MEDIAS · SECTOR PLAYBOOK · HEALTHCARE</small></div>
+      <div class="cross"></div>
+    </div>
+    <div class="fields">
+      <div class="f">PATIENT <b>Your hospital's ad account</b></div>
+      <div class="f">SYMPTOM <b>Lots of clicks. Few booked visits.</b></div>
+      <div class="f dx">DIAGNOSIS <b>Ads describe the building, not the problem.</b></div>
+    </div>
+    <div class="rx">
+      <div class="sym">Rx</div>
+      <h1>Patients search<br>symptoms,<br><span>not specialities.</span></h1>
+    </div>
+    <ol>
+      <li class="stop"><i>"Multispeciality. State-of-the-art."</i></li>
+      <li>Use their words: "knee hurts on the stairs"</li>
+      <li>One question, one page, written by a doctor</li>
+      <li>Count booked consults, not clicks</li>
+    </ol>
+    <div class="sig">
+      <svg width="250" height="70" viewBox="0 0 250 70"><path d="M8 50 C30 10,48 10,44 44 S70 60,88 26 S112 8,118 40 S150 58,170 30 S205 20,240 40" fill="none" stroke="#3D63FF" stroke-width="4" stroke-linecap="round"/></svg>
+      THE KRAYON TEAM · REPEAT WEEKLY
+    </div>
+  </div>
+  <div class="brand"><img src="krayon-white.svg"><span>krayonmedias.com</span></div>
+</section>
+</body></html>
