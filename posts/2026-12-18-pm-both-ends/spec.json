@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-18-pm-both-ends",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "149 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "ISL · MUMBAI CITY 2-2 MOHUN BAGAN",
+   "grey": "7th minute: he scores.\n9th minute: again.",
+   "white": "For the\nother team.",
+   "sub": "Mehtab Singh, against his old club Mumbai City.",
+   "facts": [
+    [
+     "7'",
+     "Goal for Bagan"
+    ],
+    [
+     "9'",
+     "Own goal"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW THE FOUR GOALS CAME",
+   "title": "Two minutes.\nBoth ends.",
+   "bullets": [
+    "7': Mehtab Singh scores after a corner. 1-0.",
+    "9': Majcen's shot goes in off Mehtab. 1-1.",
+    "24': Wilmar Jordan curls one in. Mumbai City 2-1.",
+    "61': Figueira levels it for Bagan. 2-2."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY MUMBAI CITY CELEBRATED A DRAW",
+   "big": "0",
+   "body": "points from Ashvir Singh Johal's\nfirst four games in charge.\nThis draw is his first.",
+   "note": "Mumbai City: 3 points from 9 games, still no win"
+  },
+  {
+   "type": "bars",
+   "kicker": "WHAT IT MEANS AT THE TOP",
+   "title": "20 points each",
+   "rows": [
+    [
+     "Bengaluru FC",
+     "8 played",
+     20,
+     "20 pts"
+    ],
+    [
+     "Mohun Bagan",
+     "10 played",
+     20,
+     "20 pts"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Bengaluru have two games in hand"
+  },
+  {
+   "type": "text",
+   "kicker": "YOUR CALL",
+   "title": "Who had the bigger night?",
+   "bullets": [
+    "Mehtab: a goal and an own goal in two minutes",
+    "Mumbai City: a first point after four straight losses",
+    "Bengaluru: 3-1 down, drew 3-3, still unbeaten"
+   ],
+   "question": "Tell us below."
+  }
+ ],
+ "concept": "Two minutes, both ends. The hero reads like a commentary line: two muted lines set up a player scoring twice in two minutes, then the white payoff 'For the other team.' lands the twist, with 7' and 9' as the fact pair. Slide 2 lays out all four goals as a minute-by-minute timeline so the chaos is easy to follow. Slide 3 is one big zero: the 'why' behind Mumbai City cheering a draw (no points in Johal's first four games). Slide 4 uses two equal bars to show the title race is level on points but not on games. Slide 5 ends on a vote between three bigger nights. Football green key, type and shapes only, no photos and no logos.",
+ "caption": "7th minute: he scores. 9th minute: again. For the other team.\n\nMohun Bagan defender Mehtab Singh had a strange night back at his old club. He put Bagan ahead after a half-cleared corner, then two minutes later a Luka Majcen shot deflected in off him to make it 1-1.\n\nWilmar Jordan curled Mumbai City in front before Miguel Figueira equalised on 61 minutes. Final score: 2-2.\n\nWhy did Mumbai City celebrate a draw? Under new coach Ashvir Singh Johal they had lost all four games. This was his first point. They still have no win in nine.\n\nThe draw also let Bengaluru FC back in. They came from 3-1 down to draw 3-3 with East Bengal and now sit level with Bagan on 20 points with two games in hand.\n\nWho had the bigger night: Mehtab, Mumbai City or Bengaluru? Tell us below.\n\nVia ESPN, SportsAdda, India.com, myKhel and Khel Now.\n\n#KrayonSports #ISL #IndianFootball #MumbaiCity #MohunBagan #Football",
+ "sources": [
+  "https://www.espn.com/football/story/_/id/50798427/isl-2026-27-matchweek-10-report-bengaluru-east-bengal-punjab-goa-mumbai-mohun-bagan-inter-kashi-chennaiyin-northeast-united-churchill-brothers-odisha",
+  "https://www.sportsadda.asia/football/news-football/mehtab-singh-scored-at-both-ends-against-his-old-club-and-mumbai-city-have-their-first-point-under-johal/",
+  "https://www.india.com/sports/football/mohun-bagan-hold-mumbai-city-fc-to-2-2-draw-move-to-top-of-isl-2026-27-table-8554348/",
+  "https://www.mykhel.com/football/isl-2026-27-mohun-bagan-held-by-mumbai-city-in-four-goal-thriller-mariners-go-top-of-isl-table-462263.html",
+  "https://khelnow.com/football/indian-football-isl-2026-27-updated-points-table-bengaluru-fc-vs-east-bengal"
+ ]
+}

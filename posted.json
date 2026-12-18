@@ -3049,7 +3049,7 @@
   "sport": "business",
   "headline": "2008: bought for $111.6 million. 2026: sold for $1.78 billion. RCB has new owners.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-18T08:12:00Z",
   "published": null,
   "media_id": null,
@@ -3066,6 +3066,26 @@
    "https://www.tbsnews.net/sports/rcb-rajasthan-royals-and-valuation-boom-how-ipls-latest-sales-pushed-league-global-sports",
    "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru"
   ],
-  "note": "Reel sent via Buffer shareNow (shared to feed, status sending at last check 2026-12-18T08:17Z, thumbnailOffset 8800; video asset 6b24ebe16101bd9cd01510f9). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: RCB Instagram handle not confirmed on an official page (royalchallengers.com unreachable from here). YouTube package discontinued per Ronak (2026-12-08). Rs 16,660 cr, four buyers and completion confirmed by Yahoo/TOI, CricTracker, Adgully, WOL, NewsBytes; $1.78 bn by Gulf News, TBS, Wikipedia; 2008 price $111.6 m by Wikipedia (citing ESPNcricinfo 2008) and TBS. 16x is our maths (15.95). Left out: Mallya, Rajasthan Royals $1.63 bn sale (single source opened), 'most-followed on Instagram' (2025 figures), 'third team to win back-to-back' (single source). Considered and dropped: Livingstone leaving the IPL for Karachi Kings (BCCI ban threats, Jansen legal action = controversy; theme already covered in 131). Fixed: slide 2 title orphan, slide 3 and 5 bullet orphans in slides and reel."
+  "note": "Reel sent via Buffer shareNow (shared to feed, status sending at last check 2026-12-18T08:17Z, thumbnailOffset 8800; video asset 6b24ebe16101bd9cd01510f9). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: RCB Instagram handle not confirmed on an official page (royalchallengers.com unreachable from here). YouTube package discontinued per Ronak (2026-12-08). Rs 16,660 cr, four buyers and completion confirmed by Yahoo/TOI, CricTracker, Adgully, WOL, NewsBytes; $1.78 bn by Gulf News, TBS, Wikipedia; 2008 price $111.6 m by Wikipedia (citing ESPNcricinfo 2008) and TBS. 16x is our maths (15.95). Left out: Mallya, Rajasthan Royals $1.63 bn sale (single source opened), 'most-followed on Instagram' (2025 figures), 'third team to win back-to-back' (single source). Considered and dropped: Livingstone leaving the IPL for Karachi Kings (BCCI ban threats, Jansen legal action = controversy; theme already covered in 131). Fixed: slide 2 title orphan, slide 3 and 5 bullet orphans in slides and reel. Carousel expired by the 2026-12-18 5:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-18-pm-both-ends",
+  "series": 149,
+  "sport": "football",
+  "headline": "7th minute: he scores. 9th minute: again. For the other team.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-18T12:45:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.espn.com/football/story/_/id/50798427/isl-2026-27-matchweek-10-report-bengaluru-east-bengal-punjab-goa-mumbai-mohun-bagan-inter-kashi-chennaiyin-northeast-united-churchill-brothers-odisha",
+   "https://www.sportsadda.asia/football/news-football/mehtab-singh-scored-at-both-ends-against-his-old-club-and-mumbai-city-have-their-first-point-under-johal/",
+   "https://www.india.com/sports/football/mohun-bagan-hold-mumbai-city-fc-to-2-2-draw-move-to-top-of-isl-2026-27-table-8554348/",
+   "https://www.mykhel.com/football/isl-2026-27-mohun-bagan-held-by-mumbai-city-in-four-goal-thriller-mariners-go-top-of-isl-table-462263.html",
+   "https://khelnow.com/football/indian-football-isl-2026-27-updated-points-table-bengaluru-fc-vs-east-bengal"
+  ]
  }
 ]
