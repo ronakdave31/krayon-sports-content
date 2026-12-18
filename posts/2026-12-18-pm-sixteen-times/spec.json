@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-18-pm-sixteen-times",
+ "tag": "SPORTS BUSINESS",
+ "sport": "business",
+ "series": "148 / THE DEAL",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "RCB · NEW OWNERS",
+   "grey": "2008: bought for\n$111.6 million.",
+   "white": "2026: sold for\n$1.78 billion.",
+   "sub": "The deal is done. A Birla-led group now owns the IPL and WPL champions.",
+   "facts": [
+    [
+     "16x",
+     "in 18 years"
+    ],
+    [
+     "Rs 16,660 cr",
+     "the 2026 price"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "US$ PAID FOR RCB",
+   "title": "18 years apart",
+   "rows": [
+    [
+     "2026",
+     "Birla-led group",
+     1780,
+     "$1.78 bn"
+    ],
+    [
+     "2008",
+     "first IPL auction",
+     111.6,
+     "$111.6 m"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "About 16 times the 2008 price"
+  },
+  {
+   "type": "text",
+   "kicker": "WHO BOUGHT IT",
+   "title": "Four buyers.\nOne team.",
+   "bullets": [
+    "Aditya Birla Group, The Times of India Group, Bolt Ventures and Blackstone.",
+    "They own 100% of both teams: IPL and WPL.",
+    "Aryaman Birla is the new chairman."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHY SO MUCH",
+   "title": "Four titles in\nthree seasons",
+   "bullets": [
+    "WPL champions in 2024 and 2026.",
+    "IPL champions in 2025 and 2026.",
+    "Before 2025: 17 IPL seasons, no title."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE TIMELINE",
+   "title": "Nine months\nto close",
+   "bullets": [
+    "March 24: United Spirits signs the sale.",
+    "Then the wait for approvals, including the BCCI's.",
+    "Dec 17: done, a day after the auction."
+   ],
+   "question": "Was $1.78 billion a fair price?"
+  }
+ ],
+ "concept": "Everyone will post the Rs 16,660 crore. We put it next to the first price tag. The hero sets 2008 in grey and 2026 in white, so the eye lands on the jump. Slide 2 draws both prices as bars on one scale: the 2008 bar is a sliver against the 2026 one, which is the whole story in one picture. Slide 3 names the four buyers, slide 4 is the why (four titles in three seasons after a 17-season wait) and slide 5 the nine-month road to closing, ending on a question. Business gold key, type and shapes only, no photos and no logos.",
+ "caption": "2008: bought for $111.6 million. 2026: sold for $1.78 billion.\n\nThe sale of Royal Challengers Bengaluru is now complete. A group led by the Aditya Birla Group with The Times of India Group, Bolt Ventures and Blackstone owns 100% of the men's IPL team and the WPL team. The price: Rs 16,660 crore.\n\nWhy so much? RCB have won four titles in three seasons: the WPL in 2024 and 2026 and the IPL in 2025 and 2026. Before 2025 the men's team had waited 17 seasons for its first IPL title.\n\nThe sale was signed in March and closed on Thursday after approvals, including the BCCI's. Aryaman Birla is the new chairman.\n\nThat is about 16 times the 2008 price, in 18 years.\n\nWas $1.78 billion a fair price? Tell us below.\n\nVia Yahoo Sports, CricTracker, Adgully, Gulf News, TBS News and Wikipedia. The 16x is our maths.\n\n#KrayonSports #RCB #IPL #WPL #SportsBusiness",
+ "sources": [
+  "https://sports.yahoo.com/general/articles/rcb-enters-era-owners-complete-230700939.html",
+  "https://www.crictracker.com/cricket-news/rcb-officially-changes-hands-as-aditya-birla-group-led-consortium-completes-takeover-2565/",
+  "https://www.adgully.com/post/25223/rcb-completes-rs-16660-crore-ownership-transfer-ahead-of-ipl-2027",
+  "https://www.wol.com/2026/12/17/ipl-2027-rcbs-ownership-change-completed-after-bcci-approval/",
+  "https://www.newsbytesapp.com/news/sports/bcci-approval-obtained-for-rcb-takeover/story",
+  "https://gulfnews.com/sport/cricket/ipl/royal-challengers-bengaluru-sold-for-178-billion-1.500485300",
+  "https://www.tbsnews.net/sports/rcb-rajasthan-royals-and-valuation-boom-how-ipls-latest-sales-pushed-league-global-sports",
+  "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru"
+ ]
+}
