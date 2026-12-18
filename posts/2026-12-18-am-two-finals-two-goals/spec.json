@@ -1,0 +1,98 @@
+{
+ "slug": "2026-12-18-am-two-finals-two-goals",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "147 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INTERCONTINENTAL CUP · FINAL",
+   "grey": "July: World Cup final.\nDecember: club final.",
+   "white": "Ferran Torres\nscored in both.",
+   "sub": "PSG beat Mamelodi Sundowns 2-0 in Doha.",
+   "facts": [
+    [
+     "106'",
+     "Spain 1-0 Argentina"
+    ],
+    [
+     "44'",
+     "PSG 2-0 Sundowns"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE TWO GOALS",
+   "title": "One player.\nTwo finals.",
+   "bullets": [
+    "July 19, New Jersey: 106th minute, extra time. Spain beat 10-man Argentina 1-0.",
+    "December 16, Doha: 44th minute. Nuno Mendes sets it up and Ferran taps in. PSG lead 1-0."
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "SINCE MOVING TO PARIS",
+   "big": "10",
+   "body": "goals in 21 games for PSG\nsince joining from Barcelona\nin the summer.",
+   "note": "All competitions"
+  },
+  {
+   "type": "bars",
+   "kicker": "PSG 2-0 SUNDOWNS",
+   "title": "How one-sided it was",
+   "rows": [
+    [
+     "Shots",
+     "PSG",
+     21,
+     "21"
+    ],
+    [
+     "Shots",
+     "Sundowns",
+     2,
+     "2"
+    ],
+    [
+     "On target",
+     "PSG",
+     6,
+     "6"
+    ],
+    [
+     "On target",
+     "Sundowns",
+     1,
+     "1"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Sub Ndjantou, 19, made it 2-0 on 87 minutes"
+  },
+  {
+   "type": "text",
+   "kicker": "PSG IN 2026",
+   "title": "Trophy number five",
+   "bullets": [
+    "Trophée des Champions (January)",
+    "Ligue 1",
+    "Champions League",
+    "UEFA Super Cup",
+    "Intercontinental Cup, their second in a row"
+   ],
+   "question": "Can anyone stop PSG in 2027?"
+  }
+ ],
+ "concept": "One man, two finals, one calendar year. The hero sets July against December in two short muted lines and lands the payoff in white, with the two goal minutes (106' and 44') as the fact pair. Slide 2 puts the two goals side by side like a timeline. Slide 3 is one big number for his PSG form since leaving Barcelona. Slide 4 shows how lopsided the final was with shots and shots on target as bars. Slide 5 zooms out to PSG's five trophies of 2026 and ends on the question. Football green key, type and shapes only, no photos and no logos.",
+ "caption": "July: the World Cup final. December: the club final. Ferran Torres scored in both.\n\nPSG beat Mamelodi Sundowns 2-0 in Doha on Wednesday to keep the FIFA Intercontinental Cup.\n\nFerran opened the scoring in the 44th minute after Nuno Mendes set it up. Five months earlier his 106th-minute goal won Spain the World Cup against 10-man Argentina.\n\n19-year-old sub Quentin Ndjantou made it 2-0 on 87 minutes. PSG had 21 shots to Sundowns' 2. Vitinha was named player of the match.\n\nThat makes five trophies for PSG in 2026: the Trophée des Champions, Ligue 1, the Champions League, the UEFA Super Cup and now this.\n\nCan anyone stop PSG in 2027? Tell us below.\n\nVia Al Jazeera, ESPN, Sky Sports, FotMob, Latin Times and SBS.\n\n#KrayonSports #PSG #FerranTorres #IntercontinentalCup #Football",
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar",
+  "https://www.espn.com/soccer/match/_/gameId/401931554/mamelodi-sundowns-paris-saint-germain",
+  "https://www.fotmob.com/news/s4o4uy2mke9q15ecdkuepvca6-paris-saint-germain-2-0-mamelodi-sundowns-ferran-ndjantou-seal-second-intercontinental-cup-triumph",
+  "https://www.latintimes.com/psg-beat-sundowns-retain-intercontinental-cup-602929",
+  "https://news.sbs.co.kr/english/article.do?news_id=N1008897398",
+  "https://www.aljazeera.com/sports/2026/7/19/spain-battle-past-10-man-argentina-1-0-in-extra-time-to-win-2026-world-cup",
+  "https://www.skysports.com/football/news/12098/13564318/2026-world-cup-spain-1-0-argentina-aet-ferran-torres-extra-time-winner-secures-spains-second-title"
+ ]
+}
