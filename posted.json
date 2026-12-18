@@ -3100,13 +3100,15 @@
   "created": "2026-12-18T17:20:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b2569f4b0080467bdbb3a1c",
   "tags": [],
   "sources": [
    "https://ianslive.in/india-men-go-down-to-france-in-world-squash-team-championship-semis--20261218194026",
    "https://thebridge.in/squash/indian-mens-team-clinch-bronze-at-world-squash-team-championships-58723",
    "https://olympics.com/en/news/world-squash-team-championships-2024-india-campaign-ends",
    "https://worldteamsquash.com/2024-day-four/"
-  ]
+  ],
+  "reel_published": "2026-12-18T17:14:28Z",
+  "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-18T17:15Z, thumbnailOffset 8800; video asset 6b2569e885aea7c220d4cee3). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Abhay Singh, Velavan Senthilkumar, Ramit Tandon and Squash Rackets Federation of India handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Semi result 1-2, all three match scores, world rankings (Crouin 6, Masotti 17, Scianimanico 22), first semi and bronze confirmed by IANS and The Bridge; France bronze at last three editions by both. India fifth in 2024 by IANS plus Olympics.com and worldteamsquash.com (sourced in post 146). Fixed: hero overflow and orphan 'men.', slide 2 bullet wraps, slide 5 bullet wrap, reel question orphan 'time?'."
  }
 ]
