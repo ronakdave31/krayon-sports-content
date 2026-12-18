@@ -3078,7 +3078,7 @@
   "created": "2026-12-18T12:45:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b2525653eb12fc3b6efda4d",
   "tags": [],
   "sources": [
    "https://www.espn.com/football/story/_/id/50798427/isl-2026-27-matchweek-10-report-bengaluru-east-bengal-punjab-goa-mumbai-mohun-bagan-inter-kashi-chennaiyin-northeast-united-churchill-brothers-odisha",
@@ -3086,6 +3086,8 @@
    "https://www.india.com/sports/football/mohun-bagan-hold-mumbai-city-fc-to-2-2-draw-move-to-top-of-isl-2026-27-table-8554348/",
    "https://www.mykhel.com/football/isl-2026-27-mohun-bagan-held-by-mumbai-city-in-four-goal-thriller-mariners-go-top-of-isl-table-462263.html",
    "https://khelnow.com/football/indian-football-isl-2026-27-updated-points-table-bengaluru-fc-vs-east-bengal"
-  ]
+  ],
+  "reel_published": "2026-12-18T12:21:57Z",
+  "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-18T12:22Z, thumbnailOffset 8800; video asset 6b252559a2cdf906d2bd081f). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: Mumbai City, Mohun Bagan and Mehtab Singh handles not confirmed on an official page this run. YouTube package discontinued per Ronak (2026-12-08). Goal minutes 7/9og/24/61 confirmed by SportsAdda, India.com, myKhel (ESPN agrees except 24' not given); Johal 0 pts in first 4 by SportsAdda and India.com; Mumbai 3 pts from 9 by SportsAdda and India.com; 20 pts each, Bengaluru 8 played vs Bagan 10 by Khel Now table and SportsAdda; 3-1 down by ESPN and Khel Now. Left out: Mehtab's 'five years' at Mumbai City (SportsAdda only). Considered first: India v France squash semi (played 10:30 UTC today) but no result published yet on pages reachable from here. Fixed: hero orphan 'again.' and motion dot covering the full stop in the reel, slide 2 bullet orphans, slide 4 title orphan, slide 5 bullet wrap."
  }
 ]
