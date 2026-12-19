@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-19-pm-lead-past-record",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "153 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SA v ENGLAND · 1ST TEST",
+   "grey": "Record chase at the\nWanderers: 310.",
+   "white": "England led by 409\nat lunch on day 3.",
+   "sub": "With five wickets still in hand.",
+   "facts": [
+    [
+     "372",
+     "England, 1st innings"
+    ],
+    [
+     "150",
+     "South Africa, 1st innings"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT GOT HERE",
+   "title": "Two days,\none collapse",
+   "bullets": [
+    "England made 372 in their first innings",
+    "South Africa were all out for 150",
+    "A lead of 222, and no follow-on"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "STUMPS, DAY 2",
+   "big": "310",
+   "body": "The lead at stumps on day 2. Exactly the biggest chase ever made in a Wanderers Test.",
+   "note": "England 88/2 in their second innings"
+  },
+  {
+   "type": "bars",
+   "kicker": "THE GAP",
+   "title": "The lead v the\nground record",
+   "rows": [
+    [
+     "LEAD",
+     "England, lunch day 3",
+     409,
+     "409"
+    ],
+    [
+     "RECORD",
+     "Australia, 2011",
+     310,
+     "310"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Joe Root passed fifty in the morning session"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Batting the\nchase away",
+   "bullets": [
+    "Every run adds to a target already past history",
+    "South Africa need a record or a long rearguard",
+    "Days 4 and 5 are still to come"
+   ],
+   "question": "Would you have enforced the follow-on?"
+  }
+ ],
+ "concept": "The story is one comparison: the biggest chase ever made at the Wanderers against the lead England had built by lunch on day 3. The hero stacks the two numbers with our grey line then white line device so the record reads first and the lead lands on it. Slide 2 tells how a 222 lead appeared in two days, slide 3 blows up the neat coincidence that the lead at stumps on day 2 was exactly 310, the ground record, and slide 4 puts the two bars side by side so the gap is visible at a glance. The last slide ends on the follow-on debate. Blue cricket key, type and shapes only, no photos and no logos.",
+ "caption": "Record chase at the Wanderers: 310. England's lead by lunch on day 3: 409.\n\nEngland made 372. South Africa were all out for 150. With a lead of 222 England chose not to enforce the follow-on and batted again.\n\nBy stumps on day 2 the lead was 310, exactly the biggest chase ever made in a Johannesburg Test (Australia, 2011). Joe Root's fifty on the third morning pushed it past 400 with five wickets still in hand.\n\nSouth Africa now need a record chase or a very long rearguard to save this first Test.\n\nWould you have enforced the follow-on? Tell us below.\n\nVia Daily Maverick, VAVEL, GlobeTV and ESPNcricinfo.\n\n#KrayonSports #SAvENG #TestCricket #JoeRoot #Cricket",
+ "sources": [
+  "https://www.dailymaverick.co.za/article/2026-12-18-englands-bowlers-show-up-proteas-on-chastening-day-for-home-team/",
+  "https://www.vavel.com/en/cricket/2026/12/19/1284381-south-africa-vs-england-1st-test-day-3-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html",
+  "https://globetv.app/news/root-fifty-extends-england-lead-past-400-at-lunch-on-day-three-in-johannesburg-6b265c04654e6",
+  "https://africa.espn.com/cricket/story/_/id/22366285/highest-chase-johannesburg-vernon-philander-feat"
+ ]
+}
