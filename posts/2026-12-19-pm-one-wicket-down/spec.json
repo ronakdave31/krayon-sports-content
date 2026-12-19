@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-19-pm-one-wicket-down",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "154 / RESULT",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INDIA v SRI LANKA · 3RD ODI",
+   "grey": "312 to win\nthe series.",
+   "white": "India lost\none wicket.",
+   "sub": "Gill and Kohli finished it unbeaten.",
+   "facts": [
+    [
+     "314/1",
+     "in 47.2 overs"
+    ],
+    [
+     "2-1",
+     "India take the series"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE STAND",
+   "big": "273",
+   "body": "Unbroken runs for the second wicket by Shubman Gill and Virat Kohli after Rohit Sharma fell for 25.",
+   "note": "India won by nine wickets with 16 balls to spare"
+  },
+  {
+   "type": "bars",
+   "kicker": "THE CHASE",
+   "title": "Who made\nthe 314",
+   "rows": [
+    [
+     "GILL",
+     "157 balls, not out",
+     172,
+     "172*"
+    ],
+    [
+     "KOHLI",
+     "111 balls, not out",
+     107,
+     "107*"
+    ],
+    [
+     "ROHIT",
+     "the only wicket",
+     25,
+     "25"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Gill's 12th ODI hundred, Kohli's 57th"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT MATTERED",
+   "title": "Sri Lanka had\n311 on the board",
+   "bullets": [
+    "Kusal Mendis 108 and Dasun Shanaka 79*",
+    "Sri Lanka won the first ODI of the series",
+    "India had never lost a home ODI series to them"
+   ],
+   "question": "Gill or Kohli: who mattered more?"
+  }
+ ],
+ "concept": "The whole decider fits in one contrast: a 312 target in a series decider and the single wicket India lost chasing it. The hero uses our grey line then white line device so the target reads first and the 'one wicket' lands on it. Slide 2 blows up the unbroken 273 stand as one giant number, slide 3 splits India's 314 into three bars so you can see Gill and Kohli carried almost all of it, and slide 4 explains why the chase mattered: Sri Lanka had posted 311 and India were one defeat away from their first ever home bilateral ODI series loss to them. Blue cricket key, type and shapes only, no photos and no logos.",
+ "caption": "312 to win the series. India lost one wicket.\n\nSri Lanka (@officialslc) made 311/5 in Ahmedabad with Kusal Mendis scoring 108 and Dasun Shanaka 79 not out. Rohit Sharma fell for 25. Then Shubman Gill and Virat Kohli batted to the finish.\n\nGill 172 not out off 157 balls. Kohli 107 not out off 111. An unbroken stand of 273 and India (@indiancricketteam) won by nine wickets with 16 balls to spare.\n\nIndia lost the first ODI. Losing this one would have been their first ever home bilateral ODI series defeat to Sri Lanka. Instead it is 2-1.\n\nGill or Kohli: who mattered more? Tell us below.\n\nVia IANS, Deccan Herald and Daily Jagran.\n\n#KrayonSports #INDvSL #ShubmanGill #ViratKohli #Cricket",
+ "sources": [
+  "https://ianslive.in/3rd-odi-unbeaten-tons-from-gill-and-kohli-seal-indias-2-1-series-win-over-sri-lanka-ld--20261219220152",
+  "https://www.deccanherald.com/sports/cricket/india-win-odi-series-against-sri-lanka-as-kohli-gill-score-centuries-4260848",
+  "https://www.thedailyjagran.com/cricket/news/ind-vs-sl-3rd-odi-kohli-gill-centuries-power-india-to-9wicket-win-clinch-series-2-1-10340575"
+ ]
+}
