@@ -1,0 +1,69 @@
+{
+ "slug": "2026-12-19-am-two-on-saturday",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "151 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INDIA · TWO ODIS TODAY",
+   "grey": "2 pm: a decider.\n5:30 pm: a clincher.",
+   "white": "Two series can be\nsettled today.",
+   "sub": "Men in Ahmedabad. Women in Cape Town.",
+   "facts": [
+    [
+     "1-1",
+     "Men v Sri Lanka"
+    ],
+    [
+     "1-0",
+     "Women v South Africa"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "THE MEN, SO FAR",
+   "title": "One loss, one\nbig answer",
+   "bullets": [
+    "Vizag: India 340, Sri Lanka won by 6 wickets",
+    "Bengaluru: Rohit made 179, India won by 96 runs",
+    "Today in Ahmedabad: winner takes the series"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT SRI LANKA ARE CHASING",
+   "big": "0",
+   "body": "Bilateral ODI series Sri Lanka have won in India. A win today would be their first.",
+   "note": "India 397/8 in the second ODI"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE WOMEN, SO FAR",
+   "big": "80",
+   "body": "Runs India won by in Paarl. Harmanpreet Kaur made 110 and South Africa were all out for 206.",
+   "note": "Win at Newlands and it is 2-0 with a game to go"
+  },
+  {
+   "type": "text",
+   "kicker": "TODAY, IST",
+   "title": "Two matches,\none Saturday",
+   "bullets": [
+    "2:00 pm: men's decider in Ahmedabad",
+    "5:30 pm: women's second ODI at Newlands",
+    "Two wins would mean two series in one day"
+   ],
+   "question": "Which one are you watching?"
+  }
+ ],
+ "concept": "Saturday has two Indian ODIs that can each settle a series, so the post is built as a match-day planner. The hero uses our two grey lines device with clock times (2 pm, 5:30 pm) before the white line lands the point, and two fact tiles put the scorelines side by side: 1-1 and 1-0. Slide 2 walks through the men's series in two results, slide 3 blows up a single zero (Sri Lanka have never won an ODI series in India) to show what is at stake in Ahmedabad, and slide 4 does the same for the women with the 80-run win in Paarl. The last slide is the day's timetable in IST. Blue cricket key, type and shapes only, no photos and no logos.",
+ "caption": "Two ODIs today. Two series on the line.\n\n2 pm IST: India (@indiancricketteam) and Sri Lanka (@officialslc) play the decider in Ahmedabad at 1-1. Sri Lanka chased down India's 340 in Vizag. India hit back in Bengaluru with 397/8 and won by 96 runs, Rohit Sharma making 179.\n\nSri Lanka have never won a bilateral ODI series in India. Today they can.\n\n5:30 pm IST: India's women lead South Africa 1-0 and play the second ODI at Newlands. Harmanpreet Kaur's 110 set up an 80-run win in Paarl. Win again and the three-match series is theirs.\n\nWhich one are you watching? Tell us below.\n\nVia ESPNcricinfo, Nation Press, NewsBytes, IANS and Telangana Today.\n\n#KrayonSports #INDvSL #INDvSA #TeamIndia #WomenInBlue #Cricket",
+ "sources": [
+  "https://www.espn.com/cricket/series/24286/preview/1529237/india-vs-sri-lanka-3rd-odi-24286",
+  "https://www.nationpress.com/sports/indias-home-record-on-line-in-odi-decider",
+  "https://www.newsbytesapp.com/news/sports/india-vs-sri-lanka-3rd-odi-preview-and-stats/story",
+  "https://ianslive.in/2nd-wodi-india-seek-stronger-finish-with-bat-south-africa-aim-to-level-series-preview--20261218162814",
+  "https://telanganatoday.com/india-women-look-to-clinch-series-in-second-odi-against-south-africa-women"
+ ]
+}
