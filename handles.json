@@ -53,5 +53,15 @@
   "handle": "mumbaiindians",
   "source": "https://mumbaiindians.com/history",
   "verified": "2026-12-16"
+ },
+ "Liverpool FC": {
+  "handle": "liverpoolfc",
+  "source": "https://www.liverpoolfc.com/info/lfc-on-social-media",
+  "verified": "2026-12-20"
+ },
+ "Tottenham Hotspur": {
+  "handle": "spursofficial",
+  "source": "https://www.tottenhamhotspur.com/news/1027097/spurs-official-on-instagram",
+  "verified": "2026-12-20"
  }
 }

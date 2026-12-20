@@ -3203,7 +3203,7 @@
   "sport": "cricket",
   "headline": "Nobody made 100. India still made 366.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-20T04:10:00Z",
   "published": null,
   "media_id": null,
@@ -3219,6 +3219,6 @@
    "https://web.matrixnews.in/news/x24h42gtliwdk/india-beat-south-africa-by-130-runs-to-clinch-womens-odi-series"
   ],
   "reel_published": "2026-12-20T04:13:53Z",
-  "note": "Result follow-up to 143 and 151 (2nd women's ODI, series clinched). Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T04:14Z, thumbnailOffset 8800; video asset 6b2755f97d05501a253be61f). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @indiancricketteam from handles.json; player handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 366/5, won by 130, 2-0, 3rd ODI Bloemfontein Tuesday: IOL, Nation Press, Matrix (India Today). Harmanpreet 98: IOL, Nation Press, IANS. Richa 79* (47): IOL, Nation Press, IANS. Shafali 75 (56): Nation Press, IANS, ESPN. Mandhana 66 (46): IOL, IANS, ESPN. SA 236 in 46 ov, Satghare 4/43: IOL, Matrix. Left out: partnerships (IOL 100 for 4th vs IANS 114 for 5th), toss/captain, Wolvaardt first-ball duck and 29/3 (IOL only), 'highest total v SA in SA' record (IOL only), Harmanpreet ball count. Considered: SA v England 1st Test (day 4 in progress), Premier League Saturday. Fixed: slide 3 orphan 'overs.' (body shortened, overs moved to note)."
+  "note": "Result follow-up to 143 and 151 (2nd women's ODI, series clinched). Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T04:14Z, thumbnailOffset 8800; video asset 6b2755f97d05501a253be61f). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @indiancricketteam from handles.json; player handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 366/5, won by 130, 2-0, 3rd ODI Bloemfontein Tuesday: IOL, Nation Press, Matrix (India Today). Harmanpreet 98: IOL, Nation Press, IANS. Richa 79* (47): IOL, Nation Press, IANS. Shafali 75 (56): Nation Press, IANS, ESPN. Mandhana 66 (46): IOL, IANS, ESPN. SA 236 in 46 ov, Satghare 4/43: IOL, Matrix. Left out: partnerships (IOL 100 for 4th vs IANS 114 for 5th), toss/captain, Wolvaardt first-ball duck and 29/3 (IOL only), 'highest total v SA in SA' record (IOL only), Harmanpreet ball count. Considered: SA v England 1st Test (day 4 in progress), Premier League Saturday. Fixed: slide 3 orphan 'overs.' (body shortened, overs moved to note). Carousel expired by the 2026-12-20 1:40 pm IST run (never sent; reel was live)."
  }
 ]

@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-20-pm-since-may-2011",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "156 / RESULT",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "LIVERPOOL 2-1 SPURS · PREMIER LEAGUE",
+   "grey": "Spurs' last league\nwin at Anfield:",
+   "white": "May 2011.",
+   "sub": "Cody Gakpo made sure the wait goes on.",
+   "facts": [
+    [
+     "2",
+     "Gakpo goals, the winner in the 83rd minute"
+    ],
+    [
+     "3rd",
+     "Liverpool's place after Saturday"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "Level for 28 minutes.\nThen one header.",
+   "bullets": [
+    "37': Gakpo puts Liverpool ahead",
+    "55': James Maddison levels for Spurs",
+    "83': Gakpo heads the winner"
+   ],
+   "footnote": "Spurs' Dominic Solanke missed a big chance in the 1st minute"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE ANFIELD WAIT",
+   "big": "15+",
+   "body": "Years since Spurs last won a league game at Anfield, back in May 2011.",
+   "note": "Spurs are now four league games without a win"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Liverpool climb.\nSpurs wait.",
+   "bullets": [
+    "Liverpool go 3rd, five points off top spot",
+    "Spurs stay in the bottom half of the table",
+    "The Anfield wait is now more than 15 years"
+   ],
+   "question": "Will Spurs ever win at Anfield again?"
+  }
+ ],
+ "concept": "The story is not just a 2-1: it is a wait that keeps getting longer. The hero uses our grey line then white line device so 'Spurs' last league win at Anfield:' lands on a date, 'May 2011.', which does the explaining on its own. Slide 2 is a three-beat minute timeline (37, 55, 83) so the swing of the game reads at a glance. Slide 3 turns the date into one big number, 15 years, and slide 4 splits the meaning in two: Liverpool climb to third, Spurs keep waiting, before asking if the run will ever end. Green football key, type and shapes only, no photos, no crests.",
+ "caption": "Spurs' last league win at Anfield? May 2011.\n\nLiverpool (@liverpoolfc) beat Tottenham (@spursofficial) 2-1 at Anfield on Saturday and the wait goes on.\n\nCody Gakpo scored in the 37th minute. James Maddison levelled for Spurs in the 55th. Then Gakpo headed the winner with seven minutes left.\n\nWhy it matters: Liverpool move up to third, five points behind leaders Arsenal. Spurs are four league games without a win and still have not won a league game at Anfield in more than 15 years.\n\nWill Spurs ever win at Anfield again? Tell us below.\n\nVia Sky Sports, Liverpool FC, ESPN and AOL.\n\n#KrayonSports #PremierLeague #LIVTOT #Liverpool #Gakpo",
+ "sources": [
+  "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+  "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
+  "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
+  "https://www.aol.co.uk/articles/why-tottenham-defeat-liverpool-step-195321000.html",
+  "https://particle.news/story/gakpo-double-seals-liverpool-2-1-win-over-tottenham-at-anfield",
+  "https://www.footballwebpages.co.uk/premier-league/20261219"
+ ]
+}
