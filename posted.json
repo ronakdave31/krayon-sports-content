@@ -3227,7 +3227,7 @@
   "sport": "football",
   "headline": "Spurs' last league win at Anfield: May 2011. Gakpo made sure the wait goes on.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-20T08:10:00Z",
   "published": null,
   "media_id": null,
@@ -3245,6 +3245,6 @@
    "https://particle.news/story/gakpo-double-seals-liverpool-2-1-win-over-tottenham-at-anfield",
    "https://www.footballwebpages.co.uk/premier-league/20261219"
   ],
-  "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T08:15Z, thumbnailOffset 8800; video asset 6b278e6b15ed6f0fc06c931e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tags @liverpoolfc (liverpoolfc.com social page) and @spursofficial (tottenhamhotspur.com, 2012 article) added to handles.json; Gakpo/Maddison handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 2-1, Gakpo 37' and 83', Maddison 55': Sky and LFC (83' also AOL). Liverpool 3rd: Sky, LFC, Particle. Five points behind Arsenal: Sky and footballwebpages table (34 v 29). No league win at Anfield since May 2011: AOL and Particle (ESPN: 16 PL games). Four league games without a win: AOL and Particle. Bottom half: AOL and Particle (12th). Solanke 1st-minute miss: Sky and AOL. Left out: winless-run count (ESPN 16 vs Misryoum 18), Gakpo's career tally v Spurs (Sky and AOL differ), Wirtz assist and 53 games without a win after conceding first (AOL only). Fixed: slide 3 '15 yrs' descender crowding body (now '15+'), slide 4 orphan 'Arsenal' (bullet shortened). Considered: Leeds 3-0 Fulham (Leeds 5th), SA v England 1st Test (cricket, last 3 posts were cricket)."
+  "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T08:15Z, thumbnailOffset 8800; video asset 6b278e6b15ed6f0fc06c931e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tags @liverpoolfc (liverpoolfc.com social page) and @spursofficial (tottenhamhotspur.com, 2012 article) added to handles.json; Gakpo/Maddison handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 2-1, Gakpo 37' and 83', Maddison 55': Sky and LFC (83' also AOL). Liverpool 3rd: Sky, LFC, Particle. Five points behind Arsenal: Sky and footballwebpages table (34 v 29). No league win at Anfield since May 2011: AOL and Particle (ESPN: 16 PL games). Four league games without a win: AOL and Particle. Bottom half: AOL and Particle (12th). Solanke 1st-minute miss: Sky and AOL. Left out: winless-run count (ESPN 16 vs Misryoum 18), Gakpo's career tally v Spurs (Sky and AOL differ), Wirtz assist and 53 games without a win after conceding first (AOL only). Fixed: slide 3 '15 yrs' descender crowding body (now '15+'), slide 4 orphan 'Arsenal' (bullet shortened). Considered: Leeds 3-0 Fulham (Leeds 5th), SA v England 1st Test (cricket, last 3 posts were cricket). Carousel expired by the 2026-12-20 5:40 pm IST run (never sent; reel was live)."
  }
 ]
