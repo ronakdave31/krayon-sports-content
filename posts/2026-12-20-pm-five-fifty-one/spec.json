@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-20-pm-five-fifty-one",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "158 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SOUTH AFRICA v ENGLAND · 1ST TEST",
+   "grey": "Set 551 to win.\nThe Test record is 418.",
+   "white": "England by 218",
+   "sub": "Johannesburg, day 4. England lead the series 1-0.",
+   "facts": [
+    [
+     "150",
+     "SA's 1st innings, 222 behind"
+    ],
+    [
+     "4/51",
+     "Gus Atkinson, 2nd innings"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "HOW BIG WAS 551?",
+   "title": "133 more than any team has ever chased",
+   "rows": [
+    [
+     "TARGET",
+     "Set by England",
+     551,
+     "551"
+    ],
+    [
+     "RECORD",
+     "West Indies, 2003",
+     418,
+     "418"
+    ],
+    [
+     "SA MADE",
+     "All out, day 4",
+     332,
+     "332"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Record: 418/7 in Antigua, May 2003"
+  },
+  {
+   "type": "text",
+   "kicker": "HOW ENGLAND BUILT IT",
+   "title": "Three steps\nto 551.",
+   "bullets": [
+    "England post 372 batting first",
+    "South Africa fold for 150, 222 behind",
+    "Joe Root hundred, then declared on 328/8"
+   ],
+   "footnote": "Anrich Nortje took six wickets for South Africa in that first innings"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE LAST SESSION",
+   "big": "30",
+   "body": "Runs South Africa added after tea, once Temba Bavuma fell for 81.",
+   "note": "Marques Ackerman's 124 had kept them fighting"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "England 1-0 up.\nCenturion next.",
+   "bullets": [
+    "2nd Test starts on Boxing Day, Dec 26",
+    "3rd Test in Cape Town from January 3",
+    "A winning start for coach Stephen Fleming"
+   ],
+   "question": "Can South Africa hit back?"
+  }
+ ],
+ "concept": "The story of this Test is one number: 551. The hero sets it against the all-time Test record of 418 in our grey line then white line device, so the result, England by 218, reads as the obvious ending. Slide 2 makes the gap visible with three bars (551 target, 418 record, 332 South Africa made). Slide 3 is a three-step build (372, 150, declaration) that explains why the target got so big, slide 4 turns the collapse into one big number, 30 runs after tea, and slide 5 looks ahead to Centurion. Blue cricket key, type and shapes only, no photos, no crests.",
+ "caption": "Set 551 to win. The Test record is 418.\n\nEngland beat South Africa by 218 runs at the Wanderers on day 4 to lead the three-match series 1-0.\n\nWhy it happened: South Africa were bowled out for 150 in their first innings, 222 behind. A Joe Root hundred then helped England declare on 328/8 and set 551, far beyond the highest chase in Test history (418/7 by West Indies in 2003).\n\nMarques Ackerman (124) and Temba Bavuma (81) fought back. But Bavuma fell one ball before tea and South Africa added just 30 more runs after the break. Gus Atkinson took 4/51.\n\nThe 2nd Test starts at Centurion on Boxing Day.\n\nCan South Africa hit back? Tell us below.\n\nVia IANS, Al Jazeera, Flashscore and Free Press Journal.\n\n#KrayonSports #SAvENG #TestCricket #JoeRoot #Cricket",
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson",
+  "https://ianslive.in/atkinson-robinson-star-as-england-defeat-south-africa-by-218-runs-at-wanderers--20261220212854",
+  "https://www.flashscore.co.za/news/superior-england-thump-south-africa-in-first-test-in-johannesburg/4K1B91AC/",
+  "https://www.freepressjournal.in/sports/eng-vs-sa-1st-test-joe-roots-unbeaten-148-gus-atkinsons-four-wicket-haul-power-england-to-218-run-victory-over-south-africa",
+  "https://www.vavel.com/en/cricket/2026/12/20/1284546-south-africa-vs-england-1st-test-day-4-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html",
+  "https://www.guinnessworldrecords.com/world-records/515964-highest-successful-run-chase-in-a-test-match",
+  "https://www.wisden.com/records/men-test/teams/highest-run-chase-in-test"
+ ]
+}

@@ -3253,7 +3253,7 @@
   "sport": "cricket",
   "headline": "Two editions. Two titles for India.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-20T12:10:00Z",
   "published": null,
   "media_id": null,
@@ -3267,6 +3267,30 @@
    "https://www.dailythanthi.com/sports/cricket/u19-womens-asia-cup-india-beats-sri-lanka-to-retain-championship-title",
    "https://kiosknews.app/article/434dfdb62895f8a2"
   ],
-  "note": "Women's U19 T20 Asia Cup final, Dubai. Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at 2026-12-20T12:14Z, thumbnailOffset 8800; video asset 6b27c69c3bc763acbf483b99). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no verified handle for India's U19 women's side or the players. YouTube package discontinued per Ronak (2026-12-08). India 172/4, SL 107/9, won by 65: Ada Derana, Aaj Tak, Daily Thanthi. Ira Jadhav 50 (41), Deeya Yadav 40 (34), Nidhi Mahto 34* (17): Ada Derana, Aaj Tak, Thanthi. Uma Kashvi 16* (4): Aaj Tak and Thanthi. Title retained: Aaj Tak and Thanthi (Sportstar: India won 2024 final). Group/semi margins (Indonesia 9 wkts, Pakistan 99, Thailand 104, Bangladesh 55): Sportstar and Aaj Tak. Left out: bowling figures (Aaj Tak only), SL 51/5 (Aaj Tak only), player of the match (not found). Fixed: slide 2 orphan 'top' in note, slide 3 note running past the margin (shortened), final row highlighted. Considered: SA v England 1st Test (day 4 in progress), women's national boxing titles (Nikhat, Minakshi, Jaismine)."
+  "note": "Women's U19 T20 Asia Cup final, Dubai. Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at 2026-12-20T12:14Z, thumbnailOffset 8800; video asset 6b27c69c3bc763acbf483b99). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no verified handle for India's U19 women's side or the players. YouTube package discontinued per Ronak (2026-12-08). India 172/4, SL 107/9, won by 65: Ada Derana, Aaj Tak, Daily Thanthi. Ira Jadhav 50 (41), Deeya Yadav 40 (34), Nidhi Mahto 34* (17): Ada Derana, Aaj Tak, Thanthi. Uma Kashvi 16* (4): Aaj Tak and Thanthi. Title retained: Aaj Tak and Thanthi (Sportstar: India won 2024 final). Group/semi margins (Indonesia 9 wkts, Pakistan 99, Thailand 104, Bangladesh 55): Sportstar and Aaj Tak. Left out: bowling figures (Aaj Tak only), SL 51/5 (Aaj Tak only), player of the match (not found). Fixed: slide 2 orphan 'top' in note, slide 3 note running past the margin (shortened), final row highlighted. Considered: SA v England 1st Test (day 4 in progress), women's national boxing titles (Nikhat, Minakshi, Jaismine). Carousel expired by the 2026-12-20 10:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-20-pm-five-fifty-one",
+  "series": 158,
+  "sport": "cricket",
+  "headline": "Set 551 to win. The Test record is 418. England by 218.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-20T17:14:45Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson",
+   "https://ianslive.in/atkinson-robinson-star-as-england-defeat-south-africa-by-218-runs-at-wanderers--20261220212854",
+   "https://www.flashscore.co.za/news/superior-england-thump-south-africa-in-first-test-in-johannesburg/4K1B91AC/",
+   "https://www.freepressjournal.in/sports/eng-vs-sa-1st-test-joe-roots-unbeaten-148-gus-atkinsons-four-wicket-haul-power-england-to-218-run-victory-over-south-africa",
+   "https://www.vavel.com/en/cricket/2026/12/20/1284546-south-africa-vs-england-1st-test-day-4-live-proteas-cricket-scorecard-wickets-and-johannesburg-.html",
+   "https://www.guinnessworldrecords.com/world-records/515964-highest-successful-run-chase-in-a-test-match",
+   "https://www.wisden.com/records/men-test/teams/highest-run-chase-in-test"
+  ],
+  "hold_reason": null,
+  "note": ""
  }
 ]
