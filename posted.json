@@ -3220,5 +3220,31 @@
   ],
   "reel_published": "2026-12-20T04:13:53Z",
   "note": "Result follow-up to 143 and 151 (2nd women's ODI, series clinched). Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T04:14Z, thumbnailOffset 8800; video asset 6b2755f97d05501a253be61f). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @indiancricketteam from handles.json; player handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 366/5, won by 130, 2-0, 3rd ODI Bloemfontein Tuesday: IOL, Nation Press, Matrix (India Today). Harmanpreet 98: IOL, Nation Press, IANS. Richa 79* (47): IOL, Nation Press, IANS. Shafali 75 (56): Nation Press, IANS, ESPN. Mandhana 66 (46): IOL, IANS, ESPN. SA 236 in 46 ov, Satghare 4/43: IOL, Matrix. Left out: partnerships (IOL 100 for 4th vs IANS 114 for 5th), toss/captain, Wolvaardt first-ball duck and 29/3 (IOL only), 'highest total v SA in SA' record (IOL only), Harmanpreet ball count. Considered: SA v England 1st Test (day 4 in progress), Premier League Saturday. Fixed: slide 3 orphan 'overs.' (body shortened, overs moved to note). Carousel expired by the 2026-12-20 1:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-20-pm-since-may-2011",
+  "series": 156,
+  "sport": "football",
+  "headline": "Spurs' last league win at Anfield: May 2011. Gakpo made sure the wait goes on.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-20T08:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b278e73544619e160f259c6",
+  "reel_published": "2026-12-20T08:14:43Z",
+  "tags": [
+   "@liverpoolfc",
+   "@spursofficial"
+  ],
+  "sources": [
+   "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+   "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
+   "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
+   "https://www.aol.co.uk/articles/why-tottenham-defeat-liverpool-step-195321000.html",
+   "https://particle.news/story/gakpo-double-seals-liverpool-2-1-win-over-tottenham-at-anfield",
+   "https://www.footballwebpages.co.uk/premier-league/20261219"
+  ],
+  "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T08:15Z, thumbnailOffset 8800; video asset 6b278e6b15ed6f0fc06c931e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tags @liverpoolfc (liverpoolfc.com social page) and @spursofficial (tottenhamhotspur.com, 2012 article) added to handles.json; Gakpo/Maddison handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 2-1, Gakpo 37' and 83', Maddison 55': Sky and LFC (83' also AOL). Liverpool 3rd: Sky, LFC, Particle. Five points behind Arsenal: Sky and footballwebpages table (34 v 29). No league win at Anfield since May 2011: AOL and Particle (ESPN: 16 PL games). Four league games without a win: AOL and Particle. Bottom half: AOL and Particle (12th). Solanke 1st-minute miss: Sky and AOL. Left out: winless-run count (ESPN 16 vs Misryoum 18), Gakpo's career tally v Spurs (Sky and AOL differ), Wirtz assist and 53 games without a win after conceding first (AOL only). Fixed: slide 3 '15 yrs' descender crowding body (now '15+'), slide 4 orphan 'Arsenal' (bullet shortened). Considered: Leeds 3-0 Fulham (Leeds 5th), SA v England 1st Test (cricket, last 3 posts were cricket)."
  }
 ]
