@@ -1,0 +1,85 @@
+{
+ "slug": "2026-12-20-am-four-fifties",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "155 / RESULT",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SA v INDIA WOMEN · 2ND ODI",
+   "grey": "Nobody\nmade 100.",
+   "white": "India still\nmade 366.",
+   "sub": "Four fifties at Newlands sealed the series.",
+   "facts": [
+    [
+     "130",
+     "runs, the winning margin"
+    ],
+    [
+     "2-0",
+     "with one ODI to go"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHO MADE THE 366",
+   "title": "Four batters,\nfour fifties",
+   "rows": [
+    [
+     "HARMANPREET",
+     "out in the 49th over",
+     98,
+     "98"
+    ],
+    [
+     "RICHA GHOSH",
+     "47 balls, not out",
+     79,
+     "79*"
+    ],
+    [
+     "SHAFALI VERMA",
+     "56 balls",
+     75,
+     "75"
+    ],
+    [
+     "MANDHANA",
+     "46 balls",
+     66,
+     "66"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "In the first ODI, no other India batter passed 48"
+  },
+  {
+   "type": "stat",
+   "kicker": "THEN THE BALL",
+   "big": "4/43",
+   "body": "Sayali Satghare's figures. South Africa were all out for 236.",
+   "note": "In 46 overs. India won by 130 runs"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY IT MATTERS",
+   "title": "One star in game 1.\nFour in game 2.",
+   "bullets": [
+    "Game 1: Harmanpreet's 110 carried India to 286",
+    "Game 2: four fifties and India's 366/5",
+    "The 3rd ODI is in Bloemfontein on Tuesday"
+   ],
+   "question": "Can India make it 3-0?"
+  }
+ ],
+ "concept": "The story is a contrast with the first ODI: in Paarl one batter carried India, at Newlands nobody reached a hundred and India still made 366. The hero uses our grey line then white line device so 'Nobody made 100' sets up 'India still made 366'. Slide 2 splits the total into four near-equal bars, so you see the depth at a glance, with the first-ODI comparison as the footnote. Slide 3 turns to the ball with Satghare's 4/43 as one big number, and slide 4 puts game 1 and game 2 side by side before asking about a 3-0 sweep. Blue cricket key, type and shapes only, no photos and no logos.",
+ "caption": "Nobody made 100. India still made 366.\n\nIndia (@indiancricketteam) beat South Africa by 130 runs at Newlands on Saturday and lead the three-match women's ODI series 2-0 with a game to go.\n\nFour batters made fifties. Harmanpreet Kaur 98. Richa Ghosh 79 not out off 47 balls. Shafali Verma 75 off 56. Smriti Mandhana 66 off 46. India finished on 366/5.\n\nWhy that matters: in the first ODI Harmanpreet made 110 and no other India batter passed 48. This time the runs came from everywhere.\n\nThen Sayali Satghare took 4/43 and South Africa were all out for 236 in 46 overs.\n\nThe third ODI is in Bloemfontein on Tuesday. Can India make it 3-0? Tell us below.\n\nVia IOL, Nation Press, ESPN and IANS.\n\n#KrayonSports #INDvSA #WomensCricket #HarmanpreetKaur #TeamIndia",
+ "sources": [
+  "https://iol.co.za/sport/cricket/proteas-women/2026-12-19-india-overwhelm-proteas-women-by-130-runs-at-newlands-to-seal-odi-series/",
+  "https://www.nationpress.com/sports/mandhana-hails-batters-after-130-run-sa-rout",
+  "https://www.espn.com/cricket/series/8674/report/1543894/south-africa-women-vs-india-women-2nd-odi-8674",
+  "https://www.thehawk.in/news/sports/cricket/2nd-wodi-harmanpreets-98-mandhana-shafali-richas-fifties-power-india-to-3665-against-sa",
+  "https://web.matrixnews.in/news/x24h42gtliwdk/india-beat-south-africa-by-130-runs-to-clinch-womens-odi-series"
+ ]
+}
