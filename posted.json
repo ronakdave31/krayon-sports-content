@@ -3196,5 +3196,29 @@
   ],
   "reel_published": "2026-12-19T17:14:11Z",
   "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-19T17:14Z, thumbnailOffset 8800; video asset 6b26bb5a3bc763acbf476d4b). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tags @indiancricketteam and @officialslc from handles.json; Gill and Kohli handles not verified on an official page, left out. YouTube package discontinued per Ronak (2026-12-08). SL 311/5, Mendis 108, Shanaka 79*, India 314/1 in 47.2 ov, Gill 172* (157b), Kohli 107* (111b), stand 273, 9 wkts, 16 balls, 2-1 after losing 1st ODI: IANS, Deccan Herald, Daily Jagran. Rohit 25: IANS and Jagran. Gill 12th / Kohli 57th ODI hundred: Deccan Herald and Jagran. Never lost home ODI series to SL: Deccan Herald (plus Nation Press/ESPN in the am run). Left out: 'highest Indian stand in an ODI chase' (Jagran only), Gill first with three 150s in a year and fastest-to-12 (IANS only), Rohit out to Asitha Fernando (IANS only), crowd 95,803. Considered: SA v England 1st Test (in progress), India women 2nd ODI v SA at Newlands (in progress). Fixed: slide 4 question orphan 'more?' (slides and reel, question shortened), single-source bowler detail on slide 3. Carousel expired by the 2026-12-20 9:40 am IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-20-am-four-fifties",
+  "series": 155,
+  "sport": "cricket",
+  "headline": "Nobody made 100. India still made 366.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-20T04:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b275601425e7504c47d3285",
+  "tags": [
+   "@indiancricketteam"
+  ],
+  "sources": [
+   "https://iol.co.za/sport/cricket/proteas-women/2026-12-19-india-overwhelm-proteas-women-by-130-runs-at-newlands-to-seal-odi-series/",
+   "https://www.nationpress.com/sports/mandhana-hails-batters-after-130-run-sa-rout",
+   "https://www.espn.com/cricket/series/8674/report/1543894/south-africa-women-vs-india-women-2nd-odi-8674",
+   "https://www.thehawk.in/news/sports/cricket/2nd-wodi-harmanpreets-98-mandhana-shafali-richas-fifties-power-india-to-3665-against-sa",
+   "https://web.matrixnews.in/news/x24h42gtliwdk/india-beat-south-africa-by-130-runs-to-clinch-womens-odi-series"
+  ],
+  "reel_published": "2026-12-20T04:13:53Z",
+  "note": "Result follow-up to 143 and 151 (2nd women's ODI, series clinched). Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T04:14Z, thumbnailOffset 8800; video asset 6b2755f97d05501a253be61f). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tag @indiancricketteam from handles.json; player handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 366/5, won by 130, 2-0, 3rd ODI Bloemfontein Tuesday: IOL, Nation Press, Matrix (India Today). Harmanpreet 98: IOL, Nation Press, IANS. Richa 79* (47): IOL, Nation Press, IANS. Shafali 75 (56): Nation Press, IANS, ESPN. Mandhana 66 (46): IOL, IANS, ESPN. SA 236 in 46 ov, Satghare 4/43: IOL, Matrix. Left out: partnerships (IOL 100 for 4th vs IANS 114 for 5th), toss/captain, Wolvaardt first-ball duck and 29/3 (IOL only), 'highest total v SA in SA' record (IOL only), Harmanpreet ball count. Considered: SA v England 1st Test (day 4 in progress), Premier League Saturday. Fixed: slide 3 orphan 'overs.' (body shortened, overs moved to note)."
  }
 ]
