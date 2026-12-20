@@ -3246,5 +3246,27 @@
    "https://www.footballwebpages.co.uk/premier-league/20261219"
   ],
   "note": "Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at last check 2026-12-20T08:15Z, thumbnailOffset 8800; video asset 6b278e6b15ed6f0fc06c931e). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. Tags @liverpoolfc (liverpoolfc.com social page) and @spursofficial (tottenhamhotspur.com, 2012 article) added to handles.json; Gakpo/Maddison handles not verified, left out. YouTube package discontinued per Ronak (2026-12-08). 2-1, Gakpo 37' and 83', Maddison 55': Sky and LFC (83' also AOL). Liverpool 3rd: Sky, LFC, Particle. Five points behind Arsenal: Sky and footballwebpages table (34 v 29). No league win at Anfield since May 2011: AOL and Particle (ESPN: 16 PL games). Four league games without a win: AOL and Particle. Bottom half: AOL and Particle (12th). Solanke 1st-minute miss: Sky and AOL. Left out: winless-run count (ESPN 16 vs Misryoum 18), Gakpo's career tally v Spurs (Sky and AOL differ), Wirtz assist and 53 games without a win after conceding first (AOL only). Fixed: slide 3 '15 yrs' descender crowding body (now '15+'), slide 4 orphan 'Arsenal' (bullet shortened). Considered: Leeds 3-0 Fulham (Leeds 5th), SA v England 1st Test (cricket, last 3 posts were cricket). Carousel expired by the 2026-12-20 5:40 pm IST run (never sent; reel was live)."
+ },
+ {
+  "slug": "2026-12-20-pm-two-from-two",
+  "series": 157,
+  "sport": "cricket",
+  "headline": "Two editions. Two titles for India.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-20T12:10:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b27c6a5425e7504c4a2d0bf",
+  "reel_published": "2026-12-20T12:14:29Z",
+  "tags": [],
+  "sources": [
+   "https://adaderana.lk/news/253646",
+   "https://adaderana.lk/news/253640",
+   "https://www.aajtak.in/sports/cricket/story/u-19-asia-cup-final-india-defeats-sri-lanka-by-65-runs-defends-title-aksp-dskc-2726684-2026-12-20",
+   "https://www.dailythanthi.com/sports/cricket/u19-womens-asia-cup-india-beats-sri-lanka-to-retain-championship-title",
+   "https://kiosknews.app/article/434dfdb62895f8a2"
+  ],
+  "note": "Women's U19 T20 Asia Cup final, Dubai. Reel sent via Buffer shareNow (shared to feed per runbook 2026-12-14, status sending at 2026-12-20T12:14Z, thumbnailOffset 8800; video asset 6b27c69c3bc763acbf483b99). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. No tags: no verified handle for India's U19 women's side or the players. YouTube package discontinued per Ronak (2026-12-08). India 172/4, SL 107/9, won by 65: Ada Derana, Aaj Tak, Daily Thanthi. Ira Jadhav 50 (41), Deeya Yadav 40 (34), Nidhi Mahto 34* (17): Ada Derana, Aaj Tak, Thanthi. Uma Kashvi 16* (4): Aaj Tak and Thanthi. Title retained: Aaj Tak and Thanthi (Sportstar: India won 2024 final). Group/semi margins (Indonesia 9 wkts, Pakistan 99, Thailand 104, Bangladesh 55): Sportstar and Aaj Tak. Left out: bowling figures (Aaj Tak only), SL 51/5 (Aaj Tak only), player of the match (not found). Fixed: slide 2 orphan 'top' in note, slide 3 note running past the margin (shortened), final row highlighted. Considered: SA v England 1st Test (day 4 in progress), women's national boxing titles (Nikhat, Minakshi, Jaismine)."
  }
 ]
