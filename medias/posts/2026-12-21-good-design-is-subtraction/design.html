@@ -1,0 +1,59 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Good design is subtraction</title><style>
+section.slide{background:#0E0E0E;color:#F2F0EA}
+section>*{position:absolute}
+.sum{left:64px;top:40px;font-weight:700;font-size:176px;line-height:1;letter-spacing:-.05em;white-space:nowrap}
+.sum i{font-style:normal;color:#FF5436}.sum u{text-decoration:none;color:#8F8D86}
+.say{left:70px;top:232px;font-size:39px;line-height:1.2;width:940px}
+.tag{font-family:'DM Mono';font-size:25px;letter-spacing:.03em}
+.big{left:66px;font-weight:700;letter-spacing:-.045em;line-height:.95}
+.foot{left:70px;right:70px;top:1262px;height:44px;display:flex;justify-content:space-between;align-items:center;font-family:'DM Mono';font-size:25px}
+.foot img{height:44px}
+.poster{left:140px;top:350px;width:800px;height:876px;background:#FFF;color:#0E0E0E;overflow:hidden}
+.poster>div{position:absolute}
+.name{left:0;top:0;width:800px;height:96px;background:#3D63FF;color:#fff;font-weight:700;font-size:46px;padding:20px 30px;display:flex;gap:18px;align-items:center}
+.head{left:30px;top:112px;font-weight:700;font-size:95px;letter-spacing:-.05em;line-height:1;color:#0E0E0E;white-space:nowrap}
+.no1{left:600px;top:12px;width:180px;height:72px;background:#FFD23F;color:#0E0E0E;font-weight:700;font-size:27px;line-height:1;display:grid;place-items:center;text-align:center;border-radius:40px}
+.seats{left:30px;top:234px;width:400px;height:74px;background:#FF5436;color:#fff;font-weight:700;font-size:40px;display:grid;place-items:center;transform:rotate(-2deg)}
+.off{left:474px;top:226px;width:296px;height:92px;background:#7C3AED;color:#fff;font-weight:700;font-size:33px;line-height:1.05;display:grid;place-items:center;text-align:center;transform:rotate(3deg)}
+.top{top:340px;width:140px;height:190px;background:#FFD23F;text-align:center;font-weight:700;font-size:32px;padding-top:140px;line-height:1.2}
+.top svg{position:absolute;left:12px;top:10px;width:116px;height:128px}
+.fac{width:362px;height:66px;background:#DDE4FF;color:#17308F;font-weight:700;font-size:31px;display:grid;place-items:center;border-left:12px solid #3D63FF}
+.ph{top:710px;width:238px;height:66px;background:#0E0E0E;color:#fff;font-family:'DM Mono';font-size:25px;display:grid;place-items:center}
+.addr{left:0;top:796px;width:800px;height:80px;background:#FFD23F;font-size:28px;display:grid;place-items:center;font-weight:700}
+.gone{background:transparent!important;color:transparent!important;border:4px dashed #FF5436!important;transform:none}
+.gone svg{display:none}
+.gone::after{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(to top right,transparent calc(50% - 2px),#FF5436 calc(50% - 2px),#FF5436 calc(50% + 2px),transparent calc(50% + 2px))}
+</style></head><body><script>
+const face=c=>`<svg viewBox="0 0 116 128"><rect width="116" height="128" fill="#fff"/><circle cx="58" cy="48" r="25" fill="${c}"/><path d="M12 128c0-34 20-48 46-48s46 14 46 48z" fill="${c}"/></svg>`;
+const T=['99.2%','98.8%','98.6%','98.1%','97.9%'],C=['#3D63FF','#FF5436','#7C3AED','#0E0E0E','#3D63FF'];
+const shield='<svg width="44" height="52" viewBox="0 0 44 52"><path d="M2 2h40v26c0 12-10 18-20 22C12 46 2 40 2 28z" fill="#fff"/></svg>';
+// [group, class, style, html] : 18 separate messages; group n is taken away on step n
+const items=[[9,'name','',shield+'Your School'],[9,'head','','Admissions open'],
+[3,'no1','','No. 1 in<br>the city'],[3,'seats','','LIMITED SEATS!'],[3,'off','','EARLY BIRD<br>20% OFF'],
+...T.map((t,i)=>[1,'top',`left:${30+i*150}px`,face(C[i])+t]),
+...['AC smart classes','Swimming pool','Robotics lab','Horse riding'].map((t,i)=>[2,'fac',`left:${30+(i%2)*378}px;top:${550+(i>>1)*76}px`,t]),
+[9,'ph','left:30px','98xxx xxx01'],[4,'ph','left:281px','98xxx xxx02'],[4,'ph','left:532px','98xxx xxx03'],
+[4,'addr','','Main Road, near the old bus stand, opp. the bank']];
+if(items.length!==18)document.title='COUNT '+items.length;
+const poster=s=>`<div class="poster">${items.filter(i=>i[0]>=s).map(i=>`<div class="${i[1]}${i[0]===s?' gone':''}" style="${i[2]}">${i[3]}</div>`).join('')}</div>`;
+const foot=(c='white')=>`<div class="foot"><img src="krayon-${c}.svg"><span>krayonmedias.com</span></div>`;
+const S=h=>`<section class="slide">${h}</section>`;
+const step=(n,a,b,say)=>S(`<div class="sum"><u>${a}</u> <i>&minus; ${b}</i> = ${a-b}</div><div class="say">${say}</div>${poster(n)}${foot()}`);
+let h=S(`<div class="tag" style="left:70px;top:36px;color:#FF5436">For National Mathematics Day, 22 December</div>
+<div class="big" style="top:76px;font-size:104px">Good design<br>is <span style="color:#FF5436">subtraction.</span></div><div class="say" style="top:284px">This poster says 18 things at once. Do the maths.</div>${poster(0)}${foot()}`);
+h+=step(1,18,5,'Take away the toppers. Parents came to picture their own child. Results can live on the website.');
+h+=step(2,13,4,'Take away the facilities. A pool is a reason to visit, not a reason to stop and look.');
+h+=step(3,9,3,'Take away the shouting. When everything is loud, nothing is heard.');
+h+=step(4,6,3,'Take away the extra contact details. One number is easy to save. Three are easy to ignore.');
+h+=S(`<div class="sum">3 <u>left.</u></div><div class="say">One idea, one name, one next step.<br>Now there is room to say something.</div>
+<div class="poster" style="background:#FFD23F">
+<div style="left:40px;top:84px;font-weight:700;font-size:308px;letter-spacing:-.07em;line-height:1">Why?</div>
+<div style="left:50px;top:478px;font-size:53px;line-height:1.12;font-weight:700;letter-spacing:-.025em;width:700px">If your child asks this all day,<br>our admissions are open.</div>
+<div style="left:50px;right:50px;top:762px;border-top:4px solid #0E0E0E;padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:38px"><span>Your School</span><span style="font-family:'DM Mono';font-weight:400;font-size:34px">98xxx xxx01</span></div></div>${foot()}`);
+h+=`<section class="slide" style="background:#FF5436;color:#0E0E0E">
+<div class="big" style="top:76px;font-size:178px">Less on<br>the poster.</div>
+<div class="big" style="top:452px;font-size:178px;color:#F2F0EA">More in<br>the mind.</div>
+<div style="left:70px;top:880px;width:900px;font-size:46px;line-height:1.25">Count the messages on your last admissions poster. If it is more than three, start subtracting.</div>
+<div style="left:70px;top:1098px;font-size:34px;line-height:1.35;width:900px">Krayon Medias designs admissions campaigns, prospectuses and ad creatives for education brands.</div>${foot('black')}</section>`;
+document.body.innerHTML=h;
+</script></body></html>
