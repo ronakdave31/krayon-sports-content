@@ -3300,10 +3300,10 @@
   "headline": "Top at Christmas: Arsenal. Bottom: Man United.",
   "format": "carousel",
   "status": "pending",
-  "created": "2026-12-21T04:25:00Z",
+  "created": "2026-12-21T04:18:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b28a90c1ade8fa540e4ec8b",
   "tags": [
    "@manutd"
   ],
@@ -3321,6 +3321,7 @@
    "https://sports.yahoo.com/soccer/articles/arsenal-3-2-manchester-united-182711072.html"
   ],
   "hold_reason": null,
-  "note": "Real new development on 132 (United were 19th, now bottom after Arsenal 3-2). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Tag @manutd from manutd.com footer; Arsenal handle not confirmed (arsenal.com would not load), left out. 4 of 34 survived, all on 10 points: Opta Analyst, Yahoo, Newswav, AtlasBig; ESPN also lists the four. Football365 says 3 (omits Wolves 2022-23), treated as its error. First time since 1936: Yahoo SG and Star News. Table: Sky. Left out: Fernandes second goal minute (52 vs 53), xG (single full-time source). Fixed: slide 2 title orphan 'twice.'."
+  "note": "Real new development on 132 (United were 19th, now bottom after Arsenal 3-2). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Tag @manutd from manutd.com footer; Arsenal handle not confirmed (arsenal.com would not load), left out. 4 of 34 survived, all on 10 points: Opta Analyst, Yahoo, Newswav, AtlasBig; ESPN also lists the four. Football365 says 3 (omits Wolves 2022-23), treated as its error. First time since 1936: Yahoo SG and Star News. Table: Sky. Left out: Fernandes second goal minute (52 vs 53), xG (single full-time source). Fixed: slide 2 title orphan 'twice.'. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b28a90015ed6f0fc06da21b).",
+  "reel_published": "2026-12-21T04:20:28Z"
  }
 ]
