@@ -1,0 +1,110 @@
+{
+ "slug": "2026-12-21-am-bottom-at-christmas",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "159 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "ARSENAL 3-2 MAN UNITED · PREMIER LEAGUE",
+   "grey": "Top at Christmas:\nArsenal.",
+   "white": "Bottom:\nMan United.",
+   "sub": "The first time United are last at Christmas since 1936.",
+   "facts": [
+    [
+     "37",
+     "points for Arsenal"
+    ],
+    [
+     "11",
+     "points for Man United"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "United got close.\nNever level.",
+   "bullets": [
+    "7' Christos Tzolis 1-0",
+    "32' Piero Hincapié 2-0",
+    "45+4' Bruno Fernandes, penalty 2-1",
+    "49' Kai Havertz 3-1",
+    "Then Fernandes again 3-2"
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "THE BOTTOM FIVE",
+   "title": "Two points\nfrom safety",
+   "rows": [
+    [
+     "MAN UNITED",
+     "20th",
+     11,
+     "11"
+    ],
+    [
+     "IPSWICH",
+     "19th",
+     12,
+     "12"
+    ],
+    [
+     "PALACE",
+     "18th",
+     12,
+     "12"
+    ],
+    [
+     "FULHAM",
+     "17th, safe",
+     13,
+     "13"
+    ],
+    [
+     "SUNDERLAND",
+     "16th, safe",
+     14,
+     "14"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Points after 16 games each"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT HISTORY SAYS",
+   "big": "4 of 34",
+   "body": "Premier League sides that were bottom at Christmas stayed up. The other 30 went down.",
+   "note": "Seasons 1992-93 to 2025-26"
+  },
+  {
+   "type": "text",
+   "kicker": "THE FOUR WHO ESCAPED",
+   "title": "All four had 10 points.\nUnited have 11.",
+   "bullets": [
+    "West Brom 2004-05: finished 17th",
+    "Sunderland 2013-14: finished 14th",
+    "Leicester 2014-15: finished 14th",
+    "Wolves 2022-23: finished 13th"
+   ],
+   "question": "Will United be the fifth?"
+  }
+ ],
+ "concept": "Arsenal v Manchester United used to decide the title. This year it joined the two ends of the table, so the hero is a mirror: grey 'Top at Christmas: Arsenal.' against white 'Bottom: Man United.', with 37 v 11 underneath. Slide 2 is the match as a goal timeline where United keep closing the gap but never draw level. Slide 3 is a five-bar points ladder with United highlighted at the bottom of the table: the bars are almost the same length, so you see how close safety still is. Slide 4 answers with the cold number, 4 of 34. Slide 5 is the twist: all four survivors had 10 points at Christmas and United have 11. Green football key, type and shapes only: no player photos, no club crests.",
+ "caption": "Bottom at Christmas. Manchester United (@manutd) have not been here since 1936.\n\nThey lost 3-2 at leaders Arsenal on Sunday. Christos Tzolis and Piero Hincapié made it 2-0. Bruno Fernandes scored a penalty just before the break but Kai Havertz replied four minutes after it. Fernandes scored again and United never got level.\n\nThe table: Arsenal 37 points, United 11. But safety is only two points away.\n\nWhat history says: in 34 Premier League seasons the side bottom at Christmas stayed up only 4 times. West Brom, Sunderland, Leicester and Wolves. All four had 10 points at Christmas. United have 11.\n\nNext up: Nottingham Forest at Old Trafford on 27 December.\n\nWill United be the fifth to escape? Tell us below.\n\nVia Sky Sports, Opta Analyst, Yahoo Sports and Star News.\n\n#KrayonSports #PremierLeague #ARSMUN #ManUtd #Arsenal",
+ "sources": [
+  "https://www.skysports.com/football/arsenal-vs-man-utd/live/559594",
+  "https://www.skysports.com/premier-league-table",
+  "https://theanalyst.com/articles/premier-league-bottom-at-christmas",
+  "https://mysportstab.com/football/premier-league/arsenal-v-manchester-united-match-report-2026-12-20/",
+  "https://www.starnewskorea.com/en/sports/2026/12/21/2026122108465532083",
+  "https://sg.news.yahoo.com/man-utd-bottom-table-christmas-185730456.html",
+  "https://sports.yahoo.com/soccer/articles/four-premier-league-teams-survived-182400324.html",
+  "https://newswav.com/article/man-united-relegation-tracker-is-this-actually-going-to-happen-A2612_aB9CVE",
+  "https://atlasbig.co.uk/football/premier-league-bottom-at-christmas",
+  "https://global.espn.com/football/story/_/id/47378464/arsenal-wolves-christmas-finish-premier-league-title-relegation",
+  "https://sports.yahoo.com/soccer/articles/arsenal-3-2-manchester-united-182711072.html"
+ ]
+}
