@@ -3390,10 +3390,10 @@
   "headline": "30/2, chasing 317. Nobody else got out.",
   "format": "carousel",
   "status": "pending",
-  "created": "2026-12-21T17:25:00Z",
+  "created": "2026-12-21T17:12:00Z",
   "published": null,
   "media_id": null,
-  "reel_media_id": null,
+  "reel_media_id": "6b295e502afdec9490b8a14c",
   "tags": [],
   "sources": [
    "https://theprint.in/sport/jaiswal-musheer-tons-power-mumbai-to-8-wicket-win-over-saurashtra/3132616/",
@@ -3404,6 +3404,8 @@
    "https://revsportz.in/yashasvi-jaiswal-hits-166-not-out-in-vht-with-team-selection-for-zimbabwe-series-on-the-horizon/",
    "https://www.crictracker.com/cricket-news/yashasvi-jaiswal-slams-166-off-111-balls-as-mumbai-beat-saurashtra-in-vijay-hazare-trophy-1929/"
   ],
-  "hold_reason": null
+  "hold_reason": null,
+  "reel_published": "2026-12-21T17:13:52Z",
+  "note": "Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 7766; video asset 6b295e47beeb9a669f2d5210). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). No tags: no officially verified handle found for Jaiswal, Musheer or the Mumbai team. Zimbabwe ODI squad had not been announced at time of posting, so slide 5 avoids it. Stand length in balls left out (sources say 179 and 183)."
  }
 ]
