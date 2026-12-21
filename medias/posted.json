@@ -271,17 +271,21 @@
   "format": "carousel",
   "look": "custom: flip-book carousel, one crowded admissions poster loses messages as a sum on every swipe",
   "moment": "National Mathematics Day, 22 December (Ramanujan's birth anniversary)",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-21T17:55:00+05:30",
-  "published": null,
-  "buffer_post_id": null,
+  "published": "2026-12-21T15:15:19.490Z",
+  "buffer_post_id": "6b2940df00322205bc64cd9a",
   "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_linkedin_id": "6b2940ea00322205bc64ce7f",
   "sources": [
    "https://www.newsonair.gov.in/national-mathematics-day-being-observed-today",
    "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-mathematics-day-2",
    "https://krayonmedias.com/graphic-design",
    "https://krayonmedias.com/branding-for-education"
-  ]
+  ],
+  "asset_sha": "f6c3cdb785a32cfda2bc0220b241de863ed6a571",
+  "instagram_url": "https://www.instagram.com/p/DhNxem3lq6F/",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540795415407849472",
+  "approved": "yes (Ronak, 2026-12-21, after the 7 pm peak, so published right away)"
  }
 ]
