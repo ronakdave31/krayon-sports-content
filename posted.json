@@ -3351,5 +3351,36 @@
   "hold_reason": null,
   "reel_published": "2026-12-21T08:15:15Z",
   "note": "Nikhat Zareen, 54kg national title. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). No tags: Nikhat's handle only seen on a third-party analytics site. 3-2 and Worlds berth: Tribune, Bridge/PTI, Nation Press, HT. Surgery July: newkerala and HT. Doha rehab: HT and Particle. Trials loss May: Bridge and HT. Left out (HT only): fourth national title, 50-day rehab, 60kg peak weight. Fixed: slide 3 'kg' descender crowding body, reel and slide 4 orphan words. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 7766; video asset 6b28e008bcabe8abe11a209b)."
+ },
+ {
+  "slug": "2026-12-21-pm-trophy-in-every-league",
+  "series": 161,
+  "sport": "cricket",
+  "headline": "Kolkata. Trinbago. Los Angeles. Now Abu Dhabi has a title too.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-21T12:18:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b291994757db72e6df9d122",
+  "tags": [
+   "@adkriders",
+   "@lakriders"
+  ],
+  "sources": [
+   "https://theprint.in/sport/abu-dhabi-knight-riders-win-maiden-ilt20-crown/3132142/",
+   "https://www.india.com/sports/cricket/shah-rukh-khan-celebrates-trophy-in-every-league-as-abu-dhabi-knight-riders-win-ilt20-2026-title-8555314/",
+   "https://english.publictv.in/a-trophy-in-every-league-shah-rukh-khan-hails-abu-dhabi-knight-riders-after-maiden-ilt20-triumph/",
+   "https://gulfnews.com/sport/cricket/abu-dhabi-knight-riders-crowned-ilt20-season-5-champions-1.500790780",
+   "https://sports.yahoo.com/articles/la-knight-riders-win-maiden-051627423.html",
+   "https://www.newsx.com/sports/mlc-2026-final-los-angeles-knight-riders-win-maiden-title-sunil-narine-stars-in-thrilling-one-run-victory-over-washington-freedom-250085/",
+   "https://www.lakriders.us/news/lakr-clinch-their-maiden-mlc-title-in-an-absolute-thriller-at-the-oakland-coliseum-as-they-complete-a-sensational-team-performance-lakr-vs-wf-mlc-2026-final-match-review",
+   "https://espncricinfo.com/series/international-league-t20-2024-25-1462172/abu-dhabi-knight-riders-vs-sharjah-warriorz-6th-match-1462178/points-table-standings",
+   "https://en.wikipedia.org/wiki/Trinbago_Knight_Riders",
+   "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders"
+  ],
+  "hold_reason": null,
+  "reel_published": "2026-12-21T12:20:36Z",
+  "note": "ILT20 final, Knight Riders now have a title in all four leagues. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Handles verified on adkriders.com and lakriders.us, added to handles.json. CPL count of 5 (India.com, Yahoo, Wikipedia) includes 2015 as Red Steel; myKhel lists 3 and gets 2015 and 2020 wrong. Fixed: headline shortened because the motion dot overlapped the full stop in the reel. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b29198a9ab6bdd1bcc14ace)."
  }
 ]
