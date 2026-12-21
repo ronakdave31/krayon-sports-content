@@ -1,0 +1,91 @@
+{
+ "slug": "2026-12-21-pm-trophy-in-every-league",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "161 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "KNIGHT RIDERS · FOUR LEAGUES",
+   "grey": "Kolkata. Trinbago.\nLos Angeles.",
+   "white": "Now Abu Dhabi\nhas a title too.",
+   "sub": "Abu Dhabi Knight Riders won their first ILT20 title on Sunday, by 10 wickets in Dubai.",
+   "facts": [
+    [
+     "4 of 4",
+     "teams now have a title"
+    ],
+    [
+     "10",
+     "titles in all"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "TITLES WON, BY TEAM",
+   "title": "The Knight Riders\ntrophy shelf",
+   "rows": [
+    [
+     "TRINBAGO",
+     "CPL",
+     5,
+     "5"
+    ],
+    [
+     "KOLKATA",
+     "IPL",
+     3,
+     "3"
+    ],
+    [
+     "LOS ANGELES",
+     "MLC",
+     1,
+     "1"
+    ],
+    [
+     "ABU DHABI",
+     "ILT20",
+     1,
+     "1"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "CPL count includes 2015, as Red Steel"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHY SUNDAY WAS EASY",
+   "big": "1 for 8",
+   "body": "Sunil Narine's four overs in Sunday's final. In July he took 3 for 13 when Los Angeles won theirs.",
+   "note": "Two finals, two titles in five months"
+  },
+  {
+   "type": "text",
+   "kicker": "HOW ABU DHABI TURNED IT",
+   "title": "Last in 2025.\nChampions in 2026.",
+   "bullets": [
+    "Early 2025: sixth of six, 3 wins from 10",
+    "Last season: into the playoffs",
+    "This season: second in the table, 6 wins from 10",
+    "Finn Allen: 580 runs, a record for one season"
+   ],
+   "question": "Which title is your favourite?"
+  }
+ ],
+ "concept": "The result is a 10-wicket win in Dubai. The story for Indian fans is the family it belongs to. The hero reads like a roll call: Kolkata, Trinbago and Los Angeles in grey as the ones already done, then Abu Dhabi in white as the last name on the list. Slide 2 is a trophy shelf drawn as bars, one per team, so you see all four leagues at once. Slide 3 gives the shared thread, Sunil Narine, with his 1 for 8 on Sunday next to his 3 for 13 in the Los Angeles final in July. Slide 4 shows the turnaround from last place to champions and ends on a question. Blue cricket key, type and shapes only, no photos and no logos.",
+ "caption": "Four leagues. Four Knight Riders teams. All four now have a title.\n\nAbu Dhabi Knight Riders (@adkriders) beat Gulf Giants by 10 wickets in the ILT20 final in Dubai on Sunday. It is their first title. Co-owner Shah Rukh Khan called it \"a trophy in every league Knight Riders play in\".\n\nThe shelf: Trinbago 5 in the CPL, Kolkata 3 in the IPL, Los Angeles (@lakriders) 1 in MLC, Abu Dhabi 1 in ILT20.\n\nWhy it worked: Sunil Narine. He gave away 8 runs in four overs on Sunday. In July he took 3 for 13 when Los Angeles won their final by one run.\n\nThen Andre Fletcher (71*) and Finn Allen (68*) chased 145 without losing a wicket. Early in 2025 this team finished last with 3 wins from 10.\n\nWhich Knight Riders title is your favourite? Tell us below.\n\nVia PTI, Gulf News, India.com, Yahoo Sports, NewsX and ESPNcricinfo. Trinbago's five include 2015, when the team was called Red Steel.\n\n#KrayonSports #KnightRiders #ILT20 #KKR #SunilNarine",
+ "sources": [
+  "https://theprint.in/sport/abu-dhabi-knight-riders-win-maiden-ilt20-crown/3132142/",
+  "https://www.india.com/sports/cricket/shah-rukh-khan-celebrates-trophy-in-every-league-as-abu-dhabi-knight-riders-win-ilt20-2026-title-8555314/",
+  "https://english.publictv.in/a-trophy-in-every-league-shah-rukh-khan-hails-abu-dhabi-knight-riders-after-maiden-ilt20-triumph/",
+  "https://gulfnews.com/sport/cricket/abu-dhabi-knight-riders-crowned-ilt20-season-5-champions-1.500790780",
+  "https://sports.yahoo.com/articles/la-knight-riders-win-maiden-051627423.html",
+  "https://www.newsx.com/sports/mlc-2026-final-los-angeles-knight-riders-win-maiden-title-sunil-narine-stars-in-thrilling-one-run-victory-over-washington-freedom-250085/",
+  "https://www.lakriders.us/news/lakr-clinch-their-maiden-mlc-title-in-an-absolute-thriller-at-the-oakland-coliseum-as-they-complete-a-sensational-team-performance-lakr-vs-wf-mlc-2026-final-match-review",
+  "https://espncricinfo.com/series/international-league-t20-2024-25-1462172/abu-dhabi-knight-riders-vs-sharjah-warriorz-6th-match-1462178/points-table-standings",
+  "https://en.wikipedia.org/wiki/Trinbago_Knight_Riders",
+  "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders"
+ ]
+}
