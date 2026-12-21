@@ -1,0 +1,24 @@
+{
+ "slug": "2026-12-21-pm-thirty-for-two",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "162 / THE BREAKDOWN",
+ "slides": [
+  {"type": "hero", "kicker": "VIJAY HAZARE TROPHY · MUMBAI", "grey": "30/2,\nchasing 317.", "white": "Nobody else\ngot out.", "sub": "Jaiswal 166*. Musheer 139*. Mumbai by 8 wickets.", "facts": [["287", "unbroken stand"], ["37.1", "overs needed"]]},
+  {"type": "bars", "kicker": "WHERE IT WAS WON", "title": "Runs added after\nthe 2nd wicket", "rows": [["Mumbai", "no wicket lost", 287, "287"], ["Saurashtra", "8 wickets lost", 223, "223"]], "highlight_first": true, "note": "Mumbai from 30/2 · Saurashtra from 93/2"},
+  {"type": "stat", "kicker": "THE COLLAPSE", "big": "8 for 58", "body": "Saurashtra were 258/2 with Jadeja and Gajjar set. They finished 316 all out.", "note": "Irfan Umair: 5/51 in his first List A match"},
+  {"type": "bars", "kicker": "JAISWAL THIS SEASON", "title": "Four innings.\nOut only twice.", "rows": [["v Services", "", 93, "93"], ["v J&K", "", 13, "13"], ["v Jharkhand", "", 106, "106*"], ["v Saurashtra", "", 166, "166*"]], "note": "378 runs in the 2026-27 Vijay Hazare Trophy"},
+  {"type": "text", "kicker": "WHAT IT MEANS", "title": "Runs are not\nthe problem.", "bullets": ["Two hundreds in a row", "Two hundreds in six ODIs for India", "Not picked for the Sri Lanka ODIs", "Rohit and Gill are the opening pair"], "question": "In your 2027 World Cup squad?"}
+ ],
+ "concept": "One scoreline, read as a cliffhanger. The hero sets grey '30/2, chasing 317.' against white 'Nobody else got out.' so the gap between the two lines is the whole chase. Slide 2 is the device: both teams were two down, so two bars measure what each side did from there. Mumbai added 287 for no wicket and Saurashtra 223 for eight. Slide 3 isolates the collapse, 8 for 58, the moment the target stopped growing. Slide 4 stacks Jaiswal's four innings so the last two bars jump. Slide 5 turns to the India question. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "30/2, chasing 317. Then nobody else got out.\n\nYashasvi Jaiswal made 166 not out off 111 balls and Musheer Khan 139 not out off 93 as Mumbai beat Saurashtra by 8 wickets in the Vijay Hazare Trophy on Monday. Their unbroken stand was worth 287. The chase took 37.1 overs.\n\nWhere it turned: Saurashtra were 258/2 with Vishvaraj Jadeja on his way to 147. They lost their last eight wickets for 58 runs. Left-arm seamer Irfan Umair took 5/51 in his first List A match.\n\nIt is Musheer's first List A hundred. For Jaiswal it is two in a row after 106 not out against Jharkhand. He was not picked for the ODIs against Sri Lanka, with Rohit Sharma and Shubman Gill opening for India.\n\nMumbai have won all four of their games.\n\nWould Jaiswal be in your 2027 World Cup squad? Tell us below.\n\nVia PTI, IANS, Wisden, SportsAdda and India.com.\n\n#KrayonSports #YashasviJaiswal #MusheerKhan #VijayHazareTrophy #MumbaiCricket",
+ "sources": [
+  "https://theprint.in/sport/jaiswal-musheer-tons-power-mumbai-to-8-wicket-win-over-saurashtra/3132616/",
+  "https://www.sportsadda.asia/cricket/news/mumbai-were-30-for-2-chasing-317-and-jaiswal-and-musheers-unbroken-stand-of-287-has-kept-them-unbeaten/",
+  "https://www.india.com/sports/cricket/vht-2026-27-yashasvi-jaiswals-166-musheer-khans-maiden-list-a-century-power-mumbai-to-8-wicket-win-over-saurashtra-8555510/",
+  "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/yashasvi-jaiswal-slams-consecutive-hundreds-amid-odi-limbo",
+  "https://ianslive.in/jaiswal-musheer-lead-run-fest-as-mumbai-karnataka-tn-win-in-vijay-hazare-trophy--20261221211815",
+  "https://revsportz.in/yashasvi-jaiswal-hits-166-not-out-in-vht-with-team-selection-for-zimbabwe-series-on-the-horizon/",
+  "https://www.crictracker.com/cricket-news/yashasvi-jaiswal-slams-166-off-111-balls-as-mumbai-beat-saurashtra-in-vijay-hazare-trophy-1929/"
+ ]
+}

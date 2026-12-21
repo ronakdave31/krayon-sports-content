@@ -3358,7 +3358,7 @@
   "sport": "cricket",
   "headline": "Kolkata. Trinbago. Los Angeles. Now Abu Dhabi has a title too.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-21T12:18:00Z",
   "published": null,
   "media_id": null,
@@ -3381,6 +3381,29 @@
   ],
   "hold_reason": null,
   "reel_published": "2026-12-21T12:20:36Z",
-  "note": "ILT20 final, Knight Riders now have a title in all four leagues. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Handles verified on adkriders.com and lakriders.us, added to handles.json. CPL count of 5 (India.com, Yahoo, Wikipedia) includes 2015 as Red Steel; myKhel lists 3 and gets 2015 and 2020 wrong. Fixed: headline shortened because the motion dot overlapped the full stop in the reel. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b29198a9ab6bdd1bcc14ace)."
+  "note": "ILT20 final, Knight Riders now have a title in all four leagues. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Handles verified on adkriders.com and lakriders.us, added to handles.json. CPL count of 5 (India.com, Yahoo, Wikipedia) includes 2015 as Red Steel; myKhel lists 3 and gets 2015 and 2020 wrong. Fixed: headline shortened because the motion dot overlapped the full stop in the reel. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b29198a9ab6bdd1bcc14ace). Carousel expired by the next run (2026-12-21 10:40 pm IST): stale pending posts are never published."
+ },
+ {
+  "slug": "2026-12-21-pm-thirty-for-two",
+  "series": 162,
+  "sport": "cricket",
+  "headline": "30/2, chasing 317. Nobody else got out.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-21T17:25:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": null,
+  "tags": [],
+  "sources": [
+   "https://theprint.in/sport/jaiswal-musheer-tons-power-mumbai-to-8-wicket-win-over-saurashtra/3132616/",
+   "https://www.sportsadda.asia/cricket/news/mumbai-were-30-for-2-chasing-317-and-jaiswal-and-musheers-unbroken-stand-of-287-has-kept-them-unbeaten/",
+   "https://www.india.com/sports/cricket/vht-2026-27-yashasvi-jaiswals-166-musheer-khans-maiden-list-a-century-power-mumbai-to-8-wicket-win-over-saurashtra-8555510/",
+   "https://www.wisden.com/series/vijay-hazare-trophy-2026-27/cricket-news/yashasvi-jaiswal-slams-consecutive-hundreds-amid-odi-limbo",
+   "https://ianslive.in/jaiswal-musheer-lead-run-fest-as-mumbai-karnataka-tn-win-in-vijay-hazare-trophy--20261221211815",
+   "https://revsportz.in/yashasvi-jaiswal-hits-166-not-out-in-vht-with-team-selection-for-zimbabwe-series-on-the-horizon/",
+   "https://www.crictracker.com/cricket-news/yashasvi-jaiswal-slams-166-off-111-balls-as-mumbai-beat-saurashtra-in-vijay-hazare-trophy-1929/"
+  ],
+  "hold_reason": null
  }
 ]
