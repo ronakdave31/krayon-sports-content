@@ -3299,7 +3299,7 @@
   "sport": "football",
   "headline": "Top at Christmas: Arsenal. Bottom: Man United.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-21T04:18:00Z",
   "published": null,
   "media_id": null,
@@ -3321,7 +3321,35 @@
    "https://sports.yahoo.com/soccer/articles/arsenal-3-2-manchester-united-182711072.html"
   ],
   "hold_reason": null,
-  "note": "Real new development on 132 (United were 19th, now bottom after Arsenal 3-2). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Tag @manutd from manutd.com footer; Arsenal handle not confirmed (arsenal.com would not load), left out. 4 of 34 survived, all on 10 points: Opta Analyst, Yahoo, Newswav, AtlasBig; ESPN also lists the four. Football365 says 3 (omits Wolves 2022-23), treated as its error. First time since 1936: Yahoo SG and Star News. Table: Sky. Left out: Fernandes second goal minute (52 vs 53), xG (single full-time source). Fixed: slide 2 title orphan 'twice.'. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b28a90015ed6f0fc06da21b).",
+  "note": "Real new development on 132 (United were 19th, now bottom after Arsenal 3-2). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Tag @manutd from manutd.com footer; Arsenal handle not confirmed (arsenal.com would not load), left out. 4 of 34 survived, all on 10 points: Opta Analyst, Yahoo, Newswav, AtlasBig; ESPN also lists the four. Football365 says 3 (omits Wolves 2022-23), treated as its error. First time since 1936: Yahoo SG and Star News. Table: Sky. Left out: Fernandes second goal minute (52 vs 53), xG (single full-time source). Fixed: slide 2 title orphan 'twice.'. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b28a90015ed6f0fc06da21b). Carousel expired by the 2026-12-21 1:40 pm IST run (never sent; reel was live).",
   "reel_published": "2026-12-21T04:20:28Z"
+ },
+ {
+  "slug": "2026-12-21-pm-july-to-december",
+  "series": 160,
+  "sport": "indian",
+  "headline": "July: knee surgery. December: champion.",
+  "format": "carousel",
+  "status": "pending",
+  "created": "2026-12-21T08:12:00Z",
+  "published": null,
+  "media_id": null,
+  "reel_media_id": "6b28e0137a0966409e03cb8a",
+  "tags": [],
+  "sources": [
+   "https://www.tribuneindia.com/news/sports/nikhat-zareen-jaismine-pooja-rani-shine-as-elite-womens-national-boxing-cships-2026-27-conclude",
+   "https://thebridge.in/boxing/nikhat-minakshi-national-title-qualify-worlds-58738",
+   "https://www.nationpress.com/sports/nikhat-minakshi-win-3-2-thrillers-at-nationals",
+   "https://kiosknews.app/article/e8e0efe1ca453050",
+   "https://particle.news/story/nikhat-zareen-wins-54kg-title-at-womens-nationals",
+   "https://www.newkerala.com/news/a/indian-boxer-nikhat-zareen-undergoes-successful-knee-surgery-477.htm",
+   "https://thebridge.in/boxing/explained-how-to-qualify-for-2028-la-olympics-56498",
+   "https://en.wikipedia.org/wiki/Nikhat_Zareen",
+   "https://thebridge.in/boxing/sakshi-chaudhary-beats-nikhat-zareen-cwg-asian-games-berth-56524",
+   "https://www.indiasportshub.com/articles/india-s-women-boxers-build-strong-la28-challenge-lovlina-parveen-and-priya-secure-astana-places"
+  ],
+  "hold_reason": null,
+  "reel_published": "2026-12-21T08:15:15Z",
+  "note": "Nikhat Zareen, 54kg national title. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). No tags: Nikhat's handle only seen on a third-party analytics site. 3-2 and Worlds berth: Tribune, Bridge/PTI, Nation Press, HT. Surgery July: newkerala and HT. Doha rehab: HT and Particle. Trials loss May: Bridge and HT. Left out (HT only): fourth national title, 50-day rehab, 60kg peak weight. Fixed: slide 3 'kg' descender crowding body, reel and slide 4 orphan words. Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 7766; video asset 6b28e008bcabe8abe11a209b)."
  }
 ]
