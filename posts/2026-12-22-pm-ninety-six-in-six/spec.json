@@ -1,0 +1,64 @@
+{
+ "slug": "2026-12-22-pm-ninety-six-in-six",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "166 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INDIA v SRI LANKA · 1ST T20I · RAJKOT",
+   "grey": "Sri Lanka after\n10 overs: 99/3.",
+   "white": "India after\n6 overs: 96/1.",
+   "sub": "India chased 169 with 21 balls to spare and won by five wickets.",
+   "facts": [["4/26", "Axar Patel"], ["1-0", "India lead"]]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE BRAKE",
+   "big": "69 for 5",
+   "body": "Sri Lanka's last 10 overs. They were 99/3 at halfway and finished on 168/8.",
+   "note": "Axar Patel: 4/26, his first four-wicket haul in T20Is"
+  },
+  {
+   "type": "bars",
+   "kicker": "RUNS BY PHASE",
+   "title": "Same pitch,\ndifferent speed",
+   "rows": [
+    ["India", "overs 1-6 · 1 wicket", 96, "96"],
+    ["Sri Lanka", "overs 1-10 · 3 wickets", 99, "99"],
+    ["Sri Lanka", "overs 11-20 · 5 wickets", 69, "69"]
+   ],
+   "highlight_first": true,
+   "note": "India finished on 169/5 in 16.3 overs"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE OVER",
+   "big": "32",
+   "body": "Abhishek Sharma off Maheesh Theekshana in the second over of the chase: 6, 6, 6, 6, 4, 4.",
+   "note": "Abhishek: 48 off 19 balls · Ishan Kishan: 41 off 22"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT'S NEXT",
+   "title": "1-0 up with\ntwo to play.",
+   "bullets": [
+    "Rajkot: India by 5 wickets",
+    "Cuttack: Thursday, December 24",
+    "Pune: Sunday, December 27"
+   ],
+   "question": "Can Sri Lanka hit back in Cuttack?"
+  }
+ ],
+ "concept": "A race told in two scorelines. The hero sets grey 'Sri Lanka after 10 overs: 99/3' over white 'India after 6 overs: 96/1' so the reader sees India nearly matching Sri Lanka's halfway score in four fewer overs. Slide 2 blows up the brake, 69 for 5 in Sri Lanka's last 10 overs, and pins it on Axar Patel's first T20I four-wicket haul. Slide 3 lines up the three phases as bars, with India's six-over 96 highlighted against Sri Lanka's two halves. Slide 4 makes the 32-run over the big number and spells it out ball by ball, and slide 5 is a series tracker that asks if Sri Lanka can hit back in Cuttack. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "Sri Lanka took 10 overs to make 99. India made 96 in six.\n\nIndia (@indiancricketteam) beat Sri Lanka (@officialslc) by five wickets in the first T20I in Rajkot on Tuesday. Sri Lanka were 99/3 at halfway with Kamindu Mendis hitting 58 off 26 balls. Then they managed just 69 for 5 in the last 10 overs and finished on 168/8. Axar Patel took 4/26, his first four-wicket haul in T20Is.\n\nThe chase was over early. Abhishek Sharma hit Maheesh Theekshana for 6, 6, 6, 6, 4, 4 in the second over and made 48 off 19 balls. Ishan Kishan added 41 off 22. India were 96/1 after the powerplay and got home in 16.3 overs.\n\nIndia lead the three-match series 1-0. Next stop: Cuttack on Thursday.\n\nCan Sri Lanka hit back in Cuttack? Tell us below.\n\nVia Deccan Herald, Daily Mirror (Sri Lanka), NewsBytes and Wisden.\n\n#KrayonSports #INDvSL #TeamIndia #AxarPatel #AbhishekSharma",
+ "sources": [
+  "https://www.deccanherald.com/sports/india-beat-sri-lanka-by-5-wickets-in-first-t20i-4264307",
+  "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
+  "https://www.newsbytesapp.com/news/sports/india-vs-sri-lanka-rajkot-t20i-key-stats/story",
+  "https://www.thesports247.com/cricket/1st-t20i-abhishek-sharmas-six-hitting-blitz-powers-india-to-five-wicket-win-over-sri-lanka/",
+  "https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patels-career-best-4-26-restricts-sri-lanka-to-1688-against-india",
+  "https://sportsdigest.in/axar-patel-sri-lanka-t20i/232532/",
+  "https://wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
+ ]
+}
