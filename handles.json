@@ -83,5 +83,10 @@
   "handle": "blackcapsnz",
   "source": "https://nzc.nz/corporate/social-media",
   "verified": "2026-12-22"
+ },
+ "Aston Villa": {
+  "handle": "astonvilla",
+  "source": "https://www.avfc.co.uk/club/legal/accessibility",
+  "verified": "2026-12-22"
  }
 }

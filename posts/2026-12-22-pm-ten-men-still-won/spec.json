@@ -1,0 +1,85 @@
+{
+ "slug": "2026-12-22-pm-ten-men-still-won",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "164 / RESULT",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "CHELSEA 0-2 ASTON VILLA · PREMIER LEAGUE",
+   "grey": "Down to ten men\nfor 35+ minutes.",
+   "white": "Still won 2-0.",
+   "sub": "Alysson scored both. Chelsea had two goals ruled out.",
+   "facts": [
+    [
+     "2",
+     "Alysson goals, in the 9th and 37th minutes"
+    ],
+    [
+     "7th",
+     "Villa's place now, above Chelsea"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "Two goals early.\nThen hold on.",
+   "bullets": [
+    "9': Alysson puts Villa ahead",
+    "37': Alysson again for 2-0",
+    "55': João Gomes off, second yellow",
+    "Two Chelsea goals ruled out for offside"
+   ],
+   "footnote": "A straight red for Alysson was overturned after a VAR review"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE RUN",
+   "big": "12",
+   "body": "Premier League games unbeaten for Aston Villa after Monday's win.",
+   "note": "Villa have lost 3 of their 16 league games"
+  },
+  {
+   "type": "bars",
+   "kicker": "THE TABLE",
+   "title": "Villa jump\nabove Chelsea.",
+   "rows": [
+    [
+     "Aston Villa",
+     "7th · 16 played",
+     25,
+     "25 pts"
+    ],
+    [
+     "Chelsea",
+     "10th · 16 played",
+     23,
+     "23 pts"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Points after Monday night"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "Villa climb.\nChelsea slip.",
+   "bullets": [
+    "Villa: 12 league games without a defeat",
+    "Chelsea: 7 league defeats in 16 games",
+    "Villa now sit two points above Chelsea"
+   ],
+   "question": "Can Villa keep this run going?"
+  }
+ ],
+ "concept": "The story is not just a 2-0 away win: it is a 2-0 held with ten men while Chelsea had two goals chalked off. The hero uses our grey line then white line device so 'Down to ten men for 35+ minutes.' lands on the payoff 'Still won 2-0.' Slide 2 is a minute timeline (9, 37, 55, then the offside calls) so the shape of the night reads at a glance. Slide 3 turns the bigger meaning into one number, 12 games unbeaten, slide 4 is a simple two-bar table snapshot from zero showing Villa jump Chelsea, and slide 5 splits the meaning before asking if the run lasts. Green football key, type and shapes only, no photos, no crests.",
+ "caption": "Ten men for more than 35 minutes. Villa still won 2-0.\n\nAston Villa (@astonvilla) beat Chelsea (@chelseafc) 2-0 at Stamford Bridge on Monday night.\n\nAlysson scored in the 9th and 37th minutes. João Gomes was sent off for a second yellow card in the 55th. Chelsea pushed for the rest of the game and had two goals ruled out for offside. A straight red card for Alysson was overturned after a VAR review.\n\nWhy it matters: Villa are now 12 Premier League games unbeaten. They move up to 7th on 25 points and Chelsea drop to 10th on 23.\n\nCan Villa keep this run going? Tell us below.\n\nVia ESPN, Sky Sports and Chelsea FC.\n\n#KrayonSports #PremierLeague #CHEAVL #AstonVilla #Chelsea",
+ "sources": [
+  "https://www.espn.com/soccer/report/_/gameId/401879202",
+  "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+  "https://www.chelseafc.com/en/news/article/match-report-chelsea-0-2-aston-villa?ssoc=1",
+  "https://dave.sport/news/chelsea-aston-villa-alysson-report/",
+  "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21"
+ ]
+}
