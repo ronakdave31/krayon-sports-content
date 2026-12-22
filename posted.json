@@ -3457,5 +3457,33 @@
   "hold_reason": null,
   "reel_published": "2026-12-22T08:14:37Z",
   "note": "Chelsea 0-2 Aston Villa, Stamford Bridge, Mon 21 Dec. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2a315ce90b388d3861265d), carousel to grid with userTags astonvilla + chelseafc on slide 1. Both 'sending' at last check. Carousels no longer held for spam: the 2026-12-22 am carousel went out fine ('sent'). YouTube package discontinued per Ronak (2026-12-08). @astonvilla verified from avfc.co.uk footer, added to handles.json; @chelseafc from handles.json. Alysson 9' and 37', Gomes 2nd yellow 55', Alysson red overturned by VAR, two Chelsea goals offside: ESPN, Sky, Chelsea FC, dave.sport. Unbeaten 12: ESPN, Sky, dave. Villa 7th 25 pts, Chelsea 10th 23: ESPN, dave (25, two ahead), Sky (positions); NBC pre-match table consistent. Left out: name of second disallowed scorer (ESPN Neto vs others Joao Pedro), attendance (39,699 vs 39,669), Manzambi assists, Alysson 7 in 7 and other Sky-only stats, Alonso/Emery quotes. Fixed: closing question shortened so '2027?' no longer sat alone on a line in the reel."
+ },
+ {
+  "slug": "2026-12-22-pm-fourth-team",
+  "series": 165,
+  "sport": "cricket",
+  "headline": "Last IPL game: 2023. Next one: as KKR captain.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-22T12:10:00Z",
+  "published": "2026-12-22T12:15:11Z",
+  "media_id": "6b2a69cf567320170e75f726",
+  "reel_media_id": "6b2a69c4f8057d7efacd5b6e",
+  "tags": [
+   "@kkriders"
+  ],
+  "sources": [
+   "https://www.skysports.com/cricket/news/13626547/ben-stokes-named-captain-of-kolkata-knight-riders-for-2027-season-following-bidding-war-at-ipl-auction",
+   "https://www.tribuneindia.com/news/cricket/ben-stokes-appointed-kolkata-knight-riders-captain-for-ipl-2027/",
+   "https://sports.yahoo.com/cricket/articles/ben-stokes-named-kolkata-knight-195500429.html",
+   "https://www.kkr.in/",
+   "https://www.oneindia.com/sports/cricket/ben-stokes-sold-to-kkr-for-14-crore-after-intense-bidding-war-with-rcb-8290831.html",
+   "https://www.mykhel.com/cricket/ben-stokes-ipl-salary-history-total-earnings-compared-after-kkr-sign-him-for-rs-14-crore-in-ipl-202-461987.html",
+   "https://sportsdigest.in/ben-stokes-ipl-salary/231993/",
+   "https://thecricscope.com/cricket-statistics/ben-stokes-ipl-stats/"
+  ],
+  "hold_reason": null,
+  "reel_published": "2026-12-22T12:15:00Z",
+  "note": "Ben Stokes named KKR captain for IPL 2027 (announced 21 Dec), replacing Ajinkya Rahane. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2a69ae6b687b80131e8d6c), carousel to grid with userTag kkriders on slide 1. Both 'sending' at last check. YouTube package discontinued per Ronak (2026-12-08). @kkriders verified from kkr.in footer, added to handles.json. No Stokes tag: handle not seen on an official page. Rs 14 cr: Sky, PTI/Tribune, Willow/Yahoo, OneIndia. Bidding war with RCB: Sky, OneIndia. Replaces Rahane: Sky, PTI (they differ on when Rahane retired, so no date printed). Three titles 2012/2014/2024: Willow, Sky+PTI (three-time). Prices 14.5/12.5/16.25: myKhel, SportsDigest, Cricscope. 45 games/935 runs/28 wkts: Sky, SportsDigest, Cricscope. Two hundreds: SportsDigest, Cricscope. Left out: 2017 MVP (Cricscope says top three only), base price/7x (OneIndia only), missed 2026 playoffs and 27 March start (Sky only). Fixed: slide 2 value labels and note ran past the right margin (dropped 'Rs', shorter note); caption comma before 'and' removed."
  }
 ]
