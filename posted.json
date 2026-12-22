@@ -3485,5 +3485,33 @@
   "hold_reason": null,
   "reel_published": "2026-12-22T12:15:00Z",
   "note": "Ben Stokes named KKR captain for IPL 2027 (announced 21 Dec), replacing Ajinkya Rahane. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2a69ae6b687b80131e8d6c), carousel to grid with userTag kkriders on slide 1. Both 'sending' at last check. YouTube package discontinued per Ronak (2026-12-08). @kkriders verified from kkr.in footer, added to handles.json. No Stokes tag: handle not seen on an official page. Rs 14 cr: Sky, PTI/Tribune, Willow/Yahoo, OneIndia. Bidding war with RCB: Sky, OneIndia. Replaces Rahane: Sky, PTI (they differ on when Rahane retired, so no date printed). Three titles 2012/2014/2024: Willow, Sky+PTI (three-time). Prices 14.5/12.5/16.25: myKhel, SportsDigest, Cricscope. 45 games/935 runs/28 wkts: Sky, SportsDigest, Cricscope. Two hundreds: SportsDigest, Cricscope. Left out: 2017 MVP (Cricscope says top three only), base price/7x (OneIndia only), missed 2026 playoffs and 27 March start (Sky only). Fixed: slide 2 value labels and note ran past the right margin (dropped 'Rs', shorter note); caption comma before 'and' removed."
+ },
+ {
+  "slug": "2026-12-22-pm-ninety-six-in-six",
+  "series": 166,
+  "sport": "cricket",
+  "headline": "Sri Lanka after 10 overs: 99/3. India after 6 overs: 96/1.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-22T17:05:00Z",
+  "published": "2026-12-22T17:15:42Z",
+  "media_id": "6b2ab03ec97acf3c10c1677b",
+  "reel_media_id": "6b2ab034325413f17a62e71a",
+  "reel_published": "2026-12-22T17:15:32Z",
+  "tags": [
+   "@indiancricketteam",
+   "@officialslc"
+  ],
+  "sources": [
+   "https://www.deccanherald.com/sports/india-beat-sri-lanka-by-5-wickets-in-first-t20i-4264307",
+   "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
+   "https://www.newsbytesapp.com/news/sports/india-vs-sri-lanka-rajkot-t20i-key-stats/story",
+   "https://www.thesports247.com/cricket/1st-t20i-abhishek-sharmas-six-hitting-blitz-powers-india-to-five-wicket-win-over-sri-lanka/",
+   "https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patels-career-best-4-26-restricts-sri-lanka-to-1688-against-india",
+   "https://sportsdigest.in/axar-patel-sri-lanka-t20i/232532/",
+   "https://wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
+  ],
+  "hold_reason": null,
+  "note": "India beat Sri Lanka by 5 wkts, 1st T20I Rajkot, 22 Dec. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2ab0232338ad25ef053ce4), carousel to grid with userTags on slide 1. Both 'sending' at last check. YouTube package discontinued per Ronak (2026-12-08). 99/3 at 10 ov: thehawk, sportsdigest, thesports247. 168/8: DH, thehawk, thesports247. 69 for 5 last 10: thehawk, thesports247. Axar 4/26 first T20I four-fer: DH, newsbytes, sportsdigest. 96/1 after 6: newsbytes, thesports247. 169/5 in 16.3: DH, newsbytes, thesports247. Abhishek 48 off 19 + 32 off Theekshana over: Daily Mirror, newsbytes (6,6,6,6,4,4 from thesports247 with 32 total matching). Kishan 41 off 22: Daily Mirror, newsbytes. Cuttack 24 Dec, Pune 27 Dec: Wisden, cricketnews. Left out: player of the match (not found on any page). No Axar/Abhishek tags: handles not verified this run."
  }
 ]
