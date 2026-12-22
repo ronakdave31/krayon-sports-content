@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-22-am-seven-for-fifty",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "163 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "AUSTRALIA v NEW ZEALAND · ADELAIDE",
+   "grey": "223/3,\nchasing 351.",
+   "white": "All out\nfor 273.",
+   "sub": "New Zealand won the 2nd Test by 77 runs on day five.",
+   "facts": [
+    [
+     "7 for 50",
+     "the collapse"
+    ],
+    [
+     "1-0",
+     "NZ lead the series"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE TURN",
+   "big": "7 for 50",
+   "body": "Australia were 188/3 at tea. At 223, Cameron Green was run out for 40 and the chase fell apart.",
+   "note": "Green hesitated on a single. Glenn Phillips ran him out."
+  },
+  {
+   "type": "bars",
+   "kicker": "WHO TOOK THE 10",
+   "title": "Australia's\nsecond innings",
+   "rows": [
+    [
+     "Fisher",
+     "Matt · 4/48",
+     4,
+     "4"
+    ],
+    [
+     "Ravindra",
+     "Rachin · 3/28",
+     3,
+     "3"
+    ],
+    [
+     "Rae",
+     "Michael · 2/52",
+     2,
+     "2"
+    ],
+    [
+     "Run out",
+     "Cameron Green",
+     1,
+     "1"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Ravindra took the last wicket, Mitchell Swepson"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE WAIT",
+   "big": "2011",
+   "body": "New Zealand's last Test win in Australia before this one: by seven runs in Hobart. A 15-year wait.",
+   "note": "Player of the Match: Nathan Smith"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "1-0 up with\ntwo to play.",
+   "bullets": [
+    "Perth: drawn",
+    "Adelaide: New Zealand by 77",
+    "Melbourne: Boxing Day Test",
+    "Sydney: still to come"
+   ],
+   "question": "Can New Zealand win the series?"
+  }
+ ],
+ "concept": "A chase read as two scorelines. The hero puts grey '223/3, chasing 351.' over white 'All out for 273.' so the drop between the lines is the story, and the 77-run margin sits underneath as the punchline. Slide 2 blows up the collapse, 7 for 50, and pins it to the moment it began: Cameron Green's run out. Slide 3 is a wicket ledger, one bar per wicket-taker, so Fisher, Ravindra, Rae and the run out add up to all ten. Slide 4 turns the year 2011 into the big number to show how long New Zealand had waited, and slide 5 lays the four venues out as a series tracker before asking if they can finish the job. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "223/3, chasing 351. Then Australia were all out for 273.\n\nNew Zealand (@blackcapsnz) beat Australia by 77 runs in the second Test in Adelaide on Monday. Australia were 188/3 at tea and still on course. At 223, Cameron Green hesitated on a single and Glenn Phillips ran him out for 40. The last seven wickets fell for 50 runs.\n\nMatt Fisher took 4/48 and Rachin Ravindra 3/28, including the final wicket. Michael Rae took two. Nathan Smith was Player of the Match.\n\nIt is New Zealand's first Test win in Australia since a seven-run win in Hobart in 2011. After a draw in Perth they lead 1-0 with the Boxing Day Test in Melbourne and Sydney to come.\n\nCan New Zealand win the series? Tell us below.\n\nVia ESPNcricinfo, ABC and Al Jazeera.\n\n#KrayonSports #AUSvNZ #BlackCaps #TestCricket #RachinRavindra",
+ "sources": [
+  "https://www.espn.com.au/cricket/series/24270/report/1528712/australia-vs-new-zealand-2nd-test-24270",
+  "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+  "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket",
+  "https://nzc.nz/corporate/social-media"
+ ]
+}

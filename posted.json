@@ -3389,7 +3389,7 @@
   "sport": "cricket",
   "headline": "30/2, chasing 317. Nobody else got out.",
   "format": "carousel",
-  "status": "pending",
+  "status": "expired",
   "created": "2026-12-21T17:12:00Z",
   "published": null,
   "media_id": null,
@@ -3406,6 +3406,6 @@
   ],
   "hold_reason": null,
   "reel_published": "2026-12-21T17:13:52Z",
-  "note": "Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 7766; video asset 6b295e47beeb9a669f2d5210). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). No tags: no officially verified handle found for Jaiswal, Musheer or the Mumbai team. Zimbabwe ODI squad had not been announced at time of posting, so slide 5 avoids it. Stand length in balls left out (sources say 179 and 183)."
+  "note": "Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 7766; video asset 6b295e47beeb9a669f2d5210). Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). No tags: no officially verified handle found for Jaiswal, Musheer or the Mumbai team. Zimbabwe ODI squad had not been announced at time of posting, so slide 5 avoids it. Stand length in balls left out (sources say 179 and 183). Carousel expired by the 2026-12-22 9:40 am IST run (never sent; reel was live)."
  }
 ]
