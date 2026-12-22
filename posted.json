@@ -3431,5 +3431,31 @@
   "hold_reason": null,
   "reel_published": "2026-12-22T04:14:59Z",
   "note": "NZ beat Australia by 77 in the 2nd Test in Adelaide, first Test win in Australia since Hobart 2011. Carousel HELD (pending): earlier Buffer carousels flagged by Instagram as 'potential spam', so not sent without Ronak's go-ahead. YouTube package discontinued per Ronak (2026-12-08). Tag @blackcapsnz from nzc.nz/corporate/social-media, added to handles.json. 223/3 to 273 all out, target 351, 188/3 at tea, Green run out 40: ABC, ESPN, Al Jazeera. Fisher 4/48, Ravindra 3/28: ESPN and Al Jazeera (Ravindra also ABC). Rae 2/52: ESPN scorecard, two wickets in AJ. Series 1-0 after Perth draw: ESPN and AJ. Left out: 'fourth Test win in Australia ever' (ABC only), Latham third NZ captain to win there (AJ only), 29 balls left (ESPN only). Fixed: slide 3 'RACHIN RAVINDRA' cut off by the bar (surnames now), slide 4 '15 years' descender touching body text (big number now '2011'). Reel sent via Buffer shareNow (shared to feed, thumbnailOffset 8800; video asset 6b29f935d29141a98f4bde6a). Carousel published 2026-12-22 on Ronak's command ('Do carousel post on grid and videos on reel section'), userTag blackcapsnz on slide 1. Reel was already shared to feed (sent 04:17:56Z, instagram.com/reel/DhPLA7BQL3j); from now on reels go to the Reels tab only."
+ },
+ {
+  "slug": "2026-12-22-pm-ten-men-still-won",
+  "series": 164,
+  "sport": "football",
+  "headline": "Down to ten men for 35+ minutes. Still won 2-0.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-22T08:12:00Z",
+  "published": "2026-12-22T08:15:01Z",
+  "media_id": "6b2a3185ff865ad6e848528e",
+  "reel_media_id": "6b2a316d57bf19be84fd64d9",
+  "tags": [
+   "@astonvilla",
+   "@chelseafc"
+  ],
+  "sources": [
+   "https://www.espn.com/soccer/report/_/gameId/401879202",
+   "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+   "https://www.chelseafc.com/en/news/article/match-report-chelsea-0-2-aston-villa?ssoc=1",
+   "https://dave.sport/news/chelsea-aston-villa-alysson-report/",
+   "https://www.nbcsports.com/soccer/live/chelsea-vs-aston%20villa-live-updates-score-goals-highlights-stats-2026-december-21"
+  ],
+  "hold_reason": null,
+  "reel_published": "2026-12-22T08:14:37Z",
+  "note": "Chelsea 0-2 Aston Villa, Stamford Bridge, Mon 21 Dec. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2a315ce90b388d3861265d), carousel to grid with userTags astonvilla + chelseafc on slide 1. Both 'sending' at last check. Carousels no longer held for spam: the 2026-12-22 am carousel went out fine ('sent'). YouTube package discontinued per Ronak (2026-12-08). @astonvilla verified from avfc.co.uk footer, added to handles.json; @chelseafc from handles.json. Alysson 9' and 37', Gomes 2nd yellow 55', Alysson red overturned by VAR, two Chelsea goals offside: ESPN, Sky, Chelsea FC, dave.sport. Unbeaten 12: ESPN, Sky, dave. Villa 7th 25 pts, Chelsea 10th 23: ESPN, dave (25, two ahead), Sky (positions); NBC pre-match table consistent. Left out: name of second disallowed scorer (ESPN Neto vs others Joao Pedro), attendance (39,699 vs 39,669), Manzambi assists, Alysson 7 in 7 and other Sky-only stats, Alonso/Emery quotes. Fixed: closing question shortened so '2027?' no longer sat alone on a line in the reel."
  }
 ]
