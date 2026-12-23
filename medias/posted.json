@@ -298,12 +298,12 @@
   "format": "reel",
   "look": "custom: illustrated night street of three identical gym shopfronts, one turns into a brand",
   "moment": null,
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-23T11:23:13+00:00",
-  "published": null,
+  "published": "2026-12-23T12:30:14Z",
   "buffer_post_id": null,
-  "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_reel_id": "6b2bbed6db0139869a6eb675",
+  "buffer_linkedin_id": "6b2bbee61d44d11463635554",
   "sources": [
    "https://bankbazaar.com/indian-holiday/public-holidays-in-december.html (moment scan: Christmas Day is Fri 25 Dec 2026, Christmas Eve 24 Dec)",
    "https://www.incredibleindia.gov.in/en/festivals-and-events/christmas (moment scan)",
@@ -313,6 +313,8 @@
    "reel": "https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/0a61b5df0c6950ce1824a3ce184b8accc43c9db5/medias/posts/2026-12-23-same-dumbbells/reel.mp4",
    "cover": "https://raw.githubusercontent.com/ronakdave31/krayon-sports-content/0a61b5df0c6950ce1824a3ce184b8accc43c9db5/medias/posts/2026-12-23-same-dumbbells/reel-cover.jpg"
   },
-  "go_live": "2026-12-23T18:00:00+05:30"
+  "go_live": "2026-12-23T18:00:00+05:30",
+  "buffer_asset_id": "6b2bb3bc4c418fbcbed43dc1",
+  "published_ist": "2026-12-23 18:00 IST"
  }
 ]
