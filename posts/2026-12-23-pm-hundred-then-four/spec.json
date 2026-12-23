@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-23-pm-hundred-then-four",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "169 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "SA v INDIA · 3RD WOMEN'S ODI",
+   "grey": "131 with\nthe bat.",
+   "white": "4/31 with\nthe ball.",
+   "sub": "Shafali Verma's maiden ODI hundred, then four wickets. India won by 154 runs to sweep South Africa 3-0.",
+   "facts": [
+    [
+     "378/5",
+     "India"
+    ],
+    [
+     "224",
+     "South Africa"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "HOW INDIA GOT 378",
+   "title": "Two hundreds,\ntwo finishers",
+   "rows": [
+    [
+     "Mandhana",
+     "117 balls",
+     137,
+     "137"
+    ],
+    [
+     "Shafali",
+     "119 balls",
+     131,
+     "131"
+    ],
+    [
+     "Jemimah",
+     "19 balls",
+     37,
+     "37*"
+    ],
+    [
+     "Deepti",
+     "16 balls",
+     27,
+     "27*"
+    ]
+   ],
+   "highlight_first": false,
+   "note": "Mandhana: 15th ODI ton, level with Lanning"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE STAND",
+   "big": "255",
+   "body": "Mandhana and Shafali for the second wicket: India's highest stand for that wicket in women's ODIs.",
+   "note": "India finished on 378/5 after choosing to bat"
+  },
+  {
+   "type": "stat",
+   "kicker": "THEN SHE BOWLED",
+   "big": "4/31",
+   "body": "Shafali took four wickets as South Africa were bowled out for 224 in 38.3 overs, chasing 379.",
+   "note": "Top scorer for South Africa: Anneke Bosch, 65"
+  },
+  {
+   "type": "text",
+   "kicker": "THE SERIES",
+   "title": "Three ODIs.\nThree wins.",
+   "bullets": [
+    "1st ODI: India by 80 runs",
+    "2nd ODI: India by 130 runs",
+    "3rd ODI: India by 154 runs"
+   ],
+   "question": "Should India use Shafali's bowling more?"
+  }
+ ],
+ "concept": "One player, two scorelines. The hero sets grey '131 with the bat' over white '4/31 with the ball' so the reader gets the double act before anything else. Slide 2 lines up India's top four scores as bars to show how 378 was built: two hundreds up top and two quick finishers. Slide 3 blows up the 255 stand, India's best for the second wicket in women's ODIs, and slide 4 turns to the ball with Shafali's 4/31. Slide 5 is a series tracker with the three winning margins growing from 80 to 154, ending on a question about her bowling. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "131 with the bat. Then 4/31 with the ball.\n\nShafali Verma made her maiden ODI hundred in Bloemfontein and then took four wickets as India (@indiancricketteam) beat South Africa by 154 runs in the third ODI.\n\nShe and Smriti Mandhana put on 255 for the second wicket, India's highest stand for that wicket in women's ODIs. Mandhana made 137 off 117 balls, her 15th ODI hundred, level with Meg Lanning for the most in women's ODIs. Shafali made 131 off 119. Jemimah Rodrigues (37* off 19) and Deepti Sharma (27* off 16) took India to 378/5.\n\nSouth Africa were bowled out for 224 in 38.3 overs. India win the series 3-0: by 80 runs, then 130, then 154.\n\nShould India use Shafali's bowling more? Tell us below.\n\nVia Female Cricket, India Sports Hub, Nation Press and Yahoo Sports.\n\n#KrayonSports #WomenInBlue #SAvIND #ShafaliVerma #SmritiMandhana",
+ "sources": [
+  "https://femalecricket.com/india-women-tour-of-south-africa-2026/101853-india-women-beat-south-africa-by-154-runs-to-sweep-odi-series-3-0.html",
+  "https://www.indiasportshub.com/articles/smriti-mandhana-and-shafali-verma-script-historic-double-century-show-as-india-sweep-south-africa-3-0",
+  "https://www.nationpress.com/sports/shafalis-ton-4-wickets-seal-indias-3-0-sweep",
+  "https://sports.yahoo.com/general/articles/smriti-mandhana-shafali-verma-shine-065400479.html",
+  "https://www.freepressjournal.in/sports/india-women-beat-south-africa-by-154-runs-as-smriti-mandhana-and-shafali-vermas-centuries-seal-3-0-odi-series-whitewash-watch",
+  "https://thelivingdraft.com/sports/south-africa-women-vs-india-women-3rd-odi",
+  "https://www.bcci.tv/news"
+ ]
+}
