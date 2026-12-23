@@ -300,7 +300,7 @@
   "moment": null,
   "status": "published",
   "created": "2026-12-23T11:23:13+00:00",
-  "published": "2026-12-23T12:30:14Z",
+  "published": "2026-12-23T12:30:53Z",
   "buffer_post_id": null,
   "buffer_reel_id": "6b2bbed6db0139869a6eb675",
   "buffer_linkedin_id": "6b2bbee61d44d11463635554",
@@ -315,6 +315,8 @@
   },
   "go_live": "2026-12-23T18:00:00+05:30",
   "buffer_asset_id": "6b2bb3bc4c418fbcbed43dc1",
-  "published_ist": "2026-12-23 18:00 IST"
+  "published_ist": "2026-12-23 18:00 IST",
+  "sent_instagram": "2026-12-23T12:32:16Z",
+  "sent_linkedin": "2026-12-23T12:30:53Z"
  }
 ]
