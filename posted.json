@@ -3563,5 +3563,32 @@
    "https://www.mykhel.com/wrestling/pwl-auction-sujeet-kalkal-becomes-costliest-wrestler-with-67-lakh-up-dominators-deal-check-full-460515.html"
   ],
   "reel_published": "2026-12-23T08:14:24Z"
+ },
+ {
+  "slug": "2026-12-23-pm-hundred-then-four",
+  "series": 169,
+  "sport": "cricket",
+  "headline": "131 with the bat. 4/31 with the ball.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-23T12:10:00Z",
+  "published": "2026-12-23T12:15:54Z",
+  "media_id": "6b2bbb7adb0139869a6d3488",
+  "reel_media_id": "6b2bbb85db0139869a6d39d4",
+  "reel_published": "2026-12-23T12:16:05Z",
+  "tags": [
+   "@indiancricketteam"
+  ],
+  "sources": [
+   "https://femalecricket.com/india-women-tour-of-south-africa-2026/101853-india-women-beat-south-africa-by-154-runs-to-sweep-odi-series-3-0.html",
+   "https://www.indiasportshub.com/articles/smriti-mandhana-and-shafali-verma-script-historic-double-century-show-as-india-sweep-south-africa-3-0",
+   "https://www.nationpress.com/sports/shafalis-ton-4-wickets-seal-indias-3-0-sweep",
+   "https://sports.yahoo.com/general/articles/smriti-mandhana-shafali-verma-shine-065400479.html",
+   "https://www.freepressjournal.in/sports/india-women-beat-south-africa-by-154-runs-as-smriti-mandhana-and-shafali-vermas-centuries-seal-3-0-odi-series-whitewash-watch",
+   "https://thelivingdraft.com/sports/south-africa-women-vs-india-women-3rd-odi",
+   "https://www.bcci.tv/news"
+  ],
+  "hold_reason": null,
+  "note": "3rd women's ODI, Bloemfontein: India 378/5 beat South Africa 224 by 154 runs, 3-0 sweep. Shafali 131 + 4/31, Mandhana 137 (15th ODI ton, level with Lanning), 255 2nd-wkt stand. Status 'sending' at last check. Reel thumbnailOffset 8800, shouldShareToFeed false. Fix during checks: shortened bar names and note (overlap/cut off), shortened hero kicker (touched reel edge). No handles verified for Mandhana or Shafali, so not tagged. YouTube package skipped per runbook (discontinued 2026-12-08)."
  }
 ]
