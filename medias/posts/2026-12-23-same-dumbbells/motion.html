@@ -1,0 +1,135 @@
+<!doctype html><meta charset="utf-8"><style>
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0E0E0E}
+.sc{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.a{position:absolute}
+.mono{font-family:'DM Mono',monospace}
+.big{font-weight:700;letter-spacing:-.045em;line-height:.92}
+.w{display:inline-block;will-change:transform}
+.shop{position:absolute;top:0;width:310px;height:620px}
+.item{position:absolute;left:90px;width:920px;display:flex;align-items:center;gap:30px;font-size:54px;font-weight:700;letter-spacing:-.025em;color:#0E0E0E}
+.box{width:76px;height:76px;border-radius:18px;border:6px solid #0E0E0E;flex:none;position:relative}
+.box svg{position:absolute;left:4px;top:4px}
+</style><body>
+
+<!-- S1 hook -->
+<div class="sc" id="s1" style="background:#0E0E0E;color:#F2F0EA">
+  <div class="a mono" style="left:80px;top:250px;font-size:30px;letter-spacing:.14em;color:#8F8D86">BRANDING × FITNESS</div>
+  <div class="a big" id="h1" style="left:76px;top:340px;font-size:190px">
+    <div><span class="w">Every</span> <span class="w">gym</span></div>
+    <div><span class="w">has</span> <span class="w">the</span></div>
+    <div><span class="w">same</span></div>
+    <div><span class="w" style="color:#FF5436">dumbbells.</span></div>
+  </div>
+  <svg class="a" id="db" style="left:240px;top:1270px" width="600" height="220" viewBox="0 0 600 220">
+    <rect x="120" y="96" width="360" height="28" rx="10" fill="#8F8D86"/>
+    <rect x="40" y="30" width="70" height="160" rx="18" fill="#F2F0EA"/><rect x="0" y="60" width="50" height="100" rx="14" fill="#F2F0EA"/>
+    <rect x="490" y="30" width="70" height="160" rx="18" fill="#F2F0EA"/><rect x="550" y="60" width="50" height="100" rx="14" fill="#F2F0EA"/>
+  </svg>
+</div>
+
+<!-- S2-S4 street -->
+<div class="sc" id="st" style="background:#151515;color:#F2F0EA">
+  <div class="a big" id="t2" style="left:76px;top:230px;font-size:104px;width:940px">And every January,<br>the <span style="color:#FF5436">same offer.</span></div>
+  <div class="a big" id="t3" style="left:76px;top:230px;font-size:104px;width:940px">So which one do<br>they <span style="color:#3D63FF">walk into?</span></div>
+  <div class="a big" id="t4" style="left:76px;top:230px;font-size:104px;width:940px">The one that<br>feels like <span style="color:#FF5436">theirs.</span></div>
+  <div class="a" id="street" style="left:0;top:720px;width:1080px;height:760px">
+    <div class="a" style="left:0;top:640px;width:1080px;height:12px;background:#2a2a2a"></div>
+    <div class="a" style="left:0;top:652px;width:1080px;height:120px;background:#1d1d1d"></div>
+    <div id="shops"></div>
+  </div>
+  <svg class="a" id="pin" style="left:0;top:0;z-index:10" width="90" height="120" viewBox="0 0 90 120">
+    <path d="M45 118 C45 118 6 70 6 44 A39 39 0 0 1 84 44 C84 70 45 118 45 118Z" fill="#3D63FF"/><circle cx="45" cy="44" r="15" fill="#F2F0EA"/></svg>
+  <div class="a mono" id="note" style="left:80px;top:1560px;font-size:28px;color:#8F8D86">three imagined gyms on one imagined street</div>
+</div>
+
+<!-- S5 checklist -->
+<div class="sc" id="s5" style="background:#F2F0EA;color:#0E0E0E">
+  <div class="a mono" style="left:90px;top:250px;font-size:30px;letter-spacing:.14em;color:#6a6862">WHAT A BRAND GIVES A GYM</div>
+  <div class="a big" style="left:84px;top:320px;font-size:118px">A reason to pick<br><span style="color:#7C3AED">you</span> over the<br>same iron.</div>
+  <div id="items"></div>
+</div>
+
+<!-- S6 end -->
+<div class="sc" id="s6" style="background:#FF5436;color:#0E0E0E">
+  <div class="a big" id="e1" style="left:76px;top:360px;font-size:150px">January fills<br>the floor.</div>
+  <div class="a big" id="e2" style="left:76px;top:720px;font-size:150px;color:#F2F0EA">Your brand<br>keeps it full.</div>
+  <div class="a" id="e3" style="left:80px;top:1130px;font-size:46px;line-height:1.25;width:860px">Branding for gyms, studios and sports brands.</div>
+  <div class="a" id="cta" style="left:80px;top:1300px;background:#0E0E0E;color:#F2F0EA;font:400 40px 'DM Mono';padding:26px 40px;border-radius:60px">krayonmedias.com</div>
+  <img class="a" src="krayon-black.svg" style="left:80px;top:1500px;height:64px">
+</div>
+
+<script>
+const C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,s,d)=>C((t-s)/d);
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);
+
+// build shops
+const xs=[40,385,730];
+let html='';
+xs.forEach((x,i)=>{html+=`<div class="shop" id="sh${i}" style="left:${x}px">
+<svg width="310" height="640" viewBox="0 0 310 640">
+ <rect id="wall${i}" x="0" y="40" width="310" height="600" fill="#3a3a3a"/>
+ <rect x="-6" y="20" width="322" height="40" fill="#2b2b2b"/>
+ <rect id="sign${i}" x="25" y="85" width="260" height="90" rx="10" fill="#F2F0EA"/>
+ <g id="dbs${i}"><rect x="100" y="124" width="110" height="12" rx="4" fill="#0E0E0E"/><rect x="82" y="104" width="22" height="52" rx="6" fill="#0E0E0E"/><rect x="206" y="104" width="22" height="52" rx="6" fill="#0E0E0E"/></g>
+ <rect id="win${i}" x="25" y="215" width="160" height="230" rx="6" fill="#5a5a5a"/>
+ <rect x="205" y="215" width="80" height="425" rx="6" fill="#222"/>
+ <circle cx="270" cy="430" r="6" fill="#8F8D86"/>
+</svg>
+<div class="a" id="ban${i}" style="left:18px;top:300px;width:200px;background:#FF5436;color:#0E0E0E;transform:rotate(-8deg);border-radius:10px;padding:14px 12px;text-align:center">
+ <div style="font:400 22px 'DM Mono';letter-spacing:.06em">NEW YEAR OFFER</div><div style="font-weight:700;font-size:56px;letter-spacing:-.03em;line-height:1">50% OFF</div></div>
+<div class="a" id="nm${i}" style="left:25px;top:85px;width:260px;height:90px;display:flex;flex-direction:column;justify-content:center;align-items:center;opacity:0">
+ <div style="font-weight:700;font-size:46px;letter-spacing:-.03em;color:#0E0E0E;line-height:1">YOUR GYM</div></div>
+<div class="a" id="tag${i}" style="left:30px;top:250px;width:150px;color:#F2F0EA;font-weight:700;font-size:34px;line-height:1.05;letter-spacing:-.02em;opacity:0">The 6 am crew starts here.</div>
+</div>`});
+$('shops').innerHTML=html;
+
+const items=['A name people repeat','A look they spot from the road','A promise bigger than 50% off','A crew they want to join'];
+let ih='';items.forEach((s,i)=>{ih+=`<div class="item" id="it${i}" style="top:${900+i*140}px"><div class="box" id="bx${i}"><svg width="56" height="56" viewBox="0 0 56 56"><path id="tk${i}" d="M10 30 L23 42 L46 14" fill="none" stroke="#F2F0EA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="60"/></svg></div><span>${s}</span></div>`});
+$('items').innerHTML=ih;
+
+const scenes=[['s1',0,3.6],['st',3.6,17.2],['s5',17.2,22.4],['s6',22.4,99]];
+function show(t){scenes.forEach(([id,a,b])=>$(id).style.visibility=(t>=a&&t<b)?'visible':'hidden')}
+
+window.render=function(t){
+  show(t);
+  // S1
+  document.querySelectorAll('#h1 .w').forEach((w,i)=>{const p=eo(P(t,0.1+i*0.16,0.45));w.style.transform=`translateY(${(1-p)*120}px)`;w.style.opacity=p});
+  const dp=back(P(t,1.3,0.6));$('db').style.transform=`scale(${0.3+0.7*dp}) rotate(${(1-dp)*-30+Math.sin(t*3)*3}deg)`;$('db').style.opacity=P(t,1.3,0.2);
+  // street enters
+  const lt=t-3.6;
+  for(let i=0;i<3;i++){const p=eo(P(lt,0.1+i*0.25,0.7));$('sh'+i).style.transform=`translateX(${(1-p)*900}px)`;
+    const b=back(P(lt,1.6+i*0.45,0.45));$('ban'+i).style.transform=`rotate(-8deg) scale(${b<=0?0:0.2+0.8*b})`;$('ban'+i).style.opacity=P(lt,1.6+i*0.45,0.1);}
+  // headlines
+  const f=(id,a,b)=>{const p=eo(P(t,a,0.4))*(1-P(t,b,0.3));$(id).style.opacity=p;$(id).style.transform=`translateY(${(1-eo(P(t,a,0.4)))*40}px)`};
+  f('t2',3.9,8.6); f('t3',9.0,12.6); f('t4',13.0,99);
+  // pin hops between shops (9.0 - 12.6)
+  const pts=[[147,560],[837,560],[492,560],[147,560],[837,560],[492,560]];
+  const pt=P(t,9.2,3.2)*(pts.length-1);const k=Math.min(pts.length-2,Math.floor(pt));const fr=pt-k;
+  const px=pts[k][0]+(pts[k+1][0]-pts[k][0])*eo(fr);const hop=Math.sin(fr*Math.PI)*-160;
+  const pinOn=t>=9.2;const drop=eo(P(t,9.2,0.4));
+  $('pin').style.opacity=pinOn?1-P(t,13.0,0.3):0;
+  $('pin').style.transform=`translate(${px-45}px,${600+hop*0.6-(1-drop)*400}px)`;
+  // dim side shops, transform middle (12.6 - 17)
+  const dim=P(t,12.6,0.5);[0,2].forEach(i=>$('sh'+i).style.opacity=1-0.7*dim);
+  const tr=eo(P(t,13.2,0.8));
+  $('wall1').setAttribute('fill',tr>0.5?'#FF5436':'#3a3a3a');
+  $('sign1').setAttribute('fill',tr>0.5?'#F2F0EA':'#F2F0EA');
+  $('win1').setAttribute('fill',tr>0.5?'#7C3AED':'#5a5a5a');
+  $('dbs1').style.opacity=1-tr; $('nm1').style.opacity=P(t,13.7,0.4);
+  $('ban1').style.opacity= t<13.2? $('ban1').style.opacity : 1-P(t,13.2,0.3);
+  $('tag1').style.opacity=P(t,14.2,0.4);
+  const z=eo(P(t,13.2,1.0));$('sh1').style.transform=`translateX(0) translateY(${-z*60}px) scale(${1+z*0.28})`;$('sh1').style.zIndex=5;
+  $('note').style.opacity=P(t,4.5,0.4);
+  // S5 checklist
+  items.forEach((_,i)=>{const s=17.6+i*0.9;const p=eo(P(t,s,0.4));$('it'+i).style.opacity=p;$('it'+i).style.transform=`translateX(${(1-p)*-80}px)`;
+    const k2=P(t,s+0.35,0.35);$('bx'+i).style.background=k2>0?'#7C3AED':'transparent';$('bx'+i).style.borderColor=k2>0?'#7C3AED':'#0E0E0E';$('tk'+i).setAttribute('stroke-dashoffset',60*(1-k2))});
+  // S6
+  const g=(id,a)=>{const p=eo(P(t,a,0.5));$(id).style.opacity=p;$(id).style.transform=`translateY(${(1-p)*60}px)`};
+  g('e1',22.6);g('e2',23.4);g('e3',24.3);g('cta',24.8);
+  const tap=P(t,25.6,0.25);$('cta').style.transform+=` scale(${1-0.06*Math.sin(tap*Math.PI)})`;
+};
+window.render(0);
+</script>
