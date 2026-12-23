@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-23-pm-royals-new-owners",
+ "tag": "SPORTS BUSINESS",
+ "sport": "business",
+ "series": "170 / THE DEAL",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "RAJASTHAN ROYALS · NEW OWNERS",
+   "grey": "19 years with one\nowner group.",
+   "white": "From today:\nthe Mittals.",
+   "sub": "Westview Sports, led by Aditya Mittal, has completed its takeover of the Royals.",
+   "facts": [
+    [
+     "3 teams",
+     "IPL, SA20 and CPL"
+    ],
+    [
+     "19%",
+     "Adar Poonawalla's stake"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "VALUE OF THE ROYALS (US$)",
+   "title": "From cheapest\nto $1.65 billion",
+   "rows": [
+    [
+     "2026",
+     "deal value in May",
+     1650,
+     "$1.65 bn"
+    ],
+    [
+     "2008",
+     "first IPL sale",
+     67,
+     "$67 m"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "2008: the lowest price of the eight first IPL teams"
+  },
+  {
+   "type": "text",
+   "kicker": "WHO RUNS IT NOW",
+   "title": "New owners.\nSame coach.",
+   "bullets": [
+    "Aditya Mittal is the new Lead Owner.",
+    "Adar Poonawalla holds 19%. Manoj Badale keeps a small stake.",
+    "Kumar Sangakkara stays as head coach. Gaurav Mehta is the new CEO."
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "WHY THE MITTALS",
+   "title": "Coming home\nto Rajasthan",
+   "bullets": [
+    "Aditya Mittal: \"Rajasthan is where my father was born.\"",
+    "The deal also takes in Paarl Royals (SA20) and the Royals' CPL team.",
+    "First IPL champions in 2008. IPL 2027 is their first season under the Mittals."
+   ],
+   "question": "What should the new owners change first?"
+  }
+ ],
+ "concept": "The RCB sale was a price story. This one is a handover story, so the hero leads with time, not money: 19 years in grey under one owner group, then the new name in white. The money still gets its picture on slide 2, where the 2008 price (the cheapest of the eight first teams) is a sliver next to the $1.65 billion deal value. Slides 3 and 4 answer the two questions fans ask: who runs it now (new owners, same coach) and why the Mittals (Rajasthan roots, in Aditya Mittal's own words), ending on a question. Business gold key, type and shapes only, no photos and no logos.",
+ "caption": "19 years with one owner group. From today, the Mittals run the Royals.\n\nWestview Sports, led by Aditya Mittal, has completed its takeover of Rajasthan Royals (@rajasthanroyals). The deal also covers Paarl Royals in the SA20 and the Royals' team in the CPL.\n\nWhen it was announced in May the deal valued the group at about $1.65 billion. In 2008 Manoj Badale's Emerging Media bought the Jaipur team for $67 million, the lowest price of the eight first IPL teams.\n\nAdar Poonawalla now holds 19%. Badale and some existing investors keep a small stake. Kumar Sangakkara stays as head coach and Gaurav Mehta is the new CEO.\n\nWhy the Mittals? \"Rajasthan is where my father was born,\" says Aditya Mittal, the new Lead Owner.\n\nWhat should the new owners change first? Tell us below.\n\nVia Rajasthan Royals, CricToday, Nation Press, Times of Sports and BestMediaInfo.\n\n#KrayonSports #RajasthanRoyals #IPL #SportsBusiness #HallaBol",
+ "sources": [
+  "https://www.rajasthanroyals.com/latest-news/rajasthan-royals-acquisition-westview-sports-lead-owner-aditya-mittal",
+  "https://crictoday.com/news/aditya-mittal-completes-rajasthan-royals-takeover-poonawalla-buys-19-stake-12939667",
+  "https://www.nationpress.com/sports/mittals-complete-rajasthan-royals-takeover",
+  "https://www.timesofsports.com/cricket/news/aditya-mittal-closes-1-65b-rajasthan-royals-takeover-deal/",
+  "https://bestmediainfo.com/mediainfo/television/cci-clears-usd-165-billion-mittal-poonawalla-acquisition-of-rajasthan-royals-and-two-global-franchises-12547097",
+  "https://newskarnataka.com/sports/rajasthan-royals-from-67m-to-1-63b-ipl-giant/25032026/"
+ ]
+}
