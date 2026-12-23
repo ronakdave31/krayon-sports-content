@@ -3590,5 +3590,31 @@
   ],
   "hold_reason": null,
   "note": "3rd women's ODI, Bloemfontein: India 378/5 beat South Africa 224 by 154 runs, 3-0 sweep. Shafali 131 + 4/31, Mandhana 137 (15th ODI ton, level with Lanning), 255 2nd-wkt stand. Status 'sending' at last check. Reel thumbnailOffset 8800, shouldShareToFeed false. Fix during checks: shortened bar names and note (overlap/cut off), shortened hero kicker (touched reel edge). No handles verified for Mandhana or Shafali, so not tagged. YouTube package skipped per runbook (discontinued 2026-12-08)."
+ },
+ {
+  "slug": "2026-12-23-pm-royals-new-owners",
+  "series": 170,
+  "sport": "business",
+  "headline": "19 years with one owner group. From today: the Mittals.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-23T17:12:00Z",
+  "published": "2026-12-23T17:24:50Z",
+  "media_id": "6b2c03e2fed5c1156864fbdf",
+  "reel_media_id": "6b2c03f6fed5c11568650064",
+  "reel_published": "2026-12-23T17:25:10Z",
+  "tags": [
+   "@rajasthanroyals"
+  ],
+  "sources": [
+   "https://www.rajasthanroyals.com/latest-news/rajasthan-royals-acquisition-westview-sports-lead-owner-aditya-mittal",
+   "https://crictoday.com/news/aditya-mittal-completes-rajasthan-royals-takeover-poonawalla-buys-19-stake-12939667",
+   "https://www.nationpress.com/sports/mittals-complete-rajasthan-royals-takeover",
+   "https://www.timesofsports.com/cricket/news/aditya-mittal-closes-1-65b-rajasthan-royals-takeover-deal/",
+   "https://bestmediainfo.com/mediainfo/television/cci-clears-usd-165-billion-mittal-poonawalla-acquisition-of-rajasthan-royals-and-two-global-franchises-12547097",
+   "https://newskarnataka.com/sports/rajasthan-royals-from-67m-to-1-63b-ipl-giant/25032026/"
+  ],
+  "hold_reason": null,
+  "note": "Westview Sports (Aditya Mittal) completed Rajasthan Royals takeover, 23 Dec; Poonawalla 19%, Paarl Royals + CPL team included. $1.65bn is the May announcement value (final price not disclosed at closing), labelled so. Both 'sending' at last check. Reel Reels-tab only, thumbnailOffset 8800. Fixes during checks: dropped single-sourced 'fourth in IPL 2026' line, reworded quote bullet to avoid an orphan word. YouTube package skipped per runbook (discontinued 2026-12-08)."
  }
 ]
