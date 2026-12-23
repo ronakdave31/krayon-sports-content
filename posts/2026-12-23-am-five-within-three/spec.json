@@ -1,0 +1,105 @@
+{
+ "slug": "2026-12-23-am-five-within-three",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "167 / RESULT",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "FC GOA 2-1 MOHUN BAGAN · ISL",
+   "grey": "Bagan could have\ngone top.",
+   "white": "Goa said no.",
+   "sub": "Chiki and Nemil scored before half-time in Margao.",
+   "facts": [
+    [
+     "8",
+     "Chiki's league goals, the most in the ISL"
+    ],
+    [
+     "3 pts",
+     "now split 1st and 5th"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "HOW IT WENT",
+   "title": "Two before the break.\nThen hang on.",
+   "bullets": [
+    "7': Chiki finishes a counter, 1-0",
+    "45+4': Nemil makes it 2-0",
+    "51': Dražić pulls one back",
+    "71': Mehtab Singh clears off the line"
+   ],
+   "footnote": "Goa's Álex Vallejo also hit the woodwork in the 43rd minute"
+  },
+  {
+   "type": "stat",
+   "kicker": "THE MISSED CHANCE",
+   "big": "21",
+   "body": "Bengaluru's points from 9 games. Held 0-0 by Punjab, still unbeaten and still top.",
+   "note": "A win in Goa would have taken Bagan to 23"
+  },
+  {
+   "type": "bars",
+   "kicker": "THE TABLE",
+   "title": "Five teams.\nThree points.",
+   "rows": [
+    [
+     "Bengaluru FC",
+     "1st · 9 played",
+     21,
+     "21 pts"
+    ],
+    [
+     "Mohun Bagan",
+     "2nd · 11 played",
+     20,
+     "20 pts"
+    ],
+    [
+     "NorthEast",
+     "3rd · 10 played",
+     18,
+     "18 pts"
+    ],
+    [
+     "Chennaiyin FC",
+     "4th · 10 played",
+     18,
+     "18 pts"
+    ],
+    [
+     "FC Goa",
+     "5th · 10 played",
+     18,
+     "18 pts"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "ISL table after Tuesday's games"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "The race is wide open.",
+   "bullets": [
+    "Bagan have played two games more than Bengaluru",
+    "Goa are up to 5th with a game in hand on Bagan",
+    "Chiki leads the scoring chart with eight"
+   ],
+   "question": "Who finishes the season on top?"
+  }
+ ],
+ "concept": "The story is not just a Goa win: it is the result that stopped Mohun Bagan going top on a night Bengaluru dropped points. The hero uses our grey line then white line device so 'Bagan could have gone top.' lands on the payoff 'Goa said no.' Slide 2 is a minute timeline (7, 45+4, 51, 71) so the shape of the game reads at a glance. Slide 3 makes the missed chance one number, Bengaluru's 21, with the 23 Bagan could have had underneath. Slide 4 is the hook of the whole post: five bars from zero that barely differ, five teams within three points. Slide 5 spells out games played and asks who finishes on top. Green football key, type and shapes only, no photos, no crests.",
+ "caption": "Bagan could have gone top. Goa said no.\n\nFC Goa (@fcgoaofficial) beat Mohun Bagan Super Giant (@mohunbagansg) 2-1 in Margao on Tuesday night.\n\nChiki finished a counterattack in the 7th minute for his eighth league goal, the most in the ISL. Muhammed Nemil made it 2-0 in first-half stoppage time. Dejan Dražić pulled one back in the 51st minute but Mehtab Singh cleared off the line to keep Goa ahead.\n\nWhy it matters: Bengaluru were held 0-0 by Punjab earlier in the day, so a Bagan win would have put them top. Instead Bengaluru stay first on 21 points from 9 games. Bagan have 20 from 11. NorthEast United, Chennaiyin and Goa all have 18. Five teams, three points.\n\nWho finishes the season on top? Tell us below.\n\nVia IANS, Khel Now and myKhel.\n\n#KrayonSports #ISL #IndianFootball #FCGoa #MohunBagan",
+ "sources": [
+  "https://ianslive.in/isl-202627-fc-goa-prevail-over-mohun-bagan-2-1-to-tighten-title-race--20261222225944",
+  "https://khelnow.com/football/indian-football-isl-2026-27-fc-goa-vs-mohun-bagan-match-report",
+  "https://www.mykhel.com/football/isl-2026-27-fc-goa-outshines-mohun-bagan-at-fatorda-2-1-subhasish-bose-sees-red-at-extra-time-462799.html",
+  "https://khelnow.com/football/indian-football-isl-2026-27-bengaluru-fc-vs-punjab-fc-match-report",
+  "https://www.thehawk.in/news/sports/football/isl-202627-resolute-punjab-fc-hold-league-leaders-bengaluru-fc-to-goalless-draw",
+  "https://www.indiansuperleague.com/standings",
+  "https://the-goalpost.com/competitions/isl"
+ ]
+}
