@@ -3513,5 +3513,33 @@
   ],
   "hold_reason": null,
   "note": "India beat Sri Lanka by 5 wkts, 1st T20I Rajkot, 22 Dec. Auto-published (clean): reel Reels tab only (shouldShareToFeed false, thumbnailOffset 8800, video asset 6b2ab0232338ad25ef053ce4), carousel to grid with userTags on slide 1. Both 'sending' at last check. YouTube package discontinued per Ronak (2026-12-08). 99/3 at 10 ov: thehawk, sportsdigest, thesports247. 168/8: DH, thehawk, thesports247. 69 for 5 last 10: thehawk, thesports247. Axar 4/26 first T20I four-fer: DH, newsbytes, sportsdigest. 96/1 after 6: newsbytes, thesports247. 169/5 in 16.3: DH, newsbytes, thesports247. Abhishek 48 off 19 + 32 off Theekshana over: Daily Mirror, newsbytes (6,6,6,6,4,4 from thesports247 with 32 total matching). Kishan 41 off 22: Daily Mirror, newsbytes. Cuttack 24 Dec, Pune 27 Dec: Wisden, cricketnews. Left out: player of the match (not found on any page). No Axar/Abhishek tags: handles not verified this run."
+ },
+ {
+  "slug": "2026-12-23-am-five-within-three",
+  "series": 167,
+  "sport": "football",
+  "headline": "Bagan could have gone top. Goa said no.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-23T04:12:00Z",
+  "published": "2026-12-23T04:20:35Z",
+  "media_id": "6b2b4c13e4cc67a486e575ec",
+  "reel_media_id": "6b2b4c1ee4cc67a486e57e5c",
+  "reel_published": "2026-12-23T04:20:46Z",
+  "tags": [
+   "@fcgoaofficial",
+   "@mohunbagansg"
+  ],
+  "sources": [
+   "https://ianslive.in/isl-202627-fc-goa-prevail-over-mohun-bagan-2-1-to-tighten-title-race--20261222225944",
+   "https://khelnow.com/football/indian-football-isl-2026-27-fc-goa-vs-mohun-bagan-match-report",
+   "https://www.mykhel.com/football/isl-2026-27-fc-goa-outshines-mohun-bagan-at-fatorda-2-1-subhasish-bose-sees-red-at-extra-time-462799.html",
+   "https://khelnow.com/football/indian-football-isl-2026-27-bengaluru-fc-vs-punjab-fc-match-report",
+   "https://www.thehawk.in/news/sports/football/isl-202627-resolute-punjab-fc-hold-league-leaders-bengaluru-fc-to-goalless-draw",
+   "https://www.indiansuperleague.com/standings",
+   "https://the-goalpost.com/competitions/isl"
+  ],
+  "hold_reason": null,
+  "note": "FC Goa 2-1 Mohun Bagan SG (ISL, Margao, 22 Dec). Bengaluru 0-0 Punjab same day; top five within 3 points. Carousel and reel sent via Buffer shareNow (status sending at last check). Reel Reels-tab only, thumbnailOffset 8800. Bose late red card left out of the post."
  }
 ]
