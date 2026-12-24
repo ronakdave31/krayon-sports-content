@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-24-pm-same-nineteen",
+ "tag": "ARCHERY",
+ "sport": "indian",
+ "series": "172 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "ASIAN YOUTH ARCHERY CHAMPIONSHIPS",
+   "grey": "2024: 7 golds.",
+   "white": "2026: 10 golds.",
+   "sub": "Same 19 medals both times. The three extra golds put India top of the table in Sharjah.",
+   "facts": [
+    [
+     "10",
+     "golds, half of the 20 titles"
+    ],
+    [
+     "8",
+     "golds for Chinese Taipei, in 2nd"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHY INDIA FINISHED TOP",
+   "title": "Golds decide\nthe table.",
+   "rows": [
+    [
+     "India",
+     "19 medals",
+     10,
+     "10 gold"
+    ],
+    [
+     "Chinese Taipei",
+     "18 medals",
+     8,
+     "8 gold"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Medal tables rank by golds first"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHERE THE GOLDS CAME FROM",
+   "big": "5 of 5",
+   "body": "Under-18 compound golds for India: both individual titles, both team titles and the mixed team.",
+   "note": "Nishtha Gupta and Devansh Singh won three golds each"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT IT MEANS",
+   "title": "The youngest\ngroup led it.",
+   "bullets": [
+    "8 of the 10 golds came at under-18 level",
+    "U18 recurve: 3 golds, incl. an all-India final",
+    "U21: Ganesh Mani Ratnam Thirumuru defended his title",
+    "Chinese Taipei won 18 medals, just one fewer"
+   ],
+   "question": "Which of these names will make the senior team first?",
+   "footnote": "Results via ANI (Asianet Newsable), Kashmir Reader, The Logical Indian and AIR"
+  }
+ ],
+ "concept": "A same-number puzzle. The hero sets 2024 and 2026 side by side and the medal count does not move: 19 and 19. The only number that changes is gold (7 to 10) and that is the whole story, because medal tables rank by golds. The bars slide proves it against Chinese Taipei (18 medals, 8 golds), the stat slide shows where the extra golds came from (a 5 of 5 sweep in under-18 compound) and the last slide zooms out to what it means: the youngest group did most of the winning. Orange Indian-sports key, graphics only.",
+ "caption": "Same 19 medals as 2024. Three more golds.\n\nIndia finished top of the medal table at the Asian Youth Archery Championships in Sharjah with 10 gold, 7 silver and 2 bronze. Two years ago at the first edition India also won 19 medals but only 7 were gold.\n\nWhy that matters: medal tables rank by golds. Chinese Taipei won 18 medals with 8 golds. Three extra golds were the difference.\n\nWhere they came from: a clean sweep of all five under-18 compound titles. Nishtha Gupta and Devansh Singh won three golds each. Dnyanesh Cherale beat Aditya Pawar 7-1 in an all-India U18 recurve final and Ganesh Mani Ratnam Thirumuru defended his U21 compound title.\n\n8 of India's 10 golds came at under-18 level.\n\nWhich of these names will make the senior team first? Tell us below.\n\nResults via ANI (Asianet Newsable), Kashmir Reader, The Logical Indian and AIR.\n\n#KrayonSports #Archery #IndianArchery #TeamIndia #IndianSports",
+ "sources": [
+  "https://newsable.asianetnews.com/sports/india-dominates-asian-youth-archery-championships-2026-with-19-medals-articleshow-ghi0snk",
+  "https://kashmirreader.com/2026/12/24/india-top-asian-youth-archery-cships-standings-for-first-time/",
+  "https://thelogicalindian.com/india-youth-archery-19-medals-138158/",
+  "https://english.revoi.in/archery-india-tops-medal-tally-at-asian-youth-championships-2026/",
+  "https://www.newsonair.gov.in/category/sports/page/1"
+ ]
+}
