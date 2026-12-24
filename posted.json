@@ -3616,5 +3616,28 @@
   ],
   "hold_reason": null,
   "note": "Westview Sports (Aditya Mittal) completed Rajasthan Royals takeover, 23 Dec; Poonawalla 19%, Paarl Royals + CPL team included. $1.65bn is the May announcement value (final price not disclosed at closing), labelled so. Both 'sending' at last check. Reel Reels-tab only, thumbnailOffset 8800. Fixes during checks: dropped single-sourced 'fourth in IPL 2026' line, reworded quote bullet to avoid an orphan word. YouTube package skipped per runbook (discontinued 2026-12-08)."
+ },
+ {
+  "slug": "2026-12-24-am-iyer-leads-odis",
+  "series": 171,
+  "sport": "cricket",
+  "headline": "Rohit and Kohli: in. Gill and Rahul: away. Shreyas Iyer is captain.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-24T04:05:00Z",
+  "published": "2026-12-24T04:13:59Z",
+  "media_id": "6b2c9c07f4651c6202d34851",
+  "reel_media_id": "6b2c9c172880381f19329fe2",
+  "reel_published": "2026-12-24T04:14:15Z",
+  "tags": [
+   "@indiancricketteam"
+  ],
+  "sources": [
+   "https://www.crictracker.com/cricket-news/shreyas-iyer-named-india-odi-captain-zimbabwe-series/",
+   "https://sundayguardianlive.com/sports/cricket-india-squad-for-zimbabwe-odis-2027-shreyas-iyer-to-captain-ishan-kishan-named-vice-captain-rohit-sharma-virat-kohli-included-vaibhav-sooryavanshi-snubbed-latest-cricket-news-today-339926/",
+   "https://www.timesofsports.com/cricket/news/shreyas-iyer-named-india-captain-for-zimbabwe-odis/"
+  ],
+  "hold_reason": null,
+  "note": "BCCI named India's 15-man squad for 3 home ODIs v Zimbabwe (Jan 3 Kolkata, Jan 6 Hyderabad, Jan 9 Mumbai), announced 23 Dec. Iyer captain, Kishan VC; Gill and Rahul at red-ball camp for BGT. Iyer's captaincy record left out (single source). Both 'sending' at last check. Reel Reels-tab only, thumbnailOffset 8800. Fix during checks: shortened hero sub to remove an orphaned '3.' in the reel; moved @indiancricketteam to follow 'India'. No tag for Iyer (handle not verified). YouTube package skipped per runbook (discontinued 2026-12-08)."
  }
 ]
