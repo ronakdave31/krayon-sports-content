@@ -6,6 +6,8 @@ Writes  posts/<slug>/reel.mp4  (1080x1920, 30 fps, H.264 + AAC) and posts/<slug>
 
 What it does:
 - 1 s opening hook: the sport name slams in over a sport-colour wipe.
+- Every slide opens on a moving picture (visuals.py: stadium, goal, wicket, six, trophy, race, medal, coins) or a
+  real clip/photo ("media" on the slide), then the picture dims and the text comes in over it.
 - Every slide becomes a scene: headlines punch in word by word, big numbers count up, bars grow,
   bullets slide in on an accent bar; a sport visual (cricket pitch, football pitch, race line, rings)
   draws itself behind the text while the camera slowly pushes in.
@@ -15,12 +17,14 @@ What it does:
 Photo slides are shown as text scenes (the photo is added by hand on the feed post only).
 Needs: python3, numpy, pillow, fonttools, rsvg-convert, ffmpeg.
 """
-import io, json, math, os, re, subprocess, sys, wave
+import io, json, math, multiprocessing as mp, os, re, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R
+import cv2
+import visuals as V
 
 W, H, FPS = 1080, 1920, 30
 BPM = 116
@@ -257,7 +261,7 @@ class Bars:
             ry = y + i * rh
             champ = hl and i == 0
             name_img, nby, _ = text_sprite(r[0].upper(), R.BOLD, 30, "#ffffff" if champ else "#d8d6cf", 2)
-            sub_img = text_sprite(r[1], R.REG, 22, R.MUTED)[0] if r[1] else None
+            sub_img = text_sprite(r[1], R.REG, 22, "#c4c1ba")[0] if r[1] else None
             w = max(10, bmax * r[2] / vmax)
             label = r[3] if len(r) > 3 else str(r[2])
             self.items.append({"y": ry, "name": name_img, "nby": nby, "sub": sub_img, "w": w, "bx": bx,
@@ -278,7 +282,7 @@ class Bars:
             if it["sub"]:
                 paste(fr, it["sub"], X0 - 8, y + 34, clamp(p * 2) * a_out)
             w = it["w"] * p
-            col = (255, 84, 54) if it["champ"] else (70, 70, 66)
+            col = (255, 84, 54) if it["champ"] else (150, 152, 166)
             if w > 4:
                 if it["champ"]:
                     # gradient bar
@@ -365,6 +369,33 @@ def draw_motif(fr, lines, p, alpha=40):
     fr.alpha_composite(ov)
 
 
+# ---------------- picture backdrops ----------------
+_yy = np.arange(H, dtype=np.float32)
+# how much of the picture's light is kept while text is up: dark behind the text, brighter above and below
+_keep = np.interp(_yy, [0, 230, 400, 1330, 1540, H], [0.85, 0.65, 0.42, 0.42, 0.85, 0.92]).astype(np.float32)
+_full = {}
+
+
+def backdrop(arr, dim, soft_to=1470):
+    """BGRA picture -> PIL RGBA, dimmed for text by `dim` (0 = full picture, 1 = text mode)."""
+    if dim > 0:
+        # shallow focus behind the text (down to the ticker), so lines and lettering never fight the words
+        top = arr[:soft_to]
+        sm = cv2.GaussianBlur(cv2.resize(top, (W // 6, soft_to // 6), interpolation=cv2.INTER_AREA), (0, 0), 1.6)
+        arr = arr.copy()
+        arr[:soft_to] = cv2.addWeighted(cv2.resize(sm, (W, soft_to), interpolation=cv2.INTER_CUBIC), dim, top, 1 - dim, 0)
+        k = round(dim, 2)
+        m = _full.get(k)
+        if m is None:
+            row = ((1 - (1 - _keep) * k) * 255).astype(np.uint8)
+            m = np.repeat(np.repeat(row[:, None, None], W, 1), 4, 2)
+            _full[k] = m
+        arr = cv2.multiply(arr, m, scale=1 / 255)
+    rgba = cv2.cvtColor(arr, cv2.COLOR_BGRA2RGBA)
+    rgba[..., 3] = 255
+    return Image.fromarray(rgba, "RGBA")
+
+
 # ---------------- scenes ----------------
 def as_slide(s):
     if s["type"] == "photo":
@@ -380,7 +411,7 @@ def wordcount(*texts):
 class Scene:
     kind = "slide"
 
-    def __init__(self, spec, s, idx):
+    def __init__(self, spec, s, idx, scene_name=None):
         self.spec, self.s, self.idx = spec, s, idx
         self.items, self.ticks = [], []
         sport = spec.get("sport", "other")
@@ -393,7 +424,7 @@ class Scene:
         words = 0
         if typ == "hero":
             if s.get("grey"):
-                g = Words(s["grey"], R.BOLD, 86, "#8f8d86", y, t0, 0.06); self.items.append(g)
+                g = Words(s["grey"], R.BOLD, 86, "#cfccc4", y, t0, 0.06); self.items.append(g)
                 y, t0 = g.bottom + 10, g.end_t
                 words += wordcount(s["grey"])
             wv = Words(s["white"], R.BOLD, 104, "#ffffff", y, t0, 0.08); self.items.append(wv)
@@ -401,7 +432,7 @@ class Scene:
             y, t0 = wv.bottom + 40, wv.end_t + 0.2
             words += wordcount(s["white"])
             if s.get("sub"):
-                f = Fade(s["sub"], R.REG, 38, "#bdbbb4", y, t0); self.items.append(f)
+                f = Fade(s["sub"], R.REG, 38, "#eceae4", y, t0); self.items.append(f)
                 y, t0 = f.bottom + 30, t0 + 0.3
                 words += wordcount(s["sub"])
             facts = s.get("facts") or []
@@ -411,7 +442,7 @@ class Scene:
                 for i, (big, small) in enumerate(facts):
                     c = Counter(big, 64, fy, t0 + 0.15 * i, x=X0 + i * colw, dur=0.8)
                     self.items.append(c); self.ticks += c.ticks
-                    self.items.append(Fade(small, R.REG, 28, "#9a9a93", fy + 84, t0 + 0.15 * i + 0.2, maxw=colw - 30, x=X0 + i * colw))
+                    self.items.append(Fade(small, R.REG, 28, "#d2cfc7", fy + 84, t0 + 0.15 * i + 0.2, maxw=colw - 30, x=X0 + i * colw))
                 words += wordcount(*[f[1] for f in facts])
                 y = fy + 150
         elif typ == "stat":
@@ -424,7 +455,7 @@ class Scene:
             y, t0 = wv.bottom + 40, wv.end_t
             words += wordcount(s["body"])
             if s.get("note"):
-                fn = Fade(s["note"], R.REG, 36, "#9a9a93", y, t0); self.items.append(fn); words += wordcount(s["note"])
+                fn = Fade(s["note"], R.REG, 36, "#d2cfc7", y, t0); self.items.append(fn); words += wordcount(s["note"])
                 y = fn.bottom
         elif typ == "text":
             wv = Words(s["title"], R.BOLD, 92, "#ffffff", y, t0, 0.07); self.items.append(wv)
@@ -447,23 +478,33 @@ class Scene:
             words += wordcount(s["title"]) + 3 * len(s["rows"])
             y = b.bottom
             if s.get("note"):
-                self.items.append(Fade(s["note"].upper(), R.REG, 26, "#6e6e68", b.bottom + 30, b.end_t))
+                self.items.append(Fade(s["note"].upper(), R.REG, 26, "#c4c1ba", b.bottom + 30, b.end_t))
                 y = b.bottom + 70
         # centre the content block in the safe area between the progress bar and the ticker
         self.dy = int(clamp((380 + 1440) / 2 - (400 + y) / 2, 0, 320))
         appear = max(getattr(i, "end_t", 0) for i in self.items)
-        hold = max(1.6, words / 4.5)
-        dur = clamp(appear + hold, 3.2, 8.0)
-        self.dur = math.ceil(dur / BEAT) * BEAT
+        hold = max(1.4, words / 7.5)      # words are already readable while they punch in
+        dur = clamp(appear + hold, 3.0, 7.0)
+        self.visual, self.lead, self.impacts = None, 0.0, []
+        if scene_name or s.get("media"):
+            name = s.get("visual") or scene_name
+            self.lead = 0.7 if s.get("media") else V.LEAD.get(name, 0.5)
+            self.impacts = [] if s.get("media") else [V.IMPACT[name]] if name in V.IMPACT else []
+            self.ticks = [x + self.lead for x in self.ticks]
+        self.dur = math.ceil((dur + self.lead) / BEAT) * BEAT
+        if self.lead:
+            self.visual = V.make(s, sport, self.dur, scene_name)
 
     def frame(self, lt, bg):
-        fr = bg.copy()
-        p = ease_out(lt / 1.6)
-        draw_motif(fr, self.lines, p)
+        if self.visual:
+            fr = backdrop(self.visual.frame(lt), ease_in_out((lt - self.lead + 0.25) / 0.45))
+        else:
+            fr = bg.copy()
+            draw_motif(fr, self.lines, ease_out(lt / 1.6))
         out = clamp((lt - (self.dur - 0.25)) / 0.25)
         layer = Image.new("RGBA", (W, H))
         for it in self.items:
-            it.draw(layer, lt, out)
+            it.draw(layer, lt - self.lead, out)
         fr.alpha_composite(layer, (0, self.dy))
         return fr
 
@@ -496,12 +537,23 @@ class Intro:
         self.label = text_sprite("KRAYON SPORTS  ·  " + spec.get("series", "").upper(), R.BOLD, 30, "#0e0e0e", 5)
         self.dur = 2 * BEAT
         self.ticks = []
+        self.ball = None
+        if sport in ("cricket", "football") and spec.get("visuals", True):
+            self.ball = []
+            for f in V.ball_frames(sport, 640, 14)[1]:
+                f = f.astype(np.float32); al = np.maximum(f[..., 3:], 1)
+                f[..., :3] = np.clip(f[..., :3] * 255 / al, 0, 255)
+                self.ball.append(Image.fromarray(f[..., [2, 1, 0, 3]].astype(np.uint8), "RGBA"))
 
     def frame(self, lt, bg):
         fr = bg.copy()
         d = ImageDraw.Draw(fr)
         p = ease_in_out(lt / 0.35)
         d.rectangle([0, 0, int(W * p), H], fill=self.col + (255,))
+        if self.ball:                       # the ball rolls in under the name
+            k = ease_out((lt - 0.1) / 0.8)
+            im = self.ball[int(k * 13.9) % 14]
+            paste(fr, im, -660 + 880 * k, 1180)
         q = (lt - 0.18) / 0.3
         if q > 0:
             sc = 1.6 - 0.6 * back_out(q)
@@ -514,7 +566,8 @@ class Intro:
 class EndCard:
     kind = "end"
 
-    def __init__(self):
+    def __init__(self, visual=None):
+        self.visual = visual
         svg = open(os.path.join(R.HERE, "brand/krayon-sports-motion-white.svg")).read()
         inner = re.search(r"<svg[^>]*>(.*)</svg>", svg, re.S).group(1)
         inner = (inner.replace('id="kgrad"', 'id="egrad"').replace("url(#kgrad)", "url(#egrad)")
@@ -527,7 +580,7 @@ class EndCard:
         self.ticks = []
 
     def frame(self, lt, bg):
-        fr = bg.copy()
+        fr = backdrop(self.visual.frame(lt), 1.0, H) if self.visual else bg.copy()
         p = ease_out(lt / 0.6)
         paste(fr, self.logo, (W - 800) / 2 + 10 - 300 * (1 - p), 760, clamp(p * 2))
         self.follow.draw(fr, lt)
@@ -580,7 +633,7 @@ def background():
 
 
 # ---------------- audio ----------------
-def soundtrack(scenes, cuts, ticks, total, path, sr=44100):
+def soundtrack(scenes, cuts, ticks, total, path, sr=44100, impacts=()):
     n = int(total * sr) + sr
     mix = np.zeros(n)
     rng = np.random.default_rng(11)
@@ -619,6 +672,16 @@ def soundtrack(scenes, cuts, ticks, total, path, sr=44100):
         wt = tt(0.4)
         nz = np.convolve(rng.standard_normal(len(wt)), np.ones(20) / 20, mode="same")
         add(nz * (wt / 0.4) ** 2 * 0.6, c - 0.4)
+    # thud and crowd swell when the ball hits the net, the stumps or the stand
+    for c in impacts:
+        it = tt(0.35)
+        add((np.sin(2 * np.pi * (52 * it + 3.2 * (1 - np.exp(-it * 30)))) + 0.35 * rng.standard_normal(len(it)) * np.exp(-it * 60)) * np.exp(-it * 11) * 1.1, c)
+        rt = tt(2.2)
+        nz = rng.standard_normal(len(rt))
+        spec_ = np.fft.rfft(nz); fq = np.fft.rfftfreq(len(nz), 1 / sr)
+        crowd = np.fft.irfft(spec_ * np.exp(-((np.log(np.maximum(fq, 1)) - np.log(850)) ** 2) / 0.5), len(nz))
+        crowd /= np.max(np.abs(crowd))
+        add(crowd * np.minimum(1, rt / 0.22) * np.exp(-rt * 1.3) * (1 + 0.2 * np.sin(rt * 31)) * 0.55, c)
     # ticks under count-ups
     tk = tt(0.03)
     tick = np.sin(2 * np.pi * 2400 * tk) * np.exp(-tk * 160) * 0.12
@@ -654,10 +717,23 @@ def whip(a, b, p):
     return fr
 
 
+_render = None
+
+
+def _call(f):
+    return _render(f)
+
+
 def main(spec_path):
     spec = json.load(open(spec_path))
     outdir = os.path.dirname(os.path.abspath(spec_path))
-    scenes = [Intro(spec)] + [Scene(spec, as_slide(s), i) for i, s in enumerate(spec["slides"])] + [EndCard()]
+    sport = spec.get("sport", "other")
+    names = V.defaults(sport, spec["slides"]) if spec.get("visuals", True) else [None] * len(spec["slides"])
+    end_vis = None
+    if spec.get("visuals", True):
+        end_vis = V.Visual("stadium" if sport in ("cricket", "football") else names[0], sport, 6 * BEAT)
+    scenes = ([Intro(spec)] + [Scene(spec, as_slide(s), i, names[i]) for i, s in enumerate(spec["slides"])]
+              + [EndCard(end_vis)])
     starts, t = [], 0.0
     for sc in scenes:
         starts.append(t); t += sc.dur
@@ -669,15 +745,15 @@ def main(spec_path):
     bg = background()
     ticker = make_ticker(spec)
     wav = os.path.join(outdir, "reel-audio.wav")
-    soundtrack(scenes, cuts, ticks, total, wav)
+    impacts = [st + x for sc, st in zip(scenes, starts) for x in getattr(sc, "impacts", [])]
+    soundtrack(scenes, cuts, ticks, total, wav, impacts=impacts)
     mp4 = os.path.join(outdir, "reel.mp4")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", mp4]
-    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     WHIP = 0.3
     cover_t = starts[1] + scenes[1].dur - 0.5   # late in the hero scene so count-ups have finished
-    for f in range(int(total * FPS)):
+    def render_frame(f):
         t = f / FPS
         i = max(k for k, s in enumerate(starts) if s <= t)
         sc, lt = scenes[i], t - starts[i]
@@ -697,11 +773,22 @@ def main(spec_path):
             fr = whip(a.convert("RGB"), b.convert("RGB"), p).convert("RGBA")
         else:
             fr = sc.frame(lt, bg)
-        overlays(fr, t, total, ticker, sc.kind == "slide")
-        rgb = fr.convert("RGB")
-        ff.stdin.write(rgb.tobytes())
-        if f == int(cover_t * FPS):
-            rgb.save(os.path.join(outdir, "reel-cover.jpg"), quality=90)
+        overlays(fr, t, total, ticker, sc.kind == "slide" and lt >= getattr(sc, "lead", 0) - 0.1)
+        return fr.convert("RGB").tobytes()
+
+    if os.environ.get("STILLS"):            # STILLS=1.5,4 writes those frames as still-<t>.jpg and stops
+        for x in os.environ["STILLS"].split(","):
+            Image.frombytes("RGB", (W, H), render_frame(int(float(x) * FPS))).save(os.path.join(outdir, f"still-{x}.jpg"), quality=88)
+        print("scene starts:", [round(x, 2) for x in starts], "total", round(total, 2))
+        os.remove(wav)
+        return
+    globals()["_render"] = render_frame
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    with mp.get_context("fork").Pool(max(1, os.cpu_count() or 1)) as pool:
+        for f, raw in enumerate(pool.imap(_call, range(int(total * FPS)), chunksize=6)):
+            ff.stdin.write(raw)
+            if f == int(cover_t * FPS):
+                Image.frombytes("RGB", (W, H), raw).save(os.path.join(outdir, "reel-cover.jpg"), quality=90)
     ff.stdin.close(); ff.wait()
     os.remove(wav)
     if ff.returncode:

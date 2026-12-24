@@ -27,7 +27,7 @@ Image host: this repo. Public URL of a slide:
 ## 1. Set up
 
 ```bash
-pip install --break-system-packages fonttools pillow >/dev/null
+pip install --break-system-packages fonttools pillow numpy cairocffi opencv-python-headless >/dev/null
 which rsvg-convert || (apt-get install -y librsvg2-bin >/dev/null)
 ```
 Read `posted.json`: note the last `series` number, the last 3 sports covered, and any `pending` posts.
@@ -137,7 +137,8 @@ python3 render_kinetic.py posts/<slug>/spec.json   # writes reel.mp4 + reel-cove
 The reel is the KINETIC format: visual news with motion graphics, 1080x1920. A 1 s sport-name hook, then
 each slide is a scene where headlines punch in word by word, numbers count up, bars grow and a sport visual
 (pitch, track, rings) draws itself behind the text; whip cuts on the beat, a progress bar and a news ticker;
-it ends on the Krayon Sports end card. The soundtrack is an original beat synthesised by the script
+it ends on the Krayon Sports end card. **Every slide has a moving picture (Ronak, 2026-12-25: "Start adding visuals images! Videos related to the topic").**
+See "Reel visuals" below: set `"visual"` on every slide so the picture matches what that slide says. The soundtrack is an original beat synthesised by the script
 (never add licensed or trending music). render_kinetic.py also writes `reel-cover-offset.txt`: the time in ms of the
 frame saved as reel-cover.jpg. Buffer can't upload a cover image, so Instagram's cover is the frame at
 `thumbnailOffset`: always use that file's number, never a fixed 1500 (Ronak, 2026-12-08: 1500 gave a half-built
@@ -160,6 +161,35 @@ If the raw.githubusercontent.com video link is rejected, retry once with the jsD
 `https://cdn.jsdelivr.net/gh/ronakdave31/krayon-sports-content@<commit-sha>/posts/<slug>/reel.mp4`.
 Log the Buffer post id in posted.json as `reel_media_id`.
 For photo posts, the reel uses the text layout (no photo), so it can go out even if the post waits for a photo.
+
+### Reel visuals
+
+Each scene opens on a full picture, then the picture softens and the text comes in over it. On every slide in spec.json
+set `"visual"` to the scene that fits that slide's point (it only affects the reel, never the feed slides):
+
+| visual | shows | use for |
+|---|---|---|
+| `goal` | ball flies into the net | goals, penalties, football results |
+| `stadium` | floodlit ground, crowd, flashes (football or cricket by sport) | context, venues, line-ups, fixtures |
+| `wicket` | stumps shattered, bails lit | wickets, bowling, collapses |
+| `six` | ball climbs into the stand | batting, big scores, run records |
+| `trophy` | gold cup, confetti | titles, finals, series wins |
+| `race` | night track behind an open-wheel car | F1, motorsport |
+| `medal` | gold medal on a ribbon | Olympic and Indian sports |
+| `coins` | gold stacks growing | auctions, salaries, deals, media rights |
+
+- Match the facts: `trophy` only when something was won, `goal` only for a goal, `wicket` on a batting story is wrong.
+  Vary the scenes; use the same one at most twice in a reel. Without `"visual"` the script picks by sport, which can
+  be off topic, so always set it.
+- **Real clips and photos:** `"media": "media/<file>.mp4|jpg"` (optional `"media_start"`: seconds) replaces the drawn
+  scene. Check `media/README.md` for what is there and prefer a fitting clip. Only generic, licensed footage that Ronak
+  has put in `media/`: no broadcast or match footage, no recognisable real players, no club or league logos. Never present
+  a generic clip as the actual match.
+- Preview cheaply first: `STILLS=1.5,2.1,6,12 python3 render_kinetic.py posts/<slug>/spec.json` writes still-<t>.jpg at
+  those seconds and prints when each scene starts. Look at the picture and the text of every scene, delete the stills,
+  then render once (about 1 to 2 minutes).
+- Reels should land under 40 s. If longer, shorten the text.
+- `"visuals": false` in the spec gives the old plain background. Use it only for sombre stories or if Ronak asks.
 
 ## YouTube package: DISCONTINUED (Ronak, 2026-12-08)
 
