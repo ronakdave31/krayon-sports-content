@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-24-pm-eighty-two-of-191",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "174 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "INDIA v SRI LANKA, 2ND T20I",
+   "grey": "Captain out for 0.",
+   "white": "Kishan made 82. India won by 30.",
+   "sub": "India posted 191/8 in Cuttack, held Sri Lanka to 161/7 and sealed the three-match series with a game to spare.",
+   "facts": [["2-0", "series sealed"], ["82", "off 54 balls"]]
+  },
+  {
+   "type": "bars",
+   "kicker": "WHERE THE RUNS CAME FROM",
+   "title": "One bat carried the innings.",
+   "rows": [["Ishan Kishan", "54 balls, 7 fours, 2 sixes", 82, "82"], ["Tilak Varma", "next best score", 30, "30"], ["Sooryavanshi", "11 balls", 26, "26"]],
+   "highlight_first": true,
+   "note": "Shreyas Iyer 0 and Abhishek Sharma 2 fell early"
+  },
+  {
+   "type": "stat",
+   "kicker": "WHAT HE PASSED",
+   "big": "1,343",
+   "body": "Kishan's T20I runs in 2026, from 39 innings. He went past Mohammad Rizwan's 1,326 from 2021 during this knock.",
+   "note": "His final-over six was his 100th in T20Is"
+  },
+  {
+   "type": "text",
+   "kicker": "WHY 191 WAS ENOUGH",
+   "title": "Early wickets.\nA charge too late.",
+   "bullets": [
+    "Arshdeep Singh: 2/26, both early",
+    "Shivam Dube: 2/37",
+    "Rathnayake's 50* off 32 came at the end",
+    "Sri Lanka finished on 161/7"
+   ],
+   "question": "Kishan's best knock of 2026?",
+   "footnote": "Via BCCI, Free Press Journal, NewsBytes and SportsTak"
+  }
+ ],
+ "concept": "A one-man scorecard. The hero sets the captain's duck in grey against Kishan's 82 and the 30-run win in white, so the story is how one innings rescued a shaky start. Slide 2 is a bar chart of India's top three scorers with Kishan's bar towering over the rest, slide 3 turns to the number he passed (1,343 T20I runs in 2026, past Rizwan's 1,326) and the last slide explains why 191 was enough: early wickets from Arshdeep, then a Sri Lankan fightback that started too late. Blue cricket key, graphics only, no photos or logos.",
+ "caption": "Captain out for 0. Kishan made 82. India won by 30.\n\nIshan Kishan hit 82 off 54 balls as India (@indiancricketteam) posted 191/8 in Cuttack after losing Shreyas Iyer for a duck. Sri Lanka (@officialslc) never recovered from early wickets and finished on 161/7.\n\nThat seals the series 2-0 with one game left in Pune.\n\nKishan now has 1,343 T20I runs in 2026. He passed Mohammad Rizwan's 1,326 from 2021 during the innings and hit his 100th T20I six in the last over.\n\nWas this his best knock of the year? Tell us below.\n\nScores via BCCI. Calendar-year figures as reported by NewsBytes and SportsTak.\n\n#KrayonSports #INDvSL #IshanKishan #TeamIndia #Cricket",
+ "sources": [
+  "https://www.bcci.tv/matches/237266/More",
+  "https://www.freepressjournal.in/sports/ind-vs-sl-2nd-t20i-ishan-kishans-82-powers-india-to-30-run-win-over-sri-lanka-seal-series-2-0",
+  "https://www.newsbytesapp.com/news/sports/ishan-kishan-scripts-history-surpasses-mohammad-rizwan-s-t20i-feat/story",
+  "https://thesportstak.com/cricket/story/ind-vs-sl-ishan-kishan-smashes-mohammad-rizwans-record-of-most-t20i-runs-in-a-calendar-year-with-82-run-knock-abste-3572605-2026-12-24",
+  "https://www.thehawk.in/news/sports/cricket/2nd-t20i-ishan-kishan-breaks-rizwans-calendar-year-scoring-record-to-power-india-to-1918-in-cuttack",
+  "https://thenewsmill.com/2026/12/india-post-191-8-with-ishan-kishans-82-in-2nd-t20i-at-cuttack/",
+  "https://theopenpress.in/article/ind-vs-sl-2nd-t20i-live-score-ishan-kishan-82-runs"
+ ]
+}
