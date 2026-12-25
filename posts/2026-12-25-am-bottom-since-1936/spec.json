@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-25-am-bottom-since-1936",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "175 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "kicker": "PREMIER LEAGUE, CHRISTMAS DAY",
+   "grey": "Last time: 1936.",
+   "white": "Man United are bottom at Christmas.",
+   "sub": "Sunday's 3-2 loss at Arsenal sent them to 20th.",
+   "facts": [
+    [
+     "20th",
+     "in the table"
+    ],
+    [
+     "11",
+     "points from 16"
+    ]
+   ],
+   "visual": "stadium"
+  },
+  {
+   "type": "bars",
+   "kicker": "BOTTOM AT CHRISTMAS SINCE 1992-93",
+   "title": "30 went down.\n4 survived.",
+   "rows": [
+    [
+     "Relegated",
+     "bottom on Christmas Day",
+     30,
+     "30"
+    ],
+    [
+     "Survived",
+     "only 1 in the last 11 seasons",
+     4,
+     "4"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "The last 3 were all relegated",
+   "visual": "goal"
+  },
+  {
+   "type": "stat",
+   "kicker": "HOW THEY GOT HERE",
+   "big": "5 of 6",
+   "body": "League games lost since Mauricio Pochettino took over in November. United have 2 wins all season, both at home to promoted sides.",
+   "note": "In the relegation zone since November 7",
+   "visual": "goal"
+  },
+  {
+   "type": "text",
+   "kicker": "WHAT COMES NEXT",
+   "title": "Two home games\nbefore New Year.",
+   "bullets": [
+    "Dec 27: Nottingham Forest at Old Trafford",
+    "Dec 30: Sunderland at Old Trafford",
+    "Opta's model: 41.3% chance of relegation",
+    "Bottom at Christmas in 1936-37: relegated"
+   ],
+   "question": "Do United stay up?",
+   "footnote": "Via ESPN, Opta Analyst and Sports Illustrated",
+   "visual": "stadium"
+  }
+ ],
+ "concept": "A history lesson told as a table. The hero puts the year 1936 in grey above the shock in white, so the first thing you read is how long it has been. Slide 2 turns the Premier League's Christmas record into two bars, 30 relegated against 4 survivors, so the size of the task is visible in one glance. Slide 3 explains why with one number (5 defeats in Pochettino's first 6 league games) and the last slide looks ahead to the two home games that could start an escape, plus Opta's 41.3% relegation chance. Green football key, graphics only, no photos or club crests.",
+ "caption": "Manchester United are bottom at Christmas. The last time that happened was 1936.\n\nSunday's 3-2 defeat at Arsenal left Manchester United (@manutd) 20th with 11 points from 16 games. They have won twice all season and lost five of Mauricio Pochettino's first six league games in charge.\n\nHistory is not kind here. Since 1992-93, 30 of the 34 sides bottom on Christmas Day went down. Only four survived.\n\nThe escape starts at home: Nottingham Forest on December 27 then Sunderland on December 30. Opta's model gives United a 41.3% chance of relegation.\n\nDo United stay up? Tell us below.\n\nFigures via ESPN, Opta Analyst and Sports Illustrated.\n\n#KrayonSports #ManUtd #PremierLeague #Football #ChristmasFootball",
+ "sources": [
+  "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+  "https://theanalyst.com/articles/manchester-united-bottom-premier-league-table-christmas-arsenal-defeat",
+  "https://www.si.com/soccer/have-man-utd-ever-been-bottom-premier-league-table-before",
+  "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups"
+ ]
+}
