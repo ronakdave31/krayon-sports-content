@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+.slide{background:var(--paper);color:var(--ink)}
+.eyebrow{position:absolute;left:72px;top:64px;font-family:'DM Mono';font-size:24px;letter-spacing:3px;color:var(--coral)}
+h1{position:absolute;left:68px;top:104px;margin:0;font-weight:700;font-size:96px;line-height:.98;letter-spacing:-3px}
+h1 span{color:var(--blue)}
+.cam{position:absolute;left:72px;top:336px;width:936px;height:736px;background:#1b1b1b;border-radius:44px;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.cam:before{content:'';position:absolute;left:60px;top:-26px;width:150px;height:34px;background:#1b1b1b;border-radius:14px 14px 0 0}
+.cam:after{content:'';position:absolute;right:90px;top:-22px;width:70px;height:28px;background:var(--coral);border-radius:12px 12px 0 0}
+.screen{position:absolute;left:40px;top:40px;width:856px;height:600px;border-radius:14px;overflow:hidden}
+.hud{position:absolute;font-family:'DM Mono';font-size:22px;color:#fff;letter-spacing:1px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.base{position:absolute;left:40px;right:40px;bottom:30px;display:flex;justify-content:space-between;align-items:center;font-family:'DM Mono';font-size:22px;color:#BDBAB2;letter-spacing:1px}
+.base b{color:var(--coral);font-weight:400}
+.foot{position:absolute;left:72px;right:72px;bottom:136px}
+.url{position:absolute;right:72px;bottom:62px;font-family:'DM Mono';font-size:24px}
+.foot p{margin:0;font-size:32px;line-height:1.25}
+.foot .url{font-family:'DM Mono';font-size:24px}
+.logo{position:absolute;left:72px;bottom:56px;height:44px}
+</style></head>
+<body>
+<section class="slide">
+  <div class="eyebrow">MERRY CHRISTMAS</div>
+  <img class="logo" src="krayon-black.svg">
+  <h1>Don't sell the cushion.<br><span>Sell the evening.</span></h1>
+
+  <div class="cam">
+    <div class="screen">
+      <svg width="856" height="600" viewBox="0 0 856 600">
+        <defs>
+          <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#FFD58A" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#FFD58A" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2A2346"/><stop offset="1" stop-color="#3A2F5C"/>
+          </linearGradient>
+        </defs>
+        <!-- wall and floor -->
+        <rect width="856" height="600" fill="url(#wall)"/>
+        <rect y="470" width="856" height="130" fill="#5A3A2A"/>
+        <rect y="470" width="856" height="8" fill="#6E4A36"/>
+        <!-- window -->
+        <rect x="70" y="70" width="210" height="250" rx="8" fill="#141A3A"/>
+        <rect x="70" y="70" width="210" height="250" rx="8" fill="none" stroke="#E9E4D8" stroke-width="10"/>
+        <line x1="175" y1="70" x2="175" y2="320" stroke="#E9E4D8" stroke-width="6"/>
+        <line x1="70" y1="195" x2="280" y2="195" stroke="#E9E4D8" stroke-width="6"/>
+        <circle cx="120" cy="120" r="3" fill="#fff"/><circle cx="235" cy="150" r="2.5" fill="#fff"/><circle cx="210" cy="250" r="2" fill="#fff"/><circle cx="110" cy="270" r="2.5" fill="#fff"/>
+        <!-- paper star lantern -->
+        <line x1="175" y1="40" x2="175" y2="150" stroke="#E9E4D8" stroke-width="2"/>
+        <circle cx="175" cy="190" r="70" fill="url(#glow)"/>
+        <polygon points="175,140 187,174 223,174 194,195 205,230 175,209 145,230 156,195 127,174 163,174" fill="#FF5436"/>
+        <polygon points="175,158 181,178 201,178 185,190 191,210 175,198 159,210 165,190 149,178 169,178" fill="#FFB199"/>
+        <line x1="165" y1="226" x2="160" y2="262" stroke="#FF5436" stroke-width="3"/><line x1="185" y1="226" x2="190" y2="262" stroke="#FF5436" stroke-width="3"/>
+        <!-- fairy lights -->
+        <path d="M300 60 Q 430 110 560 60 T 820 60" fill="none" stroke="#151225" stroke-width="2"/>
+        <g fill="#FFD58A">
+          <circle cx="330" cy="72" r="6"/><circle cx="380" cy="86" r="6" fill="#FF8A70"/><circle cx="430" cy="90" r="6"/><circle cx="480" cy="84" r="6" fill="#9DB2FF"/><circle cx="530" cy="70" r="6"/>
+          <circle cx="590" cy="66" r="6" fill="#FF8A70"/><circle cx="640" cy="80" r="6"/><circle cx="690" cy="88" r="6" fill="#9DB2FF"/><circle cx="740" cy="82" r="6"/><circle cx="790" cy="68" r="6" fill="#FF8A70"/>
+        </g>
+        <!-- floor lamp -->
+        <circle cx="760" cy="215" r="150" fill="url(#glow)"/>
+        <rect x="756" y="230" width="8" height="240" fill="#151225"/>
+        <ellipse cx="760" cy="470" rx="40" ry="8" fill="#151225"/>
+        <polygon points="715,230 805,230 785,165 735,165" fill="#F2E6C8"/>
+        <!-- tree -->
+        <polygon points="640,140 580,260 610,260 560,360 600,360 545,460 735,460 680,360 720,360 670,260 700,260" fill="#1F5A45"/>
+        <rect x="628" y="460" width="24" height="18" fill="#5A3A2A"/>
+        <polygon points="640,118 646,134 662,134 649,144 654,160 640,150 626,160 631,144 618,134 634,134" fill="#FFD58A"/>
+        <g><circle cx="618" cy="250" r="8" fill="#FF5436"/><circle cx="665" cy="300" r="8" fill="#3D63FF"/><circle cx="600" cy="345" r="8" fill="#FFD58A"/><circle cx="690" cy="400" r="8" fill="#FF5436"/><circle cx="590" cy="430" r="8" fill="#3D63FF"/><circle cx="650" cy="420" r="8" fill="#FFD58A"/></g>
+        <!-- gifts -->
+        <rect x="690" y="430" width="70" height="56" rx="4" fill="#7C3AED"/><rect x="720" y="430" width="10" height="56" fill="#FFD58A"/>
+        <rect x="560" y="448" width="56" height="40" rx="4" fill="#FF5436"/><rect x="584" y="448" width="8" height="40" fill="#F2F0EA"/>
+        <!-- sofa -->
+        <rect x="170" y="300" width="350" height="110" rx="30" fill="#B8432F"/>
+        <rect x="150" y="380" width="390" height="100" rx="26" fill="#D04B33"/>
+        <rect x="130" y="350" width="60" height="130" rx="24" fill="#B8432F"/>
+        <rect x="500" y="350" width="60" height="130" rx="24" fill="#B8432F"/>
+        <rect x="160" y="478" width="14" height="22" fill="#2A1A12"/><rect x="516" y="478" width="14" height="22" fill="#2A1A12"/>
+        <!-- throw -->
+        <path d="M205 380 L 290 380 L 300 480 L 215 480 Z" fill="#E9E4D8"/>
+        <g stroke="#3D63FF" stroke-width="4"><line x1="210" y1="440" x2="296" y2="440"/><line x1="212" y1="456" x2="298" y2="456"/></g>
+        <!-- THE cushion (subject) -->
+        <g transform="rotate(-6 380 350)">
+          <rect x="320" y="300" width="130" height="110" rx="26" fill="#3D63FF"/>
+          <g fill="#F2F0EA">
+            <circle cx="350" cy="330" r="5"/><circle cx="385" cy="330" r="5"/><circle cx="420" cy="330" r="5"/>
+            <circle cx="350" cy="355" r="5"/><circle cx="385" cy="355" r="5"/><circle cx="420" cy="355" r="5"/>
+            <circle cx="350" cy="380" r="5"/><circle cx="385" cy="380" r="5"/><circle cx="420" cy="380" r="5"/>
+          </g>
+        </g>
+        <!-- mug on side table -->
+        <rect x="40" y="410" width="80" height="12" fill="#2A1A12"/><rect x="74" y="422" width="10" height="56" fill="#2A1A12"/>
+        <rect x="62" y="380" width="34" height="32" rx="5" fill="#F2F0EA"/><path d="M96 388 q 14 6 0 16" fill="none" stroke="#F2F0EA" stroke-width="5"/>
+        <path d="M72 372 c -8 -6 8 -10 0 -18 M86 372 c -8 -6 8 -10 0 -18" fill="none" stroke="#F2F0EA" stroke-width="3" opacity=".7"/>
+
+        <!-- viewfinder HUD -->
+        <g stroke="#fff" stroke-opacity=".28" stroke-width="2">
+          <line x1="285" y1="0" x2="285" y2="600"/><line x1="571" y1="0" x2="571" y2="600"/>
+          <line x1="0" y1="200" x2="856" y2="200"/><line x1="0" y1="400" x2="856" y2="400"/>
+        </g>
+        <g fill="none" stroke="#7CFF9B" stroke-width="5">
+          <path d="M300 285 v-22 h22"/><path d="M448 263 h22 v22"/><path d="M470 405 v22 h-22"/><path d="M322 427 h-22 v-22"/>
+        </g>
+      </svg>
+      <div class="hud" style="left:24px;top:18px">&#9679; AF-S</div>
+      <div class="hud" style="right:24px;top:18px">RAW &nbsp;[||||]</div>
+      <div class="hud" style="left:24px;bottom:18px">1/60 &nbsp; f/2.8 &nbsp; ISO 800</div>
+      <div class="hud" style="right:24px;bottom:18px;color:#7CFF9B">FOCUS: CUSHION</div>
+    </div>
+    <div class="base"><span>SUBJECT: <b>one cushion</b></span><span>STORY: <b>Christmas Eve</b></span></div>
+  </div>
+
+  <div class="foot">
+    <p>On white, it's a product. In a scene, it's the evening<br>your customer wants to have.</p>
+  </div>
+  <span class="url">krayonmedias.com</span>
+</section>
+</body></html>
