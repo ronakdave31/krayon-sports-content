@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-25-pm-mcg-zero-wins",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "177 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "visual": "stadium",
+   "kicker": "AUSTRALIA v NEW ZEALAND · BOXING DAY",
+   "grey": "4 Tests at the MCG.\nNo wins.",
+   "white": "Win the 5th,\nwin the series.",
+   "sub": "New Zealand lead 1-0. Third Test: 5am IST, 26 December.",
+   "facts": [
+    [
+     "1-0",
+     "NZ lead the series"
+    ],
+    [
+     "0 of 4",
+     "NZ wins at the MCG"
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "visual": "wicket",
+   "kicker": "THE MCG PROBLEM",
+   "big": "247",
+   "body": "Their last Test at the MCG, in 2019, was lost by 247 runs. Only their second Test there in 39 years.",
+   "note": "Fifth Test at the ground. Zero wins."
+  },
+  {
+   "type": "stat",
+   "visual": "six",
+   "kicker": "THE PRIZE",
+   "big": "1985",
+   "body": "The last time New Zealand won a Test series in Australia. This would be only their second."
+  },
+  {
+   "type": "text",
+   "visual": "stadium",
+   "kicker": "THE TEAM SHEETS",
+   "title": "Who's in,\nwho's out",
+   "bullets": [
+    "Australia: Starc and Renshaw out injured",
+    "Australia: Cummins and Hazlewood back",
+    "New Zealand: Santner fit again"
+   ]
+  },
+  {
+   "type": "text",
+   "visual": "wicket",
+   "kicker": "THE MATHS",
+   "title": "What each result\nmeans",
+   "bullets": [
+    "NZ win: series won",
+    "Draw: Australia must win in Sydney to level",
+    "Australia win: decider in Sydney"
+   ],
+   "question": "Can NZ finally win at the MCG?"
+  }
+ ],
+ "concept": "A record that cuts both ways. The hero sets a grey line, '4 Tests at the MCG. No wins.', against a white one, 'Win the 5th, win the series.', so the history and the prize sit on the same slide. Slide 2 makes the 247-run defeat of 2019 the big number to show how hard the ground has been for New Zealand, and slide 3 turns 1985 into the stake: their only Test series win in Australia. A team-sheet slide covers the news (Starc out, Cummins and Hazlewood back, Santner fit), then a results table spells out what a win, a draw or a defeat means before asking the question. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "Four Tests at the MCG. Zero wins. Now New Zealand need one.\n\nNew Zealand (@blackcapsnz) lead Australia 1-0 after the Adelaide win. The Boxing Day Test starts at 5am IST on 26 December. Win it and the series is theirs with a Test to spare.\n\nThe catch is the venue. This is only their fifth Test at the MCG and they have never won there. On their last visit in 2019 they lost by 247 runs.\n\nThe prize: New Zealand's first Test series win in Australia since 1985.\n\nTeam news: Australia lose Mitchell Starc and Matthew Renshaw to hamstring injuries but get Pat Cummins and Josh Hazlewood back. Mitchell Santner returns for New Zealand after a broken hand.\n\nA draw would leave Australia needing to win in Sydney just to level.\n\nCan New Zealand finally win at the MCG? Tell us below.\n\nVia cricket.com.au, ICC and theScore.\n\n#KrayonSports #AUSvNZ #BoxingDayTest #BlackCaps #TestCricket",
+ "sources": [
+  "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026",
+  "https://www.sportsadda.asia/cricket/news/santner-is-back-from-a-broken-hand-and-new-zealand-have-never-won-a-test-at-the-mcg/",
+  "https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-add-key-all-rounder-to-squad-for-boxing-day-test",
+  "https://www.thescore.com/news/3690363/here-comes-santner-claus-victorious-nz-get-spin-boost-for-boxing-day",
+  "https://timesofoman.com/article/180813-boxing-day-test-new-zealand-eye-historic-series-win-as-australia-face-must-win-battle",
+  "https://wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/aus-vs-nz-tests-squads-schedule-match-timings-venues-new-zealand-tour-australia",
+  "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket"
+ ]
+}
