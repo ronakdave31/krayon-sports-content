@@ -318,5 +318,29 @@
   "published_ist": "2026-12-23 18:00 IST",
   "sent_instagram": "2026-12-23T12:32:16Z",
   "sent_linkedin": "2026-12-23T12:30:53Z"
+ },
+ {
+  "slug": "2026-12-25-sell-the-evening",
+  "pillar": "festival",
+  "service": "photography",
+  "sector": "home & living",
+  "theme": "light",
+  "headline": "Don't sell the cushion. Sell the evening.",
+  "format": "single",
+  "look": "custom: camera viewfinder framing an illustrated Christmas living room, focus brackets on one cushion",
+  "moment": "Christmas Day, Friday 25 December 2026",
+  "status": "pending",
+  "created": "2026-12-25T10:05:00+05:30",
+  "published": null,
+  "buffer_post_id": null,
+  "buffer_reel_id": null,
+  "buffer_linkedin_id": null,
+  "sources": [
+   "https://www.timeanddate.com/holidays/india/christmas",
+   "https://www.officeholidays.com/holidays/india/christmas-day",
+   "https://krayonmedias.com/photography",
+   "https://krayonmedias.com/branding-for-home-living"
+  ],
+  "asset_sha": "7b55858a3209ea68478a5596d007f10ec15ef499"
  }
 ]
