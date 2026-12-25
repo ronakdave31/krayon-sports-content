@@ -177,6 +177,7 @@ set `"visual"` to the scene that fits that slide's point (it only affects the re
 | `race` | night track behind an open-wheel car | F1, motorsport |
 | `medal` | gold medal on a ribbon | Olympic and Indian sports |
 | `coins` | gold stacks growing | auctions, salaries, deals, media rights |
+| `chess` | pieces drop onto a spotlit board, a pawn advances | chess stories |
 
 - Match the facts: `trophy` only when something was won, `goal` only for a goal, `wicket` on a batting story is wrong.
   Vary the scenes; use the same one at most twice in a reel. Without `"visual"` the script picks by sport, which can

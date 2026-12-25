@@ -1,0 +1,69 @@
+{
+ "slug": "2026-12-25-pm-chennai-opens-tour",
+ "tag": "CHESS",
+ "sport": "indian",
+ "series": "178 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "visual": "chess",
+   "kicker": "TOTAL CHESS WORLD CHAMPIONSHIP TOUR",
+   "grey": "Three speeds. One world title.",
+   "white": "Season one starts in Chennai.",
+   "sub": "Chennai opens the first full season of the new FIDE-sanctioned tour in March 2027, the first of four stops.",
+   "facts": [
+    [
+     "4",
+     "stops in 2027"
+    ],
+    [
+     "$2.7M+",
+     "prize pool a year"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "visual": "chess",
+   "kicker": "HOW IT WORKS",
+   "title": "One score across\nthree speeds.",
+   "bullets": [
+    "Fast Classic, Rapid and Blitz at every stop",
+    "Results in all three add up",
+    "Three tour events, then a four-player final",
+    "The final crowns the FIDE World Combined Champion"
+   ]
+  },
+  {
+   "type": "stat",
+   "visual": "coins",
+   "kicker": "WHAT CHENNAI SIGNED",
+   "big": "2029",
+   "body": "Chennai hosts a round every year until then. Tamil Nadu's sports authority (SDAT) signed a three-year deal.",
+   "note": "Organisers say India is one of the tour's biggest markets"
+  },
+  {
+   "type": "text",
+   "visual": "trophy",
+   "kicker": "THE TEST RUN",
+   "title": "Budapest,\nNovember 2026.",
+   "bullets": [
+    "24 players, Magnus Carlsen among them",
+    "Won by Alireza Firouzja",
+    "Watched in 200+ countries, organisers say"
+   ],
+   "question": "Which Indian wins the first Chennai stop?",
+   "footnote": "Via FIDE, Norway Chess, ChessBase and PTI"
+  }
+ ],
+ "concept": "Three speeds, one board. The hero sets the tour's pitch in grey (three time controls, one world title) and the news in white: season one starts in Chennai. Slide 2 explains the format in four lines, slide 3 puts the size of Tamil Nadu's commitment in one big number (2029: a Chennai round every year until then, on a three-year deal) and slide 4 looks back at the Budapest test run before asking which Indian wins the first Chennai stop. Orange Indian-sports key, graphics only. For the reel I added a new drawn 'chess' scene (pieces drop onto a spotlit board and a pawn steps forward), since none of the existing scenes fit a chess story.",
+ "caption": "Three speeds. One world title. And it starts in Chennai.\n\nChennai will host the first stop of the Total Chess World Championship Tour in March 2027. The tour is run by Norway Chess (@norway_chess) and sanctioned by FIDE.\n\nHow it works: every stop is played in Fast Classic, Rapid and Blitz. The results in all three add up. Three tour events lead to a four-player final that crowns the FIDE World Combined Champion. The prize pool is at least $2.7 million a year.\n\nTamil Nadu has signed a three-year deal, so Chennai gets one round every year from 2027 to 2029. Organisers say India is one of the tour's biggest markets. The Budapest test run in November was won by Alireza Firouzja.\n\nWhich Indian wins the first Chennai stop? Tell us below.\n\nChennai deal reported by ChessBase and PTI. Format and prize money via FIDE and Norway Chess.\n\n#KrayonSports #Chess #Chennai #TotalChess #IndianChess",
+ "sources": [
+  "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
+  "https://thebridge.in/chess/chennai-to-host-opening-leg-of-the-total-chess-world-cship-58764",
+  "https://chessbase.in/news-bites/total-chess-comes-to-chennai-in-march-2027",
+  "https://www.fide.com/?p=39269",
+  "https://norwaychess.no/en/?p=13836",
+  "https://www.selfstudys.com/update/school-assembly-news-headlines-today-24-december-2026-iafs-ankur-aircraft-shreyas-iyers-odi-captaincy-and-chennai-world-chess-tour"
+ ]
+}

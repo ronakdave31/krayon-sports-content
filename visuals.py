@@ -10,6 +10,7 @@ Built-in scenes (drawn in code, no people, no logos, free of any licence):
   race      night track at speed behind an open-wheel car
   medal     gold medal swinging on its ribbon
   coins     gold coin stacks growing
+  chess     pieces drop onto a board in spotlight, then a pawn advances
 Or a real clip / photo: "media": "media/<file>.mp4|jpg|png" on the slide (generic footage only, see RUNBOOK).
 
 Test every scene as one contact sheet:  python3 visuals.py /tmp/visuals.jpg
@@ -21,9 +22,9 @@ import numpy as np
 
 W, H = 1080, 1920
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCENES = ("stadium", "goal", "wicket", "six", "trophy", "race", "medal", "coins")
+SCENES = ("stadium", "goal", "wicket", "six", "trophy", "race", "medal", "coins", "chess")
 # seconds of pure picture before the text comes in
-LEAD = {"stadium": 0.5, "goal": 1.15, "wicket": 1.15, "six": 1.2, "trophy": 0.7, "race": 0.6, "medal": 0.6, "coins": 0.7}
+LEAD = {"stadium": 0.5, "goal": 1.15, "wicket": 1.15, "six": 1.2, "trophy": 0.7, "race": 0.6, "medal": 0.6, "coins": 0.7, "chess": 0.9}
 
 
 def defaults(sport, slides):
@@ -319,6 +320,8 @@ class Visual:
             self.base = self._stage((.09, .07, .04), (.36, .24, .06))
         elif name == "race":
             self.base = self._night()
+        elif name == "chess":
+            self.base = self._stage((.05, .05, .13), (.30, .12, .08))
         else:
             raise ValueError(f"unknown visual '{name}' (use one of {', '.join(SCENES)})")
         self.conf = [(r.uniform(-60, W + 60), r.uniform(-H, 0), r.uniform(260, 520), r.uniform(0, 6.3), r.uniform(2, 7),
@@ -592,6 +595,66 @@ class Visual:
                 c.save(); c.translate(x, y - 32); c.scale(1, .3)
                 c.arc(0, 0, 98, 0, 7); c.set_source_rgba(1, .88, .48, a); c.fill()
                 c.arc(0, 0, 74, 0, 7); c.set_source_rgba(.88, .62, .2, a); c.fill(); c.restore()
+
+    # ---- chess: board in perspective, pieces drop in, a pawn steps forward ----
+    @staticmethod
+    def _bpt(u, v):
+        """board coords (u: -4..4 across, v: 0 near .. 8 far) -> screen"""
+        z = 1 + v * .13
+        return 540 + u * 128 / z, 560 + 1180 / z
+
+    def _piece(self, c, u, v, kind, white, drop=1.0, a=1.0):
+        x, y = self._bpt(u, v)
+        k = 1 / (1 + v * .13)
+        y -= 700 * (1 - eo(drop))
+        a *= clamp(drop * 2.5)
+        if a <= 0:
+            return
+        s = 1.85 * k
+        body = (.96, .92, .84) if white else (.13, .12, .15)
+        rim = (1, .75, .45) if not white else (.75, .62, .45)
+        c.save(); c.translate(x, y); c.scale(s, s)
+        c.save(); c.translate(0, 0); c.scale(1, .3); c.arc(0, 0, 50, 0, 7); c.restore()
+        c.set_source_rgba(0, 0, 0, .45 * a); c.fill()
+        def shape():
+            c.save(); c.translate(0, -8); c.scale(1, .32); c.arc(0, 0, 46, 0, 7); c.restore()
+            if kind == "pawn":
+                poly(c, [(-44, -8), (44, -8), (30, -26), (17, -40), (12, -86), (-12, -86), (-17, -40), (-30, -26)])
+                c.new_sub_path(); c.arc(0, -104, 27, 0, 7)
+            else:                                   # king
+                poly(c, [(-50, -8), (50, -8), (34, -30), (20, -48), (15, -128), (30, -146), (-30, -146), (-15, -128), (-20, -48), (-34, -30)])
+                c.new_sub_path(); c.rectangle(-7, -200, 14, 52); c.new_sub_path(); c.rectangle(-22, -186, 44, 13)
+        shape()
+        c.set_source(lin(-50, 0, 50, 0, [(0, (*[v * .55 for v in body], a)), (.35, (*body, a)), (.8, (*[v * .8 for v in body], a)), (1, (*rim, a))]))
+        c.fill()
+        c.restore()
+
+    def _chess(self, c, t):
+        self._beams(c, t, (1, .85, .65), 3, .14)
+        for i in range(8):                                             # board squares
+            for j in range(8):
+                pts = [self._bpt(i - 4, j), self._bpt(i - 3, j), self._bpt(i - 3, j + 1), self._bpt(i - 4, j + 1)]
+                poly(c, pts)
+                light = (i + j) % 2
+                fade = 1 - j * .06
+                c.set_source_rgb(*([.86 * fade, .78 * fade, .64 * fade] if light else [.30 * fade, .19 * fade, .12 * fade])); c.fill()
+        poly(c, [self._bpt(-4, 0), self._bpt(4, 0), (self._bpt(4, 0)[0], self._bpt(4, 0)[1] + 34), (self._bpt(-4, 0)[0], self._bpt(-4, 0)[1] + 34)])
+        c.set_source_rgb(.16, .09, .05); c.fill()
+        glow(c, 540, 1500, 620, (1, .7, .4), .25)
+        # pawn advance: highlight two squares, then slide
+        mv = eo((t - 1.35) / .55)
+        if t > 1.1:
+            ha = clamp((t - 1.1) / .3) * .5
+            for vv in (2, 3):
+                pts = [self._bpt(.0, vv), self._bpt(1, vv), self._bpt(1, vv + 1), self._bpt(0, vv + 1)]
+                poly(c, pts); c.set_source_rgba(1, .55, .25, ha); c.fill()
+        pieces = [  # u, v, kind, white, drop start
+            (-3.5, 6.5, "pawn", False, .30), (-1.5, 6.5, "pawn", False, .38), (2.5, 6.5, "pawn", False, .46),
+            (-.5, 7.5, "king", False, .54), (-2.5, 1.5, "pawn", True, .10), (2.5, 1.5, "pawn", True, .20),
+            (-.5, .5, "king", True, .62)]
+        for u, v, kind, wh, st in sorted(pieces, key=lambda q: -q[1]):
+            self._piece(c, u, v, kind, wh, (t - st) / .45)
+        self._piece(c, .5, 2.5 + mv, "pawn", True, (t - .05) / .45)
 
     def _race(self, c, t):
         hz, vx = 898, 540 + 40 * math.sin(t * .7)
