@@ -329,18 +329,21 @@
   "format": "single",
   "look": "custom: camera viewfinder framing a photographic Christmas living room (image supplied by Ronak), focus brackets on one cushion",
   "moment": "Christmas Day, Friday 25 December 2026",
-  "status": "pending",
+  "status": "published",
   "created": "2026-12-25T10:05:00+05:30",
-  "published": null,
+  "published": "2026-12-25T05:31:05.283Z",
   "buffer_post_id": null,
   "buffer_reel_id": null,
-  "buffer_linkedin_id": null,
+  "buffer_linkedin_id": "6b2dff8420526577bb35f5e7",
   "sources": [
    "https://www.timeanddate.com/holidays/india/christmas",
    "https://www.officeholidays.com/holidays/india/christmas-day",
    "https://krayonmedias.com/photography",
    "https://krayonmedias.com/branding-for-home-living"
   ],
-  "asset_sha": "f82692be1335edfb4d80afbcf25c727dc7d896dc"
+  "asset_sha": "f82692be1335edfb4d80afbcf25c727dc7d896dc",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:share:7542099578364334080",
+  "approved": "\"Post this\" (Ronak, 2026-12-25)",
+  "note": "LinkedIn only so far. Instagram on hold: a Christmas greeting (brief from S. Claus, Buffer 6b2d0d4e2880381f195603b6) already went out on krayon_medias on 2026-12-24, waiting for Ronak to choose."
  }
 ]
