@@ -3781,5 +3781,29 @@
    "https://wisden.com/series/australia-vs-new-zealand-m-202627/cricket-news/aus-vs-nz-tests-squads-schedule-match-timings-venues-new-zealand-tour-australia",
    "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket"
   ]
+ },
+ {
+  "slug": "2026-12-25-pm-chennai-opens-tour",
+  "series": 178,
+  "sport": "indian",
+  "headline": "Three speeds. One world title. Season one starts in Chennai.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-25T17:12:00Z",
+  "published": "2026-12-25T17:17:16Z",
+  "media_id": "6b2ea50b1190b2fe84abfe09",
+  "reel_media_id": "6b2ea51b9150bd720a54178b",
+  "tags": [
+   "@norway_chess"
+  ],
+  "sources": [
+   "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
+   "https://thebridge.in/chess/chennai-to-host-opening-leg-of-the-total-chess-world-cship-58764",
+   "https://chessbase.in/news-bites/total-chess-comes-to-chennai-in-march-2027",
+   "https://www.fide.com/?p=39269",
+   "https://norwaychess.no/en/?p=13836",
+   "https://www.selfstudys.com/update/school-assembly-news-headlines-today-24-december-2026-iafs-ankur-aircraft-shreyas-iyers-odi-captaincy-and-chennai-world-chess-tour"
+  ],
+  "note": "Chess: Chennai to host the first stop of the 2027 Total Chess World Championship Tour (March 2027), three-year deal with Tamil Nadu govt/SDAT for 2027-29 (ChessBase, ChessBase India, The Bridge/PTI, all Dec 23). Format, four events a year, four-player final crowning the FIDE World Combined Champion, minimum $2.7M annual prize pool from FIDE + Norway Chess launch pages. Budapest pilot Nov 2026: 24 players incl. Carlsen, won by Firouzja (ChessBase + The Bridge). Left out: Candidates qualification (one linked summary only), Fast Classic time control (one source), minister's name, which Indians will play. Passed on Sachin Yadav's 80.78m javelin comeback (myKhel only, no second source). Tag @norway_chess verified on norwaychess.no. Added a new 'chess' scene to visuals.py (pieces drop onto a spotlit board, pawn advances) and listed it in RUNBOOK. Fix during checks: slide 3 big '3 years' descender crowded the body text, changed to '2029'. Both Buffer posts 'sending' at last check, Reels tab only, thumbnailOffset 8800. YouTube package skipped per runbook (discontinued 2026-12-08)."
  }
 ]
