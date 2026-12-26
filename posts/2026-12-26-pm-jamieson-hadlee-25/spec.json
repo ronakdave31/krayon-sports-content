@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-26-pm-jamieson-hadlee-25",
+ "tag": "CRICKET",
+ "sport": "cricket",
+ "series": "180 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "visual": "wicket",
+   "kicker": "BOXING DAY TEST · DAY 1",
+   "grey": "25 Tests.\n100 wickets.",
+   "white": "Jamieson just\nmatched Hadlee.",
+   "sub": "Travis Head, caught at slip for 48, was wicket 100.",
+   "facts": [
+    [
+     "25",
+     "Tests to 100 wickets"
+    ],
+    [
+     "1979",
+     "when Hadlee set the mark"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "visual": "stadium",
+   "kicker": "FASTEST NEW ZEALANDERS TO 100",
+   "title": "Tests needed for\n100 wickets",
+   "rows": [
+    [
+     "Jamieson",
+     "2026, v Australia",
+     25,
+     "25"
+    ],
+    [
+     "Hadlee",
+     "1979, v Pakistan",
+     25,
+     "25"
+    ],
+    [
+     "Wagner",
+     "",
+     26,
+     "26"
+    ],
+    [
+     "Henry",
+     "",
+     26,
+     "26"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Fewer Tests = faster"
+  },
+  {
+   "type": "stat",
+   "visual": "wicket",
+   "kicker": "HOW DAY 1 WENT",
+   "big": "81/3",
+   "body": "Only 29 overs before rain ended play. Head made 48 of Australia's first 67. Smith (14) and Green (4) are not out.",
+   "note": "Jamieson took two of the three wickets."
+  },
+  {
+   "type": "text",
+   "visual": "stadium",
+   "kicker": "WHY IT MATTERS",
+   "title": "One win from\nhistory",
+   "bullets": [
+    "New Zealand lead the series 1-0",
+    "Win in Melbourne and the series is theirs",
+    "Last series win in Australia: 1985"
+   ],
+   "question": "Can Jamieson bowl NZ to it?"
+  }
+ ],
+ "concept": "A record told as a tie. The hero puts the grey line '25 Tests. 100 wickets.' over the white 'Jamieson just matched Hadlee.' so the number and the name it equals land together. Slide 2 is a short bar race of the fastest New Zealanders to 100 Test wickets, Jamieson highlighted level with Hadlee and Wagner and Henry one Test behind, so the scale of the feat is visible at a glance. Slide 3 makes the rain-cut day's score, 81/3, the big number, and slide 4 explains why this Test matters: one win from New Zealand's first series win in Australia since 1985. Cricket blue, type and shapes only: no photos, no logos.",
+ "caption": "25 Tests. 100 wickets. Only Richard Hadlee got there as fast.\n\nKyle Jamieson took his 100th Test wicket on Boxing Day at the MCG when Travis Head edged to slip for 48. It came in his 25th Test, equal to Hadlee's New Zealand record from 1979. Neil Wagner and Matt Henry needed 26.\n\nRain cut the day to 29 overs. Australia, sent in by Tom Latham, closed on 81/3 with Steve Smith 14 not out.\n\nWhy it matters: New Zealand (@blackcapsnz) lead the series 1-0. Win this Test and they win in Australia for the first time since 1985.\n\nCan Jamieson bowl them there? Tell us below.\n\nVia cricket.com.au, Reuters (SuperSport) and IANS.\n\n#KrayonSports #AUSvNZ #BoxingDayTest #BlackCaps #TestCricket",
+ "sources": [
+  "https://cricket.com.au/news/4628118/boxing-day-test-match-report-day-one-australia-new-zealand-mcg-toss-teams-news-highlights-scores-smith-head-jamieson-henry",
+  "https://supersport.com/cricket/news/ba2d719a-57e0-49df-bc2d-80bfda6e1ad0/day-1-australia-81-3-at-tea-in-rain-affected-third-new-zealand-test",
+  "https://telanganatoday.com/kyle-jamieson-matches-richard-hadlee-s-record-as-fastest-new-zealander-to-100-test-wickets",
+  "https://sportsdigest.in/kyle-jamieson-100-test-wickets-2026-boxing-day-test/232713/",
+  "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+ ]
+}
