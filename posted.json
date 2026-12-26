@@ -3805,5 +3805,29 @@
    "https://www.selfstudys.com/update/school-assembly-news-headlines-today-24-december-2026-iafs-ankur-aircraft-shreyas-iyers-odi-captaincy-and-chennai-world-chess-tour"
   ],
   "note": "Chess: Chennai to host the first stop of the 2027 Total Chess World Championship Tour (March 2027), three-year deal with Tamil Nadu govt/SDAT for 2027-29 (ChessBase, ChessBase India, The Bridge/PTI, all Dec 23). Format, four events a year, four-player final crowning the FIDE World Combined Champion, minimum $2.7M annual prize pool from FIDE + Norway Chess launch pages. Budapest pilot Nov 2026: 24 players incl. Carlsen, won by Firouzja (ChessBase + The Bridge). Left out: Candidates qualification (one linked summary only), Fast Classic time control (one source), minister's name, which Indians will play. Passed on Sachin Yadav's 80.78m javelin comeback (myKhel only, no second source). Tag @norway_chess verified on norwaychess.no. Added a new 'chess' scene to visuals.py (pieces drop onto a spotlit board, pawn advances) and listed it in RUNBOOK. Fix during checks: slide 3 big '3 years' descender crowded the body text, changed to '2029'. Both Buffer posts 'sending' at last check, Reels tab only, thumbnailOffset 8800. YouTube package skipped per runbook (discontinued 2026-12-08)."
+ },
+ {
+  "slug": "2026-12-26-am-arsenal-sit-out",
+  "series": 179,
+  "sport": "football",
+  "headline": "Arsenal sit out Boxing Day. Their three chasers don't.",
+  "format": "carousel",
+  "status": "published",
+  "created": "2026-12-26T04:12:00Z",
+  "published": "2026-12-26T04:15:53Z",
+  "media_id": "6b2f3f689150bd720a8695f2",
+  "reel_media_id": "6b2f3f799150bd720a869ca9",
+  "tags": [
+   "@mancity"
+  ],
+  "sources": [
+   "https://www.skysports.com/premier-league-table",
+   "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html",
+   "https://www.365scores.com/news/boxing-day-premier-league-preview",
+   "https://m.dongqiudi.com/en/news/513933",
+   "https://www.newcastleunited.com/en/news/brentford-a-premier-league-2627-report",
+   "https://dailycannon.com/2026/09/arsenal-fixture-changes-no-boxing-day/",
+   "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/crystal-palace/arsenal/593092"
+  ]
  }
 ]
