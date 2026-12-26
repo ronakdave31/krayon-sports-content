@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-26-am-arsenal-sit-out",
+ "tag": "FOOTBALL",
+ "sport": "football",
+ "series": "179 / THE BREAKDOWN",
+ "slides": [
+  {
+   "type": "hero",
+   "visual": "stadium",
+   "kicker": "PREMIER LEAGUE · BOXING DAY",
+   "grey": "Arsenal sit out\nBoxing Day.",
+   "white": "Their three chasers\ndon't.",
+   "sub": "Arsenal play Crystal Palace on Sunday. City, Brighton and Liverpool play today.",
+   "facts": [
+    [
+     "6",
+     "points between 1st and 2nd"
+    ],
+    [
+     "7",
+     "Premier League games today"
+    ]
+   ]
+  },
+  {
+   "type": "bars",
+   "visual": "stadium",
+   "kicker": "THE TOP FOUR",
+   "title": "Six points\nat the top",
+   "rows": [
+    [
+     "ARSENAL",
+     "1st, plays Sunday",
+     37,
+     "37"
+    ],
+    [
+     "MAN CITY",
+     "2nd, at Newcastle",
+     31,
+     "31"
+    ],
+    [
+     "BRIGHTON",
+     "3rd, at Fulham",
+     30,
+     "30"
+    ],
+    [
+     "LIVERPOOL",
+     "4th, at Hull",
+     29,
+     "29"
+    ]
+   ],
+   "highlight_first": true,
+   "note": "Points after 16 games each"
+  },
+  {
+   "type": "stat",
+   "visual": "goal",
+   "kicker": "CITY'S HARD TRIP",
+   "big": "4-1",
+   "body": "Newcastle's last league game: a win at Brentford. They are eighth, four points off the top four.",
+   "note": "Newcastle v Man City: 1:30am IST, 27 December"
+  },
+  {
+   "type": "text",
+   "visual": "goal",
+   "kicker": "THE MATHS",
+   "title": "If all three\nwin today",
+   "bullets": [
+    "Man City: 34, three behind",
+    "Brighton: 33, four behind",
+    "Liverpool: 32, five behind",
+    "Arsenal stay on 37 until Sunday"
+   ],
+   "question": "Who closes the gap?"
+  }
+ ],
+ "concept": "The story is an empty seat: the leaders have the day off while everyone behind them plays. The hero says it in two lines, grey 'Arsenal sit out Boxing Day.' against white 'Their three chasers don't.' Slide 2 is a four-bar points ladder with Arsenal highlighted on top and each chaser's Boxing Day trip written under its name, so the bars become a fixture list. Slide 3 is one big score, 4-1, to show why City's trip to Newcastle is the hardest of the three. Slide 4 is the arithmetic if all three win, ending on the question. Green football key, type and shapes only: no player photos, no club crests.",
+ "caption": "Arsenal don't play on Boxing Day. Their three nearest chasers do.\n\nThe table after 16 games: Arsenal 37, Manchester City (@mancity) 31, Brighton 30, Liverpool 29.\n\nToday Brighton go to Fulham (8:30pm IST), Liverpool go to Hull (11pm IST) and City go to Newcastle (1:30am IST Sunday). If all three win, the gap at the top drops from six points to three.\n\nCity's trip looks the hardest. Newcastle won 4-1 at Brentford last time out. They are eighth on 25 points, four behind the top four.\n\nArsenal reply on Sunday night at Crystal Palace (12:30am IST Monday).\n\nWho closes the gap tonight? Tell us below.\n\nVia Sky Sports, Yahoo Sports, Newcastle United and Daily Cannon.\n\n#KrayonSports #PremierLeague #BoxingDay #ManCity #Arsenal",
+ "sources": [
+  "https://www.skysports.com/premier-league-table",
+  "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html",
+  "https://www.365scores.com/news/boxing-day-premier-league-preview",
+  "https://m.dongqiudi.com/en/news/513933",
+  "https://www.newcastleunited.com/en/news/brentford-a-premier-league-2627-report",
+  "https://dailycannon.com/2026/09/arsenal-fixture-changes-no-boxing-day/",
+  "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/crystal-palace/arsenal/593092"
+ ]
+}
